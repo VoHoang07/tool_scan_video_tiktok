@@ -30,17 +30,20 @@
   "active_channels": [
     "video_AI_hay",
     "baby_AI",
-    "tu_chan_gioi"
+    "tu_chan_gioi",
+    "audio_dem_khuyen"
   ],
   "crawl_buffer_channels": [
     "video_AI_hay",
     "baby_AI",
-    "tu_chan_gioi"
+    "tu_chan_gioi",
+    "audio_dem_khuyen"
   ],
   "active_filter_24h_channels": [
     "video_AI_hay",
     "baby_AI",
-    "tu_chan_gioi"
+    "tu_chan_gioi",
+    "audio_dem_khuyen"
   ],
   "default_post_times": [
     "08:00",
@@ -51,7 +54,7 @@
     "audio_dem_khuyen": [
       "08:48",
       "13:25",
-      "23:00"
+      "23:45"
     ],
     "video_AI_hay": [
       "07:25",
@@ -76,7 +79,7 @@
     "baby_AI": [
       "08:05",
       "12:42",
-      "23:10"
+      "23:15"
     ],
     "nuoi_con_eq": [
       "08:15",
@@ -96,7 +99,7 @@
     "tu_chan_gioi": [
       "09:18",
       "14:10",
-      "23:20"
+      "23:30"
     ]
   },
   "filter_24h_enabled": false,
@@ -211,6 +214,7 @@
   },
   "headless": false,
   "random_jitter_minutes": 9,
+  "slot_catchup_window_minutes": 45,
   "warmup_before_upload": true,
   "use_macos_native_input": true,
   "warmup_browse_seconds": 150,

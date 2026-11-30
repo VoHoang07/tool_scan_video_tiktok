@@ -64,6 +64,7 @@ class TikTokCommunityGuidelinesGuard:
         "maume",
         "gausohai",
         "gsh",
+        "bongcuc",
     )
 
     @classmethod
@@ -127,6 +128,11 @@ class TikTokCommunityGuidelinesGuard:
         hour: Optional[int] = None,
     ) -> Tuple[str, str]:
         safe_cap = cls.sanitize_text(caption)
+        if channel_folder == "audio_dem_khuyen":
+            safe_cap = re.sub(r"(?i)\bbông\s*cúc(?:\s*trắng)?\s*số\s*(\d+)", r"BC số \1", safe_cap)
+            safe_cap = re.sub(r"(?i)\bbông\s*cúc(?:\s*trắng)?\s*số\b", "BC số", safe_cap)
+            safe_cap = re.sub(r"(?i)\s*[-—|:]?\s*\bbông\s*cúc(?:\s*trắng)?\b\s*", " ", safe_cap)
+            safe_cap = re.sub(r"\s{2,}", " ", safe_cap).strip()
         is_daytime = cls.is_daytime_now(hour)
         if channel_folder == "audio_dem_khuyen" and is_daytime:
             safe_cap = re.sub(r"(?i)\bchuyện\s+đêm\s+khuya\b", "Chuyện tâm lý", safe_cap)

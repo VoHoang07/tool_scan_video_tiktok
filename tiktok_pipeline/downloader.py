@@ -314,6 +314,7 @@ class VideoDownloader:
             },
             "retries": 3,
             "fragment_retries": 3,
+            "socket_timeout": 25,
         }
 
         if self.cookies_file and Path(self.cookies_file).is_file():
@@ -358,7 +359,7 @@ class VideoDownloader:
                 "aac",
                 str(output_video_path),
             ]
-            subprocess.run(cmd, check=True, capture_output=True)
+            subprocess.run(cmd, check=True, capture_output=True, timeout=120)
             downloaded_file.unlink(missing_ok=True)
 
         return str(title)
@@ -600,7 +601,7 @@ class VideoDownloader:
             "2",
             str(audio_path),
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        res = subprocess.run(cmd, capture_output=True, text=True, check=False, timeout=90)
         if res.returncode != 0 or not audio_path.exists():
             raise RuntimeError(
                 f"Trích xuất âm thanh thất bại bằng ffmpeg:\n{res.stderr}"

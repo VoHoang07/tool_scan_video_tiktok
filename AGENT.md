@@ -363,6 +363,24 @@ Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_in
   - Không dùng nhãn đóng khung `[Chủ Đề]` ở đầu caption TikTok.
   - Luôn chạy `./venv/bin/python harness.py --verify` (có kiểm tra AST import) trước khi commit.
 
+---
+
+### [BUG-027] Kênh `baby_AI` mất ca sáng (`08:05`), ca khuya trôi sang `00:04`/`01:34`/`01:52` làm trễ `tu_chan_gioi` & Nâng cấp kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`) sang chuẩn `bongcuc_v8` (`BC số`, bỏ `#bongcucso`)
+- **Thời gian**: 2026-11-30 21:55:00
+- **Triệu chứng**: Suốt 3 ngày 28–30/11, kênh `baby_AI` mất hoàn toàn ca sáng `08:05` (và mất ca trưa 28/11, 30/11), ca khuya `23:10` bị đẩy muộn sang `00:04`, `01:34`, `01:52` (sau cả `tu_chan_gioi`), đồng thời kéo `tu_chan_gioi` trễ 25–59 phút ở mọi ca sáng/khuya.
+- **Nguyên nhân gốc rễ**:
+  1. `verify_voice_density()` trong [`tiktok_pipeline/crawler.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/crawler.py) không lưu cache các `video_id` đã bị loại (8 seed URL lỗi vĩnh viễn + các video đầu challenge tĩnh không đạt thời lượng/mật độ thoại) nên mọi lượt cào `baby_AI` đều lặp lại tải & chạy Whisper trên 30 ứng viên Zombie suốt 35–55 phút rồi thất bại.
+  2. `upload_one_channel_video()` trong [`tiktok_pipeline/poster_media_prep.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/poster_media_prep.py) chạy `run_crawl_story_mode()` **bên trong** `.tiktok_browser_session.lock` mà không có giới hạn thời gian hay retry backoff, khiến `baby_AI` chặn cứng hàng đợi `tu_chan_gioi`.
+  3. Cửa sổ bù giờ trong [`tiktok_pipeline/auto_poster.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/auto_poster.py) để quá rộng (`180` phút) và `is_night_batch` bị reset lúc `00:00`, cho phép ca `23:10` bắn muộn sang `01:52 AM`; đồng thời `VideoDownloader._download_with_ytdlp()` thiếu `socket_timeout`.
+- **Cách khắc phục & File đã sửa**:
+  - [`tiktok_pipeline/crawler.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/crawler.py): bổ sung bộ đệm loại ứng viên `workspace_temp/rejected_candidates_cache.json` (`_mark_candidate_rejected` / `is_candidate_rejected`), xóa 8 seed lỗi & thêm 4 `seed_channels` cho `baby_AI`, kiểm tra `is_processed()` trước khi fetch Douyin detail, và dọn mọi file `audio_dem_khuyen/ready/` chưa đạt chuẩn `bongcuc_v8_s`.
+  - [`tiktok_pipeline/auto_poster.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/auto_poster.py), [`tiktok_pipeline/poster_media_prep.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/poster_media_prep.py), [`tiktok_pipeline/downloader.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/downloader.py), [`tiktok_pipeline/main.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/main.py): thu hẹp cửa sổ bù giờ xuống `45` phút (`slot_catchup_window_minutes`), tách toàn bộ bước cào khẩn cấp ra **ngoài** `.tiktok_browser_session.lock` với `max_seconds=360` + backoff 10 phút khi cào trống, bổ sung `socket_timeout=25` và FFmpeg timeout.
+  - [`tiktok_pipeline/bongcuc_splitter.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/bongcuc_splitter.py), [`tiktok_pipeline/community_guidelines_guard.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/community_guidelines_guard.py), [`tiktok_pipeline/stream1_antidetect_skill.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/stream1_antidetect_skill.py), [`schedule_config.json`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/schedule_config.json), [`harness.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/harness.py): bật lại kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`, ca khuya `23:45`), giãn ca khuya 4 kênh cách đều 15 phút (`23:00 → 23:15 → 23:30 → 23:45`), nâng cấp chuẩn `bongcuc_v8` thay toàn bộ `"Bông Cúc Số"` thành `"BC số"` / `"BC SỐ"` và cấm tuyệt đối hashtag `#bongcucso` / `#bongcuc*`.
+- **Luật Miễn Dịch Vĩnh Viễn**:
+  - Mọi ứng viên thất bại trong `verify_voice_density()` bắt buộc phải được ghi vào `rejected_candidates_cache.json` với TTL phù hợp để triệt tiêu vòng lặp Zombie.
+  - Tuyệt đối không chạy `run_crawl_story_mode()` bên trong `.tiktok_browser_session.lock`, luôn giới hạn `max_seconds` + backoff 10 phút khi rỗng, và giữ `slot_catchup_window_minutes <= 90` (mặc định `45` phút).
+  - Trên kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`), chỉ sử dụng nhãn `"BC số"` / `"BC SỐ"` (chuẩn `bongcuc_v8_s`) và cấm vĩnh viễn mọi chuỗi `"Bông Cúc"` hay hashtag `#bongcucso`.
+
 ```markdown
 ### [BUG-XXX] <Tên ngắn gọn của lỗi>
 - **Thời gian**: YYYY-MM-DD HH:MM:SS

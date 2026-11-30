@@ -130,23 +130,20 @@ CHANNEL_PROFILES: Dict[str, Dict[str, Any]] = {
             "https://www.tiktok.com/@jean131419/video/7671865233484320021",  # #萌娃搞笑日常 (193k views)
             "https://www.tiktok.com/@lin_cen_ling/video/7684069833423752455",  # #萌娃搞笑日常 #大牙顽顽崽 (406k views)
             "https://www.tiktok.com/@lin_cen_ling/video/7689463489458490631",  # #萌娃搞笑日常 #人类幼崽 (183k views)
-            "https://www.tiktok.com/@tinyverse78827/video/7637480061947464978",  # #软萌宝宝可爱瞬间 #萌娃搞笑日常 (376k views)
-            "https://www.tiktok.com/@waikityaw/video/7696924801042107669",  # #AI萌娃 (806k views)
-            "https://www.tiktok.com/@waikityaw/video/7702934995412782356",  # #AI萌娃 (460k views)
             "https://www.tiktok.com/@waikityaw/video/7684687724355538197",  # #可爱小孩 #AI萌娃 (360k views)
-            "https://www.tiktok.com/@waikityaw/video/7700516081202482453",  # #AI萌娃 (303k views)
-            "https://www.tiktok.com/@waikityaw/video/7696855763699961109",  # #AI萌娃 (250k views)
             "https://www.tiktok.com/@waikityaw/video/7689808702488055060",  # #AI萌娃 #卯卯 (231k views)
-            "https://www.tiktok.com/@waikityaw/video/7694555658925952276",  # #AI萌娃 (227k views)
-            "https://www.tiktok.com/@waikityaw/video/7691338570447047988",  # #AI萌娃 (203k views)
             "https://www.douyin.com/video/7653148698738335945",  # #大头菠萝 - 巨婴宝宝的烤肠差一点被小老鼠偷走
             "https://www.douyin.com/video/7640576010862205938",  # #大头菠萝 - 迷你妈妈为了摘野果差一点被螳螂抓住吃掉
             "https://www.douyin.com/video/7649090399869777051",  # #大头菠萝 - 迷你妈妈差一点被癞蛤蟆吃掉
             "https://www.douyin.com/video/7659099729062903625",  # #大头菠萝 - 巨婴宝宝和迷你妈妈抢电视遥控器
             "https://www.douyin.com/video/7254524593694608651",  # #人类幼崽 #萌娃 - 忘了喝孟婆汤了？
-            "https://www.douyin.com/video/7212859447947889959",  # #懂事的孩子 #萌娃 - 就剩最后两块肉了，宝宝的做法太让妈妈感动了
         ],
-        "seed_channels": [],
+        "seed_channels": [
+            "andy76243",
+            "funybaby199",
+            "jean131419",
+            "lin_cen_ling",
+        ],
         "douyin_keywords": [
             "AI萌娃",
             "大头菠萝",
@@ -835,6 +832,8 @@ class StoryAudioCrawler:
         self.min_shares_saves = min_shares_saves
         self._transcriber: Optional[AudioTranscriber] = None
         self._whisper_model = whisper_model
+        self.rejected_cache_path = self.project_root / "workspace_temp" / "rejected_candidates_cache.json"
+        self._rejected_cache: Dict[str, Dict[str, Any]] = self._load_rejected_cache()
         self.history = self._load_history()
 
     @property
@@ -965,7 +964,9 @@ class StoryAudioCrawler:
             if posted_dir.exists():
                 for mp4 in posted_dir.glob("*.mp4"):
                     if mp4.is_file():
-                        if ch_folder == "audio_dem_khuyen" and "bongcuc_v7_s" not in mp4.name.lower():
+                        if ch_folder == "audio_dem_khuyen" and not any(
+                            tag in mp4.name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                        ):
                             continue
                         posted_filenames.add(mp4.name)
                         sid = _extract_sid(mp4.name)
@@ -981,7 +982,9 @@ class StoryAudioCrawler:
                         s_url = (row.get("source_url") or "").strip()
                         if st == "POSTED" or "/posted/" in fn:
                             sid = _extract_sid(fn) or _extract_sid(s_url)
-                            if sid and str(sid).startswith("9900") and "bongcuc_v7_s" not in fn.lower():
+                            if sid and str(sid).startswith("9900") and not any(
+                                tag in fn.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                            ):
                                 continue
                             if fn:
                                 posted_filenames.add(Path(fn).name)
@@ -999,7 +1002,7 @@ class StoryAudioCrawler:
                     if fn:
                         fn_name = Path(str(fn)).name
                         posted_filenames.add(fn_name)
-                        if "bongcuc_v7_s" in fn_name.lower():
+                        if any(tag in fn_name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")):
                             s_v7 = _extract_sid(fn_name)
                             if s_v7:
                                 v7_posted_sids.add(s_v7)
@@ -1024,7 +1027,9 @@ class StoryAudioCrawler:
                         vfile = str((ev.get("details") or {}).get("video_file") or "").strip()
                         if vfile:
                             sid = _extract_sid(vfile)
-                            if sid and str(sid).startswith("9900") and "bongcuc_v7_s" not in vfile.lower():
+                            if sid and str(sid).startswith("9900") and not any(
+                                tag in vfile.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                            ):
                                 continue
                             posted_filenames.add(Path(vfile).name)
                             if sid:
@@ -1043,7 +1048,9 @@ class StoryAudioCrawler:
                         for k, v in ldata.items():
                             k_name = Path(str(k)).name
                             sid = _extract_sid(k_name) or _extract_sid(str(v))
-                            if sid and str(sid).startswith("9900") and "bongcuc_v7_s" not in k_name.lower():
+                            if sid and str(sid).startswith("9900") and not any(
+                                tag in k_name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                            ):
                                 continue
                             if k_name.endswith(".mp4"):
                                 posted_filenames.add(k_name)
@@ -1085,16 +1092,18 @@ class StoryAudioCrawler:
                 data["video_ids"] = [str(v) for v in data.get("video_ids", []) if str(v) not in lost_repost_sids]
 
             posted_ids, _ = self._collect_all_known_posted_story_ids_and_files()
-            # Chỉ giữ các ID 9900* thực sự thuộc chuẩn bongcuc_v7 trên kênh audio_dem_khuyen mới
+            # Chỉ giữ các ID 9900* thực sự thuộc chuẩn bongcuc_v7/v8 trên kênh audio_dem_khuyen mới
             valid_v7_sids: Set[str] = {s for s in posted_ids if str(s).startswith("9900")}
             adk_dir = self.output_root / "audio_dem_khuyen"
             for sub in ("ready", "posted"):
                 sd = adk_dir / sub
                 if sd.exists():
-                    for mp4 in sd.glob("*bongcuc_v7_s*.mp4"):
-                        m_v7 = re.search(r"_story_([A-Za-z0-9_-]+)", mp4.stem, re.IGNORECASE)
-                        if m_v7:
-                            valid_v7_sids.add(m_v7.group(1).split("_bongcuc_")[0])
+                    patterns = ("*bongcuc_v8_s*.mp4",) if sub == "ready" else ("*bongcuc_v7_s*.mp4", "*bongcuc_v8_s*.mp4")
+                    for pat in patterns:
+                        for mp4 in sd.glob(pat):
+                            m_v7 = re.search(r"_story_([A-Za-z0-9_-]+)", mp4.stem, re.IGNORECASE)
+                            if m_v7:
+                                valid_v7_sids.add(m_v7.group(1).split("_bongcuc_")[0])
             data["video_ids"] = [
                 str(v)
                 for v in data.get("video_ids", [])
@@ -1111,8 +1120,10 @@ class StoryAudioCrawler:
                     sub_dir = self.output_root / ch_folder / sub
                     if sub_dir.exists():
                         for mp4 in sub_dir.glob("*.mp4"):
-                            if ch_folder == "audio_dem_khuyen" and "bongcuc_v7_s" not in mp4.name.lower():
-                                continue
+                            if ch_folder == "audio_dem_khuyen":
+                                allowed_tags = ("bongcuc_v8_s",) if sub == "ready" else ("bongcuc_v7_s", "bongcuc_v8_s")
+                                if not any(t in mp4.name.lower() for t in allowed_tags):
+                                    continue
                             if ch_folder == "video_AI_hay" and "gautrucden_v1_s" not in mp4.name.lower():
                                 continue
                             m = re.search(
@@ -1163,9 +1174,71 @@ class StoryAudioCrawler:
             encoding="utf-8",
         )
 
+    def _load_rejected_cache(self) -> Dict[str, Dict[str, Any]]:
+        """Đọc bộ đệm các video_id đã bị bộ lọc loại bỏ (có hạn dùng TTL) để chống vòng lặp Zombie."""
+        if not self.rejected_cache_path.exists():
+            return {}
+        try:
+            raw = json.loads(self.rejected_cache_path.read_text(encoding="utf-8"))
+            if not isinstance(raw, dict):
+                return {}
+            now_ts = time.time()
+            cleaned: Dict[str, Dict[str, Any]] = {}
+            for k, v in raw.items():
+                if isinstance(v, dict) and float(v.get("expires_at") or 0.0) > now_ts:
+                    cleaned[str(k)] = v
+            return cleaned
+        except Exception:
+            return {}
+
+    def _mark_candidate_rejected(
+        self, video_id: str, reason: str, ttl_hours: float = 720.0
+    ) -> None:
+        """Lưu video_id bị loại vào `workspace_temp/rejected_candidates_cache.json` để không tải & chạy Whisper lặp lại."""
+        vid_str = str(video_id or "").strip()
+        if not vid_str:
+            return
+        now_ts = time.time()
+        cache = self._load_rejected_cache()
+        cache[vid_str] = {
+            "reason": str(reason or "rejected")[:120],
+            "rejected_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "expires_at": round(now_ts + max(1.0, float(ttl_hours)) * 3600.0, 1),
+        }
+        # Giới hạn kích thước tối đa 3000 mục gần nhất
+        if len(cache) > 3000:
+            items_sorted = sorted(
+                cache.items(), key=lambda kv: float(kv[1].get("expires_at") or 0.0), reverse=True
+            )
+            cache = dict(items_sorted[:3000])
+        self._rejected_cache = cache
+        try:
+            self.rejected_cache_path.parent.mkdir(parents=True, exist_ok=True)
+            self.rejected_cache_path.write_text(
+                json.dumps(cache, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+        except Exception:
+            pass
+
+    def is_candidate_rejected(self, video_id: str) -> bool:
+        """Kiểm tra nhanh xem video_id có đang nằm trong bộ đệm loại trừ (chưa hết hạn TTL) không."""
+        vid_str = str(video_id or "").strip()
+        if not vid_str:
+            return False
+        entry = self._rejected_cache.get(vid_str)
+        if not entry and self.rejected_cache_path.exists():
+            self._rejected_cache = self._load_rejected_cache()
+            entry = self._rejected_cache.get(vid_str)
+        if isinstance(entry, dict) and float(entry.get("expires_at") or 0.0) > time.time():
+            return True
+        return False
+
     def is_processed(self, video_id: str, sound_id: Optional[str] = None) -> bool:
-        """Kiểm tra xem video_id hoặc sound_id đã từng được xử lý hoặc đã nằm trong ready/posted chưa."""
+        """Kiểm tra xem video_id hoặc sound_id đã từng được xử lý, bị loại vào cache, hoặc đã nằm trong ready/posted chưa."""
         vid_str = str(video_id).strip()
+        if vid_str and self.is_candidate_rejected(vid_str):
+            return True
         if vid_str in self.history.get("video_ids", []):
             return True
         if sound_id and str(sound_id) in self.history.get("sound_ids", []):
@@ -1413,6 +1486,8 @@ class StoryAudioCrawler:
                     continue
 
                 if platform == "douyin":
+                    if self.is_processed(vid):
+                        continue
                     detail = self._fetch_douyin_item_detail(dy_session, vid) or {}
                     for te in detail.get("text_extra") or []:
                         hid = str(te.get("hashtag_id") or "")
@@ -1423,9 +1498,6 @@ class StoryAudioCrawler:
                     mid = str(music_obj.get("mid") or "")
                     if mid and mid not in extra_music_ids:
                         extra_music_ids.append(mid)
-
-                    if self.is_processed(vid):
-                        continue
 
                     duration = float((detail.get("video") or {}).get("duration") or 60000.0) / 1000.0
                     desc = str(detail.get("desc") or f"douyin_{vid}")
@@ -2300,8 +2372,8 @@ class StoryAudioCrawler:
             "shin6006",
             "holmewnjvyl",
         }
-        target_cap = min(max_candidates, 36 if is_baby_channel else 24)
-        cursors_to_scan = (0, 20, 40) if is_baby_channel else (0, 20)
+        target_cap = min(max_candidates, 40 if is_baby_channel else 24)
+        cursors_to_scan = (0, 20, 40, 60) if is_baby_channel else (0, 20)
         for cid, kw_label in challenge_ids:
             if len(candidates) >= target_cap:
                 break
@@ -2724,6 +2796,7 @@ class StoryAudioCrawler:
                 logger.info(
                     f"[Language Gate] Loại bỏ {vid}: Tiêu đề '{dl_title[:60]}' không phải Tiếng Trung hoặc Tiếng Việt."
                 )
+                self._mark_candidate_rejected(vid, "non_zh_vi_title", ttl_hours=720.0)
                 shutil.rmtree(cand_dir, ignore_errors=True)
                 return False, None
 
@@ -2738,6 +2811,7 @@ class StoryAudioCrawler:
                     logger.info(
                         f"[Baby AI Topic Gate] Loại bỏ {vid}: Tiêu đề '{dl_title[:60]}' không thuộc chủ đề Em bé AI / Baby."
                     )
+                    self._mark_candidate_rejected(vid, "offtopic_baby_ai", ttl_hours=720.0)
                     shutil.rmtree(cand_dir, ignore_errors=True)
                     return False, None
 
@@ -2753,6 +2827,7 @@ class StoryAudioCrawler:
                     f"[Voice Filter] Loại bỏ {vid}: thời lượng thực tế {actual_duration:.1f}s "
                     f"nằm ngoài khoảng [{self.min_duration:.0f}s, {max(self.max_duration, 900.0):.0f}s]."
                 )
+                self._mark_candidate_rejected(vid, f"duration_out_of_range:{actual_duration:.1f}s", ttl_hours=720.0)
                 shutil.rmtree(cand_dir, ignore_errors=True)
                 return False, None
 
@@ -2784,6 +2859,7 @@ class StoryAudioCrawler:
                 logger.info(
                     f"[Motion Filter] Loại bỏ {vid}: Video chỉ ghép ảnh tĩnh không có chuyển động khung hình."
                 )
+                self._mark_candidate_rejected(vid, "static_no_motion", ttl_hours=720.0)
                 shutil.rmtree(cand_dir, ignore_errors=True)
                 return False, None
 
@@ -2819,6 +2895,7 @@ class StoryAudioCrawler:
                     f"[Language Gate] -> LOẠI BỎ {vid}: Ngôn ngữ âm thanh phát hiện là '{detected_lang}' "
                     "(chỉ cho phép video Trung Quốc 'zh' và Việt Nam 'vi')."
                 )
+                self._mark_candidate_rejected(vid, f"foreign_audio:{detected_lang}", ttl_hours=720.0)
                 shutil.rmtree(cand_dir, ignore_errors=True)
                 return False, None
 
@@ -2860,12 +2937,14 @@ class StoryAudioCrawler:
             if is_priority:
                 if seg_count < 1:
                     logger.info(f"[Voice Filter] Loại bỏ {vid}: không tìm thấy câu thoại nào để dịch.")
+                    self._mark_candidate_rejected(vid, "no_speech_segments", ttl_hours=720.0)
                     shutil.rmtree(cand_dir, ignore_errors=True)
                     return False, None
                 if detected_lang != "vi" and mean_logprob < -0.52 and ocr_coverage < 0.35:
                     logger.info(
                         f"[Voice Filter] -> LOẠI BỎ {vid} (phương ngữ nặng / âm thanh mờ khó nghe: logprob={mean_logprob:.2f}, ocr={ocr_coverage:.0%})."
                     )
+                    self._mark_candidate_rejected(vid, f"low_logprob:{mean_logprob:.2f}", ttl_hours=720.0)
                     shutil.rmtree(cand_dir, ignore_errors=True)
                     return False, None
             else:
@@ -2873,12 +2952,14 @@ class StoryAudioCrawler:
                     logger.info(
                         f"[Voice Filter] -> LOẠI BỎ {vid} (không đạt chuẩn mật độ câu thoại)."
                     )
+                    self._mark_candidate_rejected(vid, f"low_speech_density:{seg_count}:{speech_ratio:.2f}", ttl_hours=720.0)
                     shutil.rmtree(cand_dir, ignore_errors=True)
                     return False, None
                 if detected_lang != "vi" and mean_logprob < -0.46 and ocr_coverage < 0.45:
                     logger.info(
                         f"[Voice Filter] -> LOẠI BỎ {vid} (phương ngữ địa phương nặng / không có sub cứng chuẩn: logprob={mean_logprob:.2f}, ocr={ocr_coverage:.0%})."
                     )
+                    self._mark_candidate_rejected(vid, f"heavy_dialect:{mean_logprob:.2f}", ttl_hours=720.0)
                     shutil.rmtree(cand_dir, ignore_errors=True)
                     return False, None
 
@@ -2898,6 +2979,7 @@ class StoryAudioCrawler:
             }
         except Exception as exc:
             logger.warning(f"[Voice Filter] Lỗi khi kiểm tra ứng viên {vid}: {exc}")
+            self._mark_candidate_rejected(vid, f"verify_error:{type(exc).__name__}", ttl_hours=24.0)
             shutil.rmtree(cand_dir, ignore_errors=True)
             return False, None
 
@@ -3021,8 +3103,8 @@ class StoryAudioCrawler:
                     reason = "video baby_AI bản cũ trước khi nâng cấp lồng tiếng khớp 1:1 (22:40 29/10)"
                 elif (plat == "douyin" or ch_folder in ("baby_AI", "video_AI_hay")) and fname[:15] < "20261028_210000":
                     reason = "video lồng tiếng bản cũ trước khi vá lỗi cắt đỉnh âm thanh & mất thoại VAD (21:00 28/10)"
-                elif ch_folder == "audio_dem_khuyen" and "bongcuc_v7_s" not in fname.lower():
-                    reason = "video audio_dem_khuyen bản cũ trước khi nâng cấp cấu trúc bongcuc_v7 (hiển thị BÔNG CÚC SỐ trên màn hình + hashtag #bongcucso cho kênh mới)"
+                elif ch_folder == "audio_dem_khuyen" and "bongcuc_v8_s" not in fname.lower():
+                    reason = "video audio_dem_khuyen bản cũ trước khi nâng cấp cấu trúc bongcuc_v8 (hiển thị BC SỐ trên màn hình, bỏ hoàn toàn Bông Cúc Số & hashtag #bongcucso)"
                 elif ch_folder == "audio_dem_khuyen" and (
                     "bongcuc_v4_s10_p" in fname.lower()
                     or (
@@ -3620,13 +3702,13 @@ class StoryAudioCrawler:
                     fn = new_fn
                     needs_rewrite = True
 
-            # Tự động sửa lại nếu cột caption đang bị ghi tên file/dãy số, thiếu hashtags, hoặc còn dính chữ Bông Cúc / BC Số cũ
+            # Tự động sửa lại nếu cột caption đang bị ghi tên file/dãy số, thiếu hashtags, còn dính Bông Cúc / #bongcucso, hoặc thiếu 'BC số'
             is_bongcuc_generic = (
                 ch == "audio_dem_khuyen"
                 and ("bongcuc_" in basename.lower() or "9900" in basename)
                 and (
                     "bông cúc" in (cap or "").lower()
-                    or "bc số" in (cap or "").lower()
+                    or "bc số" not in (cap or "").lower()
                     or "bongcuc" in (tags or "").lower()
                     or "phần " not in (cap or "").lower()
                 )

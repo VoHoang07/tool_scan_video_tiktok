@@ -166,7 +166,9 @@ class PosterMediaPrepMixin:
         except Exception:
             pass
 
-        if ch_folder == "audio_dem_khuyen" and vid_id and "bongcuc_v7_s" in video_path.name.lower():
+        if ch_folder == "audio_dem_khuyen" and vid_id and any(
+            tag in video_path.name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+        ):
             try:
                 inv_path = self.project_root / "data" / "audio_dem_khuyen_live_posts.json"
                 inv_path.parent.mkdir(parents=True, exist_ok=True)
@@ -218,7 +220,9 @@ class PosterMediaPrepMixin:
 
         for p_mp4 in posted_dir.glob("*.mp4"):
             if p_mp4.is_file():
-                if ch_folder == "audio_dem_khuyen" and "bongcuc_v7_s" not in p_mp4.name.lower():
+                if ch_folder == "audio_dem_khuyen" and not any(
+                    tag in p_mp4.name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                ):
                     continue
                 fp = self._quick_video_fingerprint(p_mp4)
                 if fp:
@@ -272,7 +276,7 @@ class PosterMediaPrepMixin:
                 and not (
                     ch_folder == "audio_dem_khuyen"
                     and cand_id in lost_repost_sids
-                    and "bongcuc_v7_s" in cand.name.lower()
+                    and "bongcuc_v8_s" in cand.name.lower()
                 )
             ):
                 for p_b in posted_audio_bits:
@@ -341,7 +345,10 @@ class PosterMediaPrepMixin:
                                 if (
                                     isinstance(h_item, dict)
                                     and h_item.get("channel") == "audio_dem_khuyen"
-                                    and "bongcuc_v7_s" in str(h_item.get("filename") or "").lower()
+                                    and any(
+                                        tag in str(h_item.get("filename") or "").lower()
+                                        for tag in ("bongcuc_v7_s", "bongcuc_v8_s")
+                                    )
                                 ):
                                     _append_recent_ep(
                                         parse_bongcuc_ep_and_part(
@@ -365,7 +372,7 @@ class PosterMediaPrepMixin:
                                 ):
                                     det = ev.get("details") or {}
                                     vf = str(det.get("video_file") or "")
-                                    if "bongcuc_v7_s" in vf.lower():
+                                    if any(tag in vf.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s")):
                                         _append_recent_ep(parse_bongcuc_ep_and_part(vf))
                                         if len(recent_ep_parts) >= 10:
                                             break
@@ -374,7 +381,12 @@ class PosterMediaPrepMixin:
 
                     if len(recent_ep_parts) < 10:
                         posted_mp4s = sorted(
-                            (p for p in posted_dir.glob("*bongcuc_v7_s*.mp4") if p.is_file()),
+                            (
+                                p
+                                for p in posted_dir.glob("*.mp4")
+                                if p.is_file()
+                                and any(tag in p.name.lower() for tag in ("bongcuc_v7_s", "bongcuc_v8_s"))
+                            ),
                             key=lambda f: f.stat().st_mtime,
                             reverse=True,
                         )
@@ -415,11 +427,11 @@ class PosterMediaPrepMixin:
                         (int(p["part_num"]) for p in cont_queue_specs), default=2
                     )
 
-                    # KHÓA ĐỘC QUYỀN 100% CẤU TRÚC MỚI v7 (bongcuc_v7_s: BÔNG CÚC SỐ trên màn hình + hashtag #bongcucso) & DỌN SLOT CŨ:
+                    # KHÓA ĐỘC QUYỀN 100% CẤU TRÚC MỚI v8 (bongcuc_v8_s: BC SỐ trên màn hình, bỏ hoàn toàn Bông Cúc Số & #bongcucso) & DỌN SLOT CŨ:
                     lowest_part_by_ep: Dict[int, Tuple[int, Path, Optional[str]]] = {}
                     for c_file in valid_candidates:
                         ep_p = parse_bongcuc_ep_and_part(c_file.name)
-                        if ep_p and "bongcuc_v7_s" in c_file.name.lower():
+                        if ep_p and "bongcuc_v8_s" in c_file.name.lower():
                             ep_no, pt_no = ep_p
                             if pt_no >= 2 and ep_no not in opened_bc_eps:
                                 c_file.unlink(missing_ok=True)
@@ -479,7 +491,7 @@ class PosterMediaPrepMixin:
                             chosen_spec = dict(desired_specs[0])
                             chosen_spec["bg_mode"] = target_bg_mode
                             logger.info(
-                                f"[{ch_folder}] [On-Demand Render v7] Đang xuất ngay Bông Cúc Số {chosen_spec['ep_num']} "
+                                f"[{ch_folder}] [On-Demand Render v8] Đang xuất ngay BC số {chosen_spec['ep_num']} "
                                 f"Phần {chosen_spec['part_num']}/{chosen_spec['total_parts']} "
                                 f"(views={chosen_spec.get('view_count', 0):,}, background={target_bg_mode})..."
                             )
@@ -524,8 +536,8 @@ class PosterMediaPrepMixin:
                     if target_video and target_video.exists():
                         sel_ep = parse_bongcuc_ep_and_part(target_video.name) or (0, 0)
                         logger.info(
-                            f"[{ch_folder}] [Fresh Channel Wave 4:1 v7 Guard] "
-                            f"Chọn đăng: Bông Cúc Số {sel_ep[0]} Phần {sel_ep[1]} "
+                            f"[{ch_folder}] [Fresh Channel Wave 4:1 v8 Guard] "
+                            f"Chọn đăng: BC số {sel_ep[0]} Phần {sel_ep[1]} "
                             f"(views={cat_views.get(sel_ep[0], 0):,}, opened={len(opened_bc_eps)}, bg={target_bg_mode} | bài trước: Số {last_ep_num} Phần {last_part_num})"
                         )
                 except Exception as int_exc:
@@ -773,8 +785,9 @@ class PosterMediaPrepMixin:
             ch_folder == "audio_dem_khuyen"
             and ("bongcuc_" in target_video.name.lower() or "9900" in target_video.name)
             and (
-                "bông cúc số" not in (caption or "").lower()
-                or "bongcucso" not in (hashtags or "").lower()
+                "bc số" not in (caption or "").lower()
+                or "bông cúc" in (caption or "").lower()
+                or "bongcuc" in (hashtags or "").lower()
                 or "phần " not in (caption or "").lower()
             )
         ) or (
@@ -911,6 +924,7 @@ class PosterMediaPrepMixin:
         delete_match_keywords: Optional[List[str]] = None,
         delete_top_before_upload: bool = False,
         skip_warmup: bool = False,
+        allow_emergency_crawl: bool = True,
     ) -> Optional[Dict[str, Any]]:
         """
         Tự động đăng 1 video từ `output/<ten_kenh>/ready/` lên kênh TikTok tương ứng với đầy đủ 5 bước:
@@ -958,14 +972,16 @@ class PosterMediaPrepMixin:
             return None
 
         next_item = self._get_next_ready_video_for_channel(ch_folder)
-        if not next_item:
+        if not next_item and allow_emergency_crawl:
             logger.info(
                 f"[{ch_folder}] Kho ready/ đã lọc hết các bản cũ/trùng nội dung -> Đang tự động cào ngay 1 video triệu view mới cho [{ch_folder}]..."
             )
             try:
                 from .main import run_crawl_story_mode
 
-                run_crawl_story_mode(channel=ch_folder, limit=1)
+                self._refresh_browser_process_lock()
+                run_crawl_story_mode(channel=ch_folder, limit=1, max_seconds=360)
+                self._refresh_browser_process_lock()
                 next_item = self._get_next_ready_video_for_channel(ch_folder)
             except Exception as cr_exc:
                 logger.warning(f"[{ch_folder}] Lỗi phụ khi cào bổ sung khẩn cấp: {cr_exc}")

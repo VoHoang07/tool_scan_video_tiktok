@@ -148,30 +148,37 @@ def run_verification_suite() -> Tuple[bool, List[str]]:
             if missing_ch:
                 errors.append(f"[ConfigError] Thiếu lịch đăng của kênh: {sorted(missing_ch)}")
             active_chs = [str(c) for c in (cfg.get("active_channels") or []) if str(c).strip()]
-            adk_night = (ch_times.get("audio_dem_khuyen") or [""])[-1]
-            if "audio_dem_khuyen" in active_chs:
-                if adk_night != "23:00":
-                    errors.append(f"[ScheduleError] Ca khuya của audio_dem_khuyen phải là 23:00 (hiện tại: {adk_night})")
-                for ch_k in active_chs:
-                    slots_v = ch_times.get(ch_k) or []
-                    if ch_k != "audio_dem_khuyen" and slots_v:
-                        night_s = slots_v[-1]
-                        if night_s <= "23:00":
-                            errors.append(
-                                f"[ScheduleError] Kênh {ch_k} có ca khuya {night_s} <= 23:00 (phải xếp sau audio_dem_khuyen)"
-                            )
-            elif active_chs:
+            if active_chs:
                 active_nights = [(ch_k, (ch_times.get(ch_k) or [""])[-1]) for ch_k in active_chs]
+                night_mins: List[Tuple[int, str, str]] = []
                 for ch_k, night_s in active_nights:
                     if night_s < "23:00":
                         errors.append(
                             f"[ScheduleError] Kênh {ch_k} có ca khuya {night_s} < 23:00 (phải bắt đầu từ 23:00)"
                         )
+                    try:
+                        nh, nm = map(int, night_s.split(":"))
+                        night_mins.append((nh * 60 + nm, ch_k, night_s))
+                    except Exception:
+                        errors.append(f"[ScheduleError] Ca khuya kênh {ch_k} không hợp lệ: {night_s}")
                 earliest_night = min((ns for _, ns in active_nights if ns), default="")
                 if earliest_night != "23:00":
                     errors.append(
                         f"[ScheduleError] Ca khuya các kênh đang hoạt động phải bắt đầu từ 23:00 (sớm nhất hiện tại: {earliest_night})"
                     )
+                night_mins.sort(key=lambda x: x[0])
+                for i in range(1, len(night_mins)):
+                    gap_m = night_mins[i][0] - night_mins[i - 1][0]
+                    if gap_m < 10:
+                        errors.append(
+                            f"[ScheduleError] Ca khuya bị trùng/sát nhau ({gap_m}p < 10p): "
+                            f"{night_mins[i - 1][1]} ({night_mins[i - 1][2]}) vs {night_mins[i][1]} ({night_mins[i][2]})"
+                        )
+            catchup_w = int(cfg.get("slot_catchup_window_minutes", 45))
+            if not (15 <= catchup_w <= 90):
+                errors.append(
+                    f"[ScheduleError] slot_catchup_window_minutes={catchup_w} phải nằm trong [15, 90] để tránh đăng trượt sang 01:xx sáng"
+                )
             sw = cfg.get("system_switches") or {}
             for k in ("master_switch", "switch_1_factory", "switch_2_upload", "switch_3_interact", "switch_4_clear"):
                 if k not in sw:
@@ -246,15 +253,38 @@ def run_verification_suite() -> Tuple[bool, List[str]]:
         ep119_items = [x for x in sp_bc.get_full_catalog() if int(x.get("ep_num") or 0) == 119]
         p1_items = [p for p in sp_bc.compute_episode_parts_plan(ep119_items[0]) if int(p.get("part_num") or 0) == 1] if ep119_items else []
         if not p1_items or p1_items[0].get("story_id") != "990011901":
-            errors.append("[FreshEp119Error] Không tìm thấy thông số Bông Cúc Số 119 Phần 1 (990011901)!")
+            errors.append("[FreshEp119Error] Không tìm thấy thông số BC số 119 Phần 1 (990011901)!")
         else:
             bc_cap, bc_tags = sp_bc.build_part_caption_and_hashtags(p1_items[0])
-            if "bông cúc số 119" not in bc_cap.lower():
-                errors.append(f"[BongCucCaptionError] Caption thiếu 'Bông Cúc Số 119': {bc_cap}")
-            if "#bongcucso119" not in bc_tags.lower() or "#bongcucso" not in bc_tags.lower().split():
-                errors.append(f"[BongCucHashtagError] Hashtags thiếu '#bongcucso119' hoặc '#bongcucso': {bc_tags}")
+            if "bc số 119" not in bc_cap.lower():
+                errors.append(f"[BongCucCaptionError] Caption thiếu 'BC số 119': {bc_cap}")
+            if "bông cúc" in bc_cap.lower():
+                errors.append(f"[BongCucCaptionError] Caption vẫn còn chứa chữ 'Bông Cúc': {bc_cap}")
+            if "bongcuc" in bc_tags.lower():
+                errors.append(f"[BongCucHashtagError] Hashtags vẫn còn chứa '#bongcucso'/'bongcuc': {bc_tags}")
             if "[" in bc_cap or "]" in bc_cap:
-                errors.append(f"[BongCucBracketError] Caption Bông Cúc không được chứa ngoặc vuông kiểu template: {bc_cap}")
+                errors.append(f"[BongCucBracketError] Caption không được chứa ngoặc vuông kiểu template: {bc_cap}")
+        san_bc_cap, san_bc_tags = TikTokCommunityGuidelinesGuard.sanitize_caption_and_hashtags(
+            "🎧 Bông Cúc Số 119 (Phần 1/6): Thử nghiệm",
+            "#bongcucso119 #bongcucso #truyenaudio #xuhuong",
+            "audio_dem_khuyen",
+            hour=23,
+        )
+        if "bông cúc" in san_bc_cap.lower() or "bc số 119" not in san_bc_cap.lower():
+            errors.append(f"[BongCucSanitizeError] Guard chưa quy đổi 'Bông Cúc Số' -> 'BC số': {san_bc_cap}")
+        if "bongcuc" in san_bc_tags.lower():
+            errors.append(f"[BongCucSanitizeError] Guard chưa loại bỏ hashtag '#bongcucso': {san_bc_tags}")
+
+        from tiktok_pipeline.crawler import StoryAudioCrawler
+        from tiktok_pipeline.downloader import VideoDownloader
+
+        if not hasattr(StoryAudioCrawler, "_mark_candidate_rejected") or not hasattr(
+            StoryAudioCrawler, "is_candidate_rejected"
+        ):
+            errors.append("[CrawlerCacheError] StoryAudioCrawler thiếu bộ đệm loại ứng viên Zombie!")
+        dl_src = inspect.getsource(VideoDownloader._download_with_ytdlp)
+        if "socket_timeout" not in dl_src:
+            errors.append("[DownloaderTimeoutError] VideoDownloader._download_with_ytdlp thiếu socket_timeout!")
         fresh_q = sp_bc.build_interleaved_queue(set())
         if not fresh_q or int(fresh_q[0].get("part_num") or 0) != 1:
             errors.append(f"[FreshQueueError] Kênh audio_dem_khuyen mới phải bắt đầu từ Phần 1 (hiện tại: {fresh_q[0] if fresh_q else None})")

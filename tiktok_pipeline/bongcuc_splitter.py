@@ -253,6 +253,9 @@ def parse_bongcuc_ep_and_part(filename_or_id: str) -> Optional[Tuple[int, int]]:
     m2 = re.search(r"\b9900(\d{3})(\d{2})\b", text)
     if m2:
         return int(m2.group(1)), int(m2.group(2))
+    m3 = re.search(r"(?:bc|bông\s*cúc)\s*số\s*(\d+).*?phần\s*(\d+)", text, re.IGNORECASE)
+    if m3:
+        return int(m3.group(1)), int(m3.group(2))
     legacy_p1_map = {
         "7698309790610640148": (141, 1),
         "7698192203855809812": (141, 1),
@@ -1088,8 +1091,9 @@ class BongCucYouTubeSplitter:
         title: str,
     ) -> Path:
         """
-        Tạo lớp phủ PNG `1080x1920` chuẩn Cấu trúc mới `v7` cho kênh `audio_dem_khuyen` mới:
-        - Hiển thị rõ ràng `"BÔNG CÚC SỐ <ep_num>"` ngay trên màn hình (cả khung tiêu đề trên và khung phần dưới).
+        Tạo lớp phủ PNG `1080x1920` chuẩn Cấu trúc mới `v8` cho kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`):
+        - Hiển thị rõ ràng `"BC SỐ <ep_num>"` ngay trên màn hình (cả khung tiêu đề trên và khung phần dưới),
+          bỏ hoàn toàn chữ `"Bông Cúc Số"`.
         - Tự động co cỡ chữ nếu dòng dài để luôn căn giữa đẹp mắt trong khung bo góc.
         """
         ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
@@ -1121,19 +1125,19 @@ class BongCucYouTubeSplitter:
 
         clean_title = BongCucYouTubeSplitter._clean_story_title_no_bongcuc(title).upper()
         header_badges = [
-            f"BÔNG CÚC SỐ {ep_num} • ĐÊM KHUYA KỂ CHUYỆN",
-            f"BÔNG CÚC SỐ {ep_num} • GÓC TÂM SỰ ĐÊM KHUYA",
-            f"BÔNG CÚC SỐ {ep_num} • TRUYỆN AUDIO ĐÊM KHUYA",
-            f"BÔNG CÚC SỐ {ep_num} • CHUYỆN ĐỜI CÓ THẬT",
-            f"BÔNG CÚC SỐ {ep_num} • RADIO ĐÊM KHUYA",
-            f"BÔNG CÚC SỐ {ep_num} • GÓC KỂ CHUYỆN ĐÊM",
+            f"BC SỐ {ep_num} • ĐÊM KHUYA KỂ CHUYỆN",
+            f"BC SỐ {ep_num} • GÓC TÂM SỰ ĐÊM KHUYA",
+            f"BC SỐ {ep_num} • TRUYỆN AUDIO ĐÊM KHUYA",
+            f"BC SỐ {ep_num} • CHUYỆN ĐỜI CÓ THẬT",
+            f"BC SỐ {ep_num} • RADIO ĐÊM KHUYA",
+            f"BC SỐ {ep_num} • GÓC KỂ CHUYỆN ĐÊM",
         ]
         t_seed = ep_num * 23 + part_num * 41
         badge_text = header_badges[t_seed % len(header_badges)]
         if part_num == total_parts:
-            part_text = f"BÔNG CÚC SỐ {ep_num} - PHẦN {part_num} / {total_parts} (KẾT)"
+            part_text = f"BC SỐ {ep_num} - PHẦN {part_num} / {total_parts} (KẾT)"
         else:
-            part_text = f"BÔNG CÚC SỐ {ep_num} - PHẦN {part_num} / {total_parts}"
+            part_text = f"BC SỐ {ep_num} - PHẦN {part_num} / {total_parts}"
 
         font_tag = _fit_font(badge_text, start_size=32, max_width=920, stroke_w=3, min_size=22)
         font_part = _fit_font(part_text, start_size=42, max_width=890, stroke_w=4, min_size=26)
@@ -1195,7 +1199,7 @@ class BongCucYouTubeSplitter:
             h_used = _draw_centered(y_cursor, tl, font_title, text_color, stroke_w=4)
             y_cursor += h_used + 12
 
-        # Khung Pill Hiển Thị BÔNG CÚC SỐ + Phần Phía Dưới
+        # Khung Pill Hiển Thị BC SỐ + Phần Phía Dưới
         pill_top = 1410 - y_jitter
         pill_bottom = pill_top + 96
         draw.rounded_rectangle(
@@ -1216,9 +1220,9 @@ class BongCucYouTubeSplitter:
     @staticmethod
     def build_part_caption_and_hashtags(part_spec: Dict[str, Any]) -> Tuple[str, str]:
         """
-        Tạo Caption và Hashtag chuẩn `v7` cho kênh `audio_dem_khuyen` mới:
-        - Ghi rõ `"Bông Cúc Số <ep_num>"` trong caption (không dùng ngoặc vuông kiểu template bot).
-        - Bắt buộc đính kèm hashtag `#bongcucso<ep_num>` và `#bongcucso` kết hợp hashtag ngày/đêm.
+        Tạo Caption và Hashtag chuẩn `v8` cho kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`):
+        - Ghi rõ `"BC số <ep_num>"` trong caption (bỏ hoàn toàn chữ `"Bông Cúc Số"`, không dùng ngoặc vuông kiểu template bot).
+        - Bỏ hoàn toàn hashtag `#bongcucso` và `#bongcucso<ep_num>`, chỉ dùng hashtag tiêu đề + phần + bộ ngày/đêm sạch.
         """
         ep_num = int(part_spec["ep_num"])
         part_num = int(part_spec["part_num"])
@@ -1241,14 +1245,14 @@ class BongCucYouTubeSplitter:
             else f"Phần {part_num}/{total_parts}"
         )
         hooks = [
-            f"🎧 Bông Cúc Số {ep_num} ({part_label}): {title} — Diễn biến cực kỳ kịch tính, nghe đến cuối để xem màn đáp trả phía sau nhé!",
-            f"🌙 Bông Cúc Số {ep_num} ({part_label}) — {title}. Chuyện đêm khuya cuốn không rời tai, bạn nghĩ sao về quyết định trong phần này?",
-            f"📖 Bông Cúc Số {ep_num} ({part_label}): {title} — Lòng người khó đoán, chỉ khi biến cố ập tới mới rõ chân tướng!",
-            f"🔥 Bông Cúc Số {ep_num} ({part_label}) — {title}. Càng nghe càng thấm từng câu chữ, nút thắt bất ngờ nhất bắt đầu lộ diện!",
-            f"🎙️ Bông Cúc Số {ep_num} ({part_label}): {title} — Góc kể chuyện đêm khuya đầy cảm xúc, đừng bỏ lỡ chi tiết nào nhé!",
-            f"✨ Bông Cúc Số {ep_num} ({part_label}) — {title}. Một bước ngoặt thay đổi tất cả, liệu cái kết có xứng đáng?",
-            f"🕯️ Bông Cúc Số {ep_num} ({part_label}): {title} — Những góc khuất dần được phơi bày qua từng lời kể đêm khuya!",
-            f"🌌 Bông Cúc Số {ep_num} ({part_label}) — {title}. Ai đang theo dõi câu chuyện này thì vào nghe tiếp ngay nhé!",
+            f"🎧 BC số {ep_num} ({part_label}): {title} — Diễn biến cực kỳ kịch tính, nghe đến cuối để xem màn đáp trả phía sau nhé!",
+            f"🌙 BC số {ep_num} ({part_label}) — {title}. Chuyện đêm khuya cuốn không rời tai, bạn nghĩ sao về quyết định trong phần này?",
+            f"📖 BC số {ep_num} ({part_label}): {title} — Lòng người khó đoán, chỉ khi biến cố ập tới mới rõ chân tướng!",
+            f"🔥 BC số {ep_num} ({part_label}) — {title}. Càng nghe càng thấm từng câu chữ, nút thắt bất ngờ nhất bắt đầu lộ diện!",
+            f"🎙️ BC số {ep_num} ({part_label}): {title} — Góc kể chuyện đêm khuya đầy cảm xúc, đừng bỏ lỡ chi tiết nào nhé!",
+            f"✨ BC số {ep_num} ({part_label}) — {title}. Một bước ngoặt thay đổi tất cả, liệu cái kết có xứng đáng?",
+            f"🕯️ BC số {ep_num} ({part_label}): {title} — Những góc khuất dần được phơi bày qua từng lời kể đêm khuya!",
+            f"🌌 BC số {ep_num} ({part_label}) — {title}. Ai đang theo dõi câu chuyện này thì vào nghe tiếp ngay nhé!",
         ]
         seed_idx = ep_num * 7 + part_num * 13
         caption = hooks[seed_idx % len(hooks)]
@@ -1288,8 +1292,8 @@ class BongCucYouTubeSplitter:
                 "#mukbangdemkhuya" if bg_mode == "night_mukbang" else "#chuyendemsau",
                 "#xuhuong",
             ]
-        picked_tags = [f"#bongcucso{ep_num}", "#bongcucso", title_slug_tag, part_tag]
-        for offset in range(5):
+        picked_tags = [title_slug_tag, part_tag]
+        for offset in range(6):
             tag_cand = rotating_tags[(seed_idx + offset * 3) % len(rotating_tags)]
             if tag_cand not in picked_tags:
                 picked_tags.append(tag_cand)
@@ -1312,12 +1316,13 @@ class BongCucYouTubeSplitter:
         bg_mode: Optional[str] = None,
     ) -> Dict[str, Any]:
         """
-        [CẤU TRÚC VIDEO MỚI `bongcuc_v7` CHO KÊNH `audio_dem_khuyen` MỚI]:
-        1. Hiển thị rõ `"BÔNG CÚC SỐ <ep_num>"` trên màn hình (cả khung tiêu đề trên và khung phần dưới) + gắn hashtag `#bongcucso<ep_num>` & `#bongcucso`.
+        [CẤU TRÚC VIDEO MỚI `bongcuc_v8` CHO KÊNH `"Trạm Phát Audio"` (`audio_dem_khuyen`)]:
+        1. Hiển thị rõ `"BC SỐ <ep_num>"` trên màn hình (cả khung tiêu đề trên và khung phần dưới) + `"BC số <ep_num>"` trong caption;
+           bỏ hoàn toàn chữ `"Bông Cúc Số"` và bỏ hoàn toàn hashtag `#bongcucso` / `#bongcucso<ep_num>`.
         2. Thay mới toàn bộ kho Background HD (giữ Cinema Mukbang vào ban đêm `night_mukbang`).
         3. Đổi mạnh giọng đọc audio (biến đổi cao độ & âm sắc Formant +/-2 semitones + hiệu ứng phòng thu ấm).
         4. Tự động chèn nhịp chuyển câu siêu ngắn (<0.8s) để phá dấu vân tay AudioPrint mà người nghe không nhận ra.
-        5. Khung hình `bongcuc_v7` với Midnight Cinema Background + Viền đôi Hổ Phách + Thanh tiến trình chạy động.
+        5. Khung hình `bongcuc_v8` với Midnight Cinema Background + Viền đôi Hổ Phách + Thanh tiến trình chạy động.
         """
         ep_num = int(part_spec["ep_num"])
         part_num = int(part_spec["part_num"])
@@ -1350,7 +1355,7 @@ class BongCucYouTubeSplitter:
             bg_mode=eff_bg_mode, seed_val=seed_val
         )
 
-        overlay_png = self.cache_dir / f"ov_v7_s{ep_num}_p{part_num}of{total_parts}.png"
+        overlay_png = self.cache_dir / f"ov_v8_s{ep_num}_p{part_num}of{total_parts}.png"
         self._render_part_overlay_png(
             overlay_path=overlay_png,
             ep_num=ep_num,
@@ -1364,10 +1369,10 @@ class BongCucYouTubeSplitter:
             "%Y%m%d_%H%M%S"
         )
         out_name = (
-            f"{ts_val}_tiktok_story_{story_id}_bongcuc_v7_s{ep_num}_p{part_num}_bg_{bg_short}.mp4"
+            f"{ts_val}_tiktok_story_{story_id}_bongcuc_v8_s{ep_num}_p{part_num}_bg_{bg_short}.mp4"
         )
         out_path = target_ready_dir / out_name
-        tmp_render = self.cache_dir / f"rendering_v7_{story_id}_{bg_short}.mp4"
+        tmp_render = self.cache_dir / f"rendering_v8_{story_id}_{bg_short}.mp4"
         tmp_render.unlink(missing_ok=True)
 
         # --- ĐỔI MẠNH GIỌNG ĐỌC AUDIO (Voice Timbre & Pitch Restyling) ---

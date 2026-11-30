@@ -44,16 +44,16 @@ DEFAULT_SCHEDULE_CONFIG: Dict[str, Any] = {
     "timezone": "Asia/Ho_Chi_Minh",
     "default_post_times": ["08:00", "12:30", "23:00"],
     "channel_post_times": {
-        "audio_dem_khuyen": ["08:48", "13:25", "23:00"],
+        "audio_dem_khuyen": ["08:48", "13:25", "23:45"],
         "video_AI_hay": ["07:25", "12:05", "23:00"],
         "meo_vat_gia_dinh": ["07:10", "11:35", "23:12"],
         "suc_khoe_duong_sinh": ["06:50", "11:55", "23:18"],
         "an_vat_moi_ngay": ["07:38", "12:22", "23:24"],
-        "baby_AI": ["08:05", "12:42", "23:10"],
+        "baby_AI": ["08:05", "12:42", "23:15"],
         "nuoi_con_eq": ["08:15", "12:52", "23:36"],
         "phu_nu_khi_chat": ["08:28", "13:05", "23:42"],
         "phu_kien_tien_ich": ["09:05", "13:45", "23:48"],
-        "tu_chan_gioi": ["09:18", "14:10", "23:20"],
+        "tu_chan_gioi": ["09:18", "14:10", "23:30"],
     },
     "filter_24h_enabled": True,
     "filter_24h_runs_per_day": 2,
@@ -70,7 +70,8 @@ DEFAULT_SCHEDULE_CONFIG: Dict[str, Any] = {
         "nuoi_con_eq": ["10:05", "17:50"],
         "phu_kien_tien_ich": ["11:40", "19:25"],
     },
-    "random_jitter_minutes": 26,
+    "random_jitter_minutes": 9,
+    "slot_catchup_window_minutes": 45,
     "warmup_before_upload": True,
     "use_macos_native_input": True,
     "headless": False,
@@ -109,6 +110,7 @@ class TikTokAutoPoster(
         self.profiles_root.mkdir(parents=True, exist_ok=True)
         self.schedule_config_path = self.project_root / "schedule_config.json"
         self.post_log_path = self.project_root / "posted_schedule_history.json"
+        self._empty_crawl_retry_after: Dict[str, float] = {}
         self.crawler = StoryAudioCrawler(project_root=self.project_root)
         try:
             self.crawler.auto_sync_posted_videos()
@@ -493,7 +495,7 @@ class TikTokAutoPoster(
         còn 9 kênh còn lại chỉ lệch dương nhỏ (0..+3 phút) để không bao giờ nhảy lên trước 23:00.
         """
         if str(slot).strip() >= "22:00":
-            if ch_folder == "audio_dem_khuyen":
+            if ch_folder == "audio_dem_khuyen" and str(slot).strip() == "23:00":
                 return 0
             seed_str = f"{today_str}:{ch_folder}:{slot}"
             h_val = int(hashlib.md5(seed_str.encode("utf-8")).hexdigest()[:8], 16)
@@ -533,8 +535,10 @@ class TikTokAutoPoster(
 
         cfg = self.ensure_schedule_config()
         ch_times_map: Dict[str, List[str]] = cfg.get("channel_post_times") or {}
-        default_times: List[str] = cfg.get("default_post_times") or ["08:00", "12:30", "20:00"]
+        default_times: List[str] = cfg.get("default_post_times") or ["08:00", "12:30", "23:00"]
         max_jitter = int(cfg.get("random_jitter_minutes", 9))
+        catchup_min = max(15, min(int(cfg.get("slot_catchup_window_minutes", 45)), 90))
+        night_catchup_min = min(catchup_min, 45)
         headless = bool(cfg.get("headless", False))
 
         now = datetime.now()
@@ -704,13 +708,13 @@ class TikTokAutoPoster(
                         return posted_results
 
         active_ch_set = set(cfg.get("active_channels") or ["video_AI_hay", "baby_AI", "audio_dem_khuyen", "tu_chan_gioi"])
-        # Ca khuya (từ 22h trở đi): xếp theo thứ tự khung giờ ca khuya (bắt đầu từ 23:00)
-        is_night_batch = datetime.now().hour >= 22
+        # Ca khuya (từ 22:00 đến 01:59 sáng): luôn giữ nguyên thứ tự khung giờ ca khuya (23:00 -> 23:15 -> 23:30 -> 23:45)
+        now_hour = datetime.now().hour
+        is_night_batch = (now_hour >= 22) or (now_hour < 2)
         ordered_profiles = sorted(
             CHANNEL_PROFILES.values(),
             key=lambda p: (
                 (ch_times_map.get(p["folder_name"]) or default_times)[-1] if is_night_batch else "",
-                0 if (is_night_batch and p["folder_name"] == "audio_dem_khuyen") else 1,
                 0
                 if any((self.project_root / "output" / p["folder_name"] / "ready").glob("*.mp4"))
                 else 1,
@@ -731,7 +735,9 @@ class TikTokAutoPoster(
                 except Exception:
                     continue
 
-                # Hỗ trợ cửa sổ 180 phút xuyên qua mốc 00:00 đêm cho khung giờ khuya (như 23:30)
+                slot_window = night_catchup_min if str(slot).strip() >= "22:00" else catchup_min
+
+                # Hỗ trợ cửa sổ bù giờ chặt (mặc định 45 phút, không bao giờ trôi sang 01:xx sáng)
                 from datetime import timedelta as _td
 
                 yesterday_str = (now - _td(days=1)).strftime("%Y-%m-%d")
@@ -739,7 +745,7 @@ class TikTokAutoPoster(
                 y_eff_min = max(0, min(23 * 60 + 59, sh * 60 + sm + y_jitter))
                 y_slot_key = f"{yesterday_str}_{ch_folder}_{slot}"
 
-                if y_slot_key not in history and 0 <= (now_minutes + 1440 - y_eff_min) <= 180:
+                if y_slot_key not in history and 0 <= (now_minutes + 1440 - y_eff_min) <= slot_window:
                     slot_key = y_slot_key
                     jitter = y_jitter
                     effective_slot_min = y_eff_min
@@ -750,15 +756,44 @@ class TikTokAutoPoster(
                         continue
                     jitter = self._compute_daily_jitter_minutes(today_str, ch_folder, slot, max_jitter)
                     effective_slot_min = max(0, min(23 * 60 + 59, sh * 60 + sm + jitter))
-                    is_due = 0 <= (now_minutes - effective_slot_min) <= 180
+                    is_due = 0 <= (now_minutes - effective_slot_min) <= slot_window
 
-                # Kích hoạt nếu thời gian hiện tại nằm trong khoảng [effective_slot_min, effective_slot_min + 180 phút]
+                # Kích hoạt nếu thời gian hiện tại nằm trong khoảng [effective_slot_min, effective_slot_min + slot_window]
                 if is_due:
                     if self._was_channel_uploaded_recently(ch_folder, min_interval_minutes=180.0) is None:
+                        retry_map = getattr(self, "_empty_crawl_retry_after", None)
+                        if retry_map is None:
+                            retry_map = {}
+                            self._empty_crawl_retry_after = retry_map
+                        if time.time() < float(retry_map.get(slot_key, 0.0)):
+                            continue
+
+                        ready_item = None
                         try:
-                            self._get_next_ready_video_for_channel(ch_folder)
+                            ready_item = self._get_next_ready_video_for_channel(ch_folder)
                         except Exception:
-                            pass
+                            ready_item = None
+                        if not ready_item:
+                            logger.info(
+                                f"[{ch_folder}] Kho ready/ trống tại khung {slot} -> Cào bổ sung BÊN NGOÀI khóa trình duyệt (tối đa 360s)..."
+                            )
+                            try:
+                                from .main import run_crawl_story_mode
+
+                                run_crawl_story_mode(channel=ch_folder, limit=1, max_seconds=360)
+                                ready_item = self._get_next_ready_video_for_channel(ch_folder)
+                            except Exception as cr_exc:
+                                logger.warning(
+                                    f"[{ch_folder}] Lỗi cào bổ sung ngoài khóa cho khung {slot}: {cr_exc}"
+                                )
+                        if not ready_item:
+                            retry_map[slot_key] = time.time() + 600.0
+                            logger.warning(
+                                f"[{ch_folder}] Chưa có video đạt chuẩn cho khung {slot} -> Tạm nghỉ 10 phút và nhường lượt ngay cho các kênh kế tiếp!"
+                            )
+                            continue
+                        retry_map.pop(slot_key, None)
+
                     lock_fh = self._acquire_browser_process_lock()
                     try:
                         # Đọc lại lịch sử sau khi đã giữ khóa độc quyền để không bao giờ bị 2 luồng/2 cửa sổ đăng trùng
@@ -786,7 +821,12 @@ class TikTokAutoPoster(
                         history[f"last_upload_ts_{ch_folder}"] = claim_ts
                         self._save_post_history(history)
 
-                        res = self.upload_one_channel_video(ch_folder, headless=headless, force=True)
+                        res = self.upload_one_channel_video(
+                            ch_folder,
+                            headless=headless,
+                            force=True,
+                            allow_emergency_crawl=False,
+                        )
                         if res:
                             done_ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
                             history = self._load_post_history()

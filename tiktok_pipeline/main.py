@@ -409,6 +409,8 @@ def run_crawl_story_mode(
     voice: Optional[str] = None,
     llm_provider: Optional[str] = None,
     original_volume: Optional[float] = None,
+    max_seconds: Optional[int] = None,
+    max_verify_attempts: int = 12,
 ) -> List[Dict[str, Any]]:
     """
     Chế độ cào tự động theo Kênh (`--channel 1..4`) hoặc theo Chủ đề (`--mode crawl-story`):
@@ -669,9 +671,22 @@ def run_crawl_story_mode(
         )
 
     completed_results: List[Dict[str, Any]] = []
+    crawl_started_ts = time.time()
+    verify_attempts = 0
     for idx, cand in enumerate(candidates, start=1):
         if len(completed_results) >= limit:
             break
+        if max_seconds is not None and (time.time() - crawl_started_ts) >= max_seconds:
+            logger.warning(
+                f"[{channel_folder}] Đạt giới hạn thời gian cào ({max_seconds}s sau {verify_attempts} ứng viên) -> Dừng lượt cào sớm để nhường luồng."
+            )
+            break
+        if max_verify_attempts > 0 and verify_attempts >= max_verify_attempts:
+            logger.warning(
+                f"[{channel_folder}] Đã thử {verify_attempts} ứng viên liên tiếp chưa đạt chuẩn -> Dừng lượt cào sớm để nhường luồng cho các kênh khác."
+            )
+            break
+        verify_attempts += 1
 
         logger.info(
             f"--- Kiểm tra ứng viên #{idx}/{len(candidates)}: [{cand['platform'].upper()}] ID={cand['video_id']} "
@@ -1303,7 +1318,7 @@ def run_continuous_mode(
                         f"Bắt đầu cào và xử lý 1 video mới..."
                     )
 
-                    # 2 & 3. Cào và xử lý 1 video hoàn chỉnh cho kênh hiện tại
+                    # 2 & 3. Cào và xử lý 1 video hoàn chỉnh cho kênh hiện tại (có giới hạn 420s để không làm nghẽn vòng lặp kênh khác)
                     ch_results = run_crawl_story_mode(
                         platform=platform,
                         limit=1,
@@ -1313,6 +1328,7 @@ def run_continuous_mode(
                         voice=voice,
                         llm_provider=llm_provider,
                         original_volume=original_volume,
+                        max_seconds=420,
                     )
 
                     if ch_results:
