@@ -72,6 +72,7 @@ EXPECTED_POSTER_METHODS = {
     "_record_uploaded_video_in_registry",
     "_get_next_ready_video_for_channel",
     "_was_channel_uploaded_recently",
+    "_run_fresh_emergency_crawl",
     "upload_one_channel_video",
     "_heal_git_repo_state",
     "_save_and_push_telemetry",
@@ -285,6 +286,12 @@ def run_verification_suite() -> Tuple[bool, List[str]]:
         dl_src = inspect.getsource(VideoDownloader._download_with_ytdlp)
         if "socket_timeout" not in dl_src:
             errors.append("[DownloaderTimeoutError] VideoDownloader._download_with_ytdlp thiếu socket_timeout!")
+        ap_src = (PROJECT_ROOT / "tiktok_pipeline" / "auto_poster.py").read_text(encoding="utf-8")
+        pm_src = (PROJECT_ROOT / "tiktok_pipeline" / "poster_media_prep.py").read_text(encoding="utf-8")
+        if "run_crawl_story_mode(" in ap_src or "run_crawl_story_mode(" in pm_src:
+            errors.append(
+                "[HotReloadSafetyError] auto_poster.py/poster_media_prep.py không được gọi trực tiếp run_crawl_story_mode() (dễ lệch chữ ký khi main.py chưa reload) — phải dùng _run_fresh_emergency_crawl()!"
+            )
         fresh_q = sp_bc.build_interleaved_queue(set())
         if not fresh_q or int(fresh_q[0].get("part_num") or 0) != 1:
             errors.append(f"[FreshQueueError] Kênh audio_dem_khuyen mới phải bắt đầu từ Phần 1 (hiện tại: {fresh_q[0] if fresh_q else None})")

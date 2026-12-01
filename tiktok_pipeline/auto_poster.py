@@ -486,6 +486,34 @@ class TikTokAutoPoster(
         )
 
 
+    def _load_slot_backoff_map(self) -> Dict[str, float]:
+        """Đọc bản đồ tạm hoãn theo khung giờ (chia sẻ giữa Dòng 1 & Dòng 2 và bền vững qua Hot-Reload)."""
+        b_path = self.project_root / "workspace_temp" / ".slot_retry_backoff.json"
+        if not b_path.exists():
+            return {}
+        try:
+            raw = json.loads(b_path.read_text(encoding="utf-8"))
+            if isinstance(raw, dict):
+                now_ts = time.time()
+                return {str(k): float(v) for k, v in raw.items() if float(v) > now_ts}
+        except Exception:
+            pass
+        return {}
+
+    def _set_slot_backoff(self, slot_key: str, delay_seconds: float) -> None:
+        b_path = self.project_root / "workspace_temp" / ".slot_retry_backoff.json"
+        data = self._load_slot_backoff_map()
+        if delay_seconds <= 0:
+            data.pop(slot_key, None)
+        else:
+            data[slot_key] = round(time.time() + float(delay_seconds), 1)
+        self._empty_crawl_retry_after = data
+        try:
+            b_path.parent.mkdir(parents=True, exist_ok=True)
+            b_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception:
+            pass
+
     @staticmethod
     def _compute_daily_jitter_minutes(today_str: str, ch_folder: str, slot: str, max_jitter: int = 9) -> int:
         """
@@ -760,39 +788,61 @@ class TikTokAutoPoster(
 
                 # Kích hoạt nếu thời gian hiện tại nằm trong khoảng [effective_slot_min, effective_slot_min + slot_window]
                 if is_due:
+                    backoff_map = self._load_slot_backoff_map()
+                    if time.time() < float(backoff_map.get(slot_key, 0.0)):
+                        continue
+
                     if self._was_channel_uploaded_recently(ch_folder, min_interval_minutes=180.0) is None:
-                        retry_map = getattr(self, "_empty_crawl_retry_after", None)
-                        if retry_map is None:
-                            retry_map = {}
-                            self._empty_crawl_retry_after = retry_map
-                        if time.time() < float(retry_map.get(slot_key, 0.0)):
+                        import fcntl as _prep_fcntl
+
+                        prep_lock_path = self.project_root / "workspace_temp" / f".prep_lock_{ch_folder}.lock"
+                        prep_lock_path.parent.mkdir(parents=True, exist_ok=True)
+                        prep_fh = None
+                        try:
+                            prep_fh = open(prep_lock_path, "a+", encoding="utf-8")
+                            _prep_fcntl.flock(prep_fh.fileno(), _prep_fcntl.LOCK_EX | _prep_fcntl.LOCK_NB)
+                        except BlockingIOError:
+                            if prep_fh is not None:
+                                try:
+                                    prep_fh.close()
+                                except Exception:
+                                    pass
                             continue
+                        except Exception:
+                            prep_fh = None
 
                         ready_item = None
                         try:
-                            ready_item = self._get_next_ready_video_for_channel(ch_folder)
-                        except Exception:
-                            ready_item = None
-                        if not ready_item:
-                            logger.info(
-                                f"[{ch_folder}] Kho ready/ trống tại khung {slot} -> Cào bổ sung BÊN NGOÀI khóa trình duyệt (tối đa 360s)..."
-                            )
                             try:
-                                from .main import run_crawl_story_mode
-
-                                run_crawl_story_mode(channel=ch_folder, limit=1, max_seconds=360)
                                 ready_item = self._get_next_ready_video_for_channel(ch_folder)
-                            except Exception as cr_exc:
-                                logger.warning(
-                                    f"[{ch_folder}] Lỗi cào bổ sung ngoài khóa cho khung {slot}: {cr_exc}"
+                            except Exception:
+                                ready_item = None
+                            if not ready_item:
+                                logger.info(
+                                    f"[{ch_folder}] Kho ready/ trống tại khung {slot} -> Cào bổ sung tiến trình con BÊN NGOÀI khóa trình duyệt (tối đa 360s)..."
                                 )
+                                try:
+                                    self._run_fresh_emergency_crawl(ch_folder, max_seconds=360)
+                                    ready_item = self._get_next_ready_video_for_channel(ch_folder)
+                                except Exception as cr_exc:
+                                    logger.warning(
+                                        f"[{ch_folder}] Lỗi cào bổ sung ngoài khóa cho khung {slot}: {cr_exc}"
+                                    )
+                        finally:
+                            if prep_fh is not None:
+                                try:
+                                    _prep_fcntl.flock(prep_fh.fileno(), _prep_fcntl.LOCK_UN)
+                                    prep_fh.close()
+                                except Exception:
+                                    pass
+
                         if not ready_item:
-                            retry_map[slot_key] = time.time() + 600.0
+                            self._set_slot_backoff(slot_key, 600.0)
                             logger.warning(
                                 f"[{ch_folder}] Chưa có video đạt chuẩn cho khung {slot} -> Tạm nghỉ 10 phút và nhường lượt ngay cho các kênh kế tiếp!"
                             )
                             continue
-                        retry_map.pop(slot_key, None)
+                        self._set_slot_backoff(slot_key, 0.0)
 
                     lock_fh = self._acquire_browser_process_lock()
                     try:
@@ -851,7 +901,15 @@ class TikTokAutoPoster(
                                 history.pop(f"last_upload_ts_{ch_folder}", None)
                             self._save_post_history(history)
                     except Exception as exc:
-                        logger.error(f"[Dòng 1 - Lịch Đăng Video] Lỗi tự động đăng kênh [{ch_folder}] khung {slot}: {exc}")
+                        err_str = str(exc)
+                        logger.error(f"[Dòng 1 - Lịch Đăng Video] Lỗi tự động đăng kênh [{ch_folder}] khung {slot}: {err_str}")
+                        if "[AUTH-EXPIRED]" in err_str or "hết hạn" in err_str.lower() or "đăng nhập" in err_str.lower():
+                            self._set_slot_backoff(slot_key, 3600.0)
+                            logger.warning(
+                                f"[{ch_folder}] Phát hiện phiên đăng nhập hết hạn -> Tạm ngưng thử lại khung {slot} trong 60 phút để không lãng phí render/CPU!"
+                            )
+                        else:
+                            self._set_slot_backoff(slot_key, 900.0)
                         try:
                             history = self._load_post_history()
                             history.pop(slot_key, None)

@@ -381,6 +381,20 @@ Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_in
   - Tuyệt đối không chạy `run_crawl_story_mode()` bên trong `.tiktok_browser_session.lock`, luôn giới hạn `max_seconds` + backoff 10 phút khi rỗng, và giữ `slot_catchup_window_minutes <= 90` (mặc định `45` phút).
   - Trên kênh `"Trạm Phát Audio"` (`audio_dem_khuyen`), chỉ sử dụng nhãn `"BC số"` / `"BC SỐ"` (chuẩn `bongcuc_v8_s`) và cấm vĩnh viễn mọi chuỗi `"Bông Cúc"` hay hashtag `#bongcucso`.
 
+---
+
+### [BUG-028] `baby_AI` và `tu_chan_gioi` không cào/không đăng bài nào suốt ngày 01/12 do Hot-Reload lệch chữ ký `run_crawl_story_mode(..., max_seconds=360)` với `main.py` cũ trong RAM & `audio_dem_khuyen` lặp 13 lỗi đăng nhập
+- **Thời gian**: 2026-12-01 21:12:00
+- **Triệu chứng**: Từ sau commit `8c842153` (tối 30/11 đến hết ngày 01/12), chỉ `video_AI_hay` đăng được 3 bài (`23:07`, `07:31`, `12:17`), còn cả `baby_AI` và `tu_chan_gioi` có 0 video được cào và 0 bài được đăng; riêng `audio_dem_khuyen` bị lặp 13 `upload_error` (`Timeout waiting for input[type="file"]` vì bị TikTok đăng xuất) và render trùng 16 lần cùng 1 file `bongcuc_v8_s45_p1`.
+- **Nguyên nhân gốc rễ**:
+  1. Vòng lặp Hot-Reload trên máy Intel (`--stream-upload` / `--stream-filter24h`) chỉ `importlib.reload()` các module con (`auto_poster.py`, `crawler.py`, `poster_media_prep.py`...) chứ **không bao giờ reload module entrypoint `tiktok_pipeline.main`**. Khi `auto_poster.py` gọi `from .main import run_crawl_story_mode; run_crawl_story_mode(..., max_seconds=360)`, hàm `run_crawl_story_mode` cũ trong RAM không có tham số `max_seconds` nên văng `TypeError`, bị khối `except Exception` nuốt và trả về rỗng suốt cả ngày.
+  2. TikTok Studio hiển thị trang `"Đăng nhập vào TikTok"` ngay trên URL `/tiktokstudio/upload` (không chứa chữ `login` trong URL) nên `upload_one_channel_video` không nhận diện `[AUTH-EXPIRED]`, đồng thời `auto_poster.py` thiếu backoff chia sẻ giữa 2 tiến trình và thiếu khóa chuẩn bị theo kênh (`.prep_lock_<channel>.lock`), dẫn đến 2 dòng render trùng và thử lại liên tục 13 lần khi hết phiên.
+- **Cách khắc phục & File đã sửa**:
+  - Thêm `_run_fresh_emergency_crawl()` trong [`tiktok_pipeline/poster_media_prep.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/poster_media_prep.py) chạy tiến trình con sạch `./venv/bin/python main.py --channel <ch> --limit 1` với hard OS `timeout=max_seconds`, thay thế 100% các lệnh gọi `run_crawl_story_mode()` trực tiếp trong [`tiktok_pipeline/auto_poster.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/auto_poster.py) và `poster_media_prep.py`.
+  - Bổ sung nhận diện màn hình đăng nhập nội tuyến `[AUTH-EXPIRED]` trong `poster_media_prep.py`, khóa chống chuẩn bị/render trùng `.prep_lock_<ch>.lock` và bảng backoff bền vững `workspace_temp/.slot_retry_backoff.json` (60 phút cho `[AUTH-EXPIRED]`, 15 phút cho lỗi đăng khác, 10 phút cho cào rỗng) trong `auto_poster.py`.
+  - Bỏ 4 `seed_channels` không lấy được `secUid` trong [`tiktok_pipeline/crawler.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/crawler.py) và thêm chốt chặn `HotReloadSafetyError` trong [`harness.py`](file:///Users/vohoang/Documents/tool_scan_video_tiktok/harness.py).
+- **Luật Miễn Dịch Vĩnh Viễn**: Các module được Hot-Reload (`auto_poster.py`, `poster_*.py`) TUYỆT ĐỐI KHÔNG gọi trực tiếp hàm trong `tiktok_pipeline.main` với tham số mới hoặc kỳ vọng `main.py` đã nạp class mới; mọi tác vụ cào bổ sung từ scheduler phải chạy qua tiến trình con `_run_fresh_emergency_crawl()` có hard timeout.
+
 ```markdown
 ### [BUG-XXX] <Tên ngắn gọn của lỗi>
 - **Thời gian**: YYYY-MM-DD HH:MM:SS

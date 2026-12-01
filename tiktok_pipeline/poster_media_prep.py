@@ -916,6 +916,45 @@ class PosterMediaPrepMixin:
         return min_elapsed
 
 
+    def _run_fresh_emergency_crawl(self, ch_folder: str, max_seconds: int = 360) -> bool:
+        """
+        Cào bổ sung 1 video cho kênh `ch_folder` trong một tiến trình Python con độc lập
+        (`main.py --channel <ch_folder> --limit 1`) với giới hạn cứng `timeout=max_seconds`:
+        - Luôn nạp 100% mã nguồn mới nhất trên đĩa (`crawler.py`, `downloader.py`, `rejected_candidates_cache.json`),
+          không bao giờ gặp lỗi `TypeError` hay chạy nhầm class cũ do `main.py` không Hot-Reload in-place.
+        - Giải phóng hoàn toàn RAM Whisper/FFmpeg ngay khi xong và không bao giờ treo vô hạn.
+        """
+        import subprocess as _sp
+        import sys as _sys
+
+        py_bin = self.project_root / "venv" / "bin" / "python"
+        exe_str = str(py_bin) if py_bin.exists() else _sys.executable
+        cmd = [
+            exe_str,
+            str(self.project_root / "main.py"),
+            "--channel",
+            str(ch_folder),
+            "--limit",
+            "1",
+        ]
+        try:
+            res = _sp.run(
+                cmd,
+                cwd=str(self.project_root),
+                timeout=max(60, int(max_seconds)),
+                check=False,
+            )
+            return res.returncode == 0
+        except _sp.TimeoutExpired:
+            logger.warning(
+                f"[{ch_folder}] Cào bổ sung vượt quá giới hạn cứng {max_seconds}s -> Đã ngắt an toàn để nhường luồng."
+            )
+            return False
+        except Exception as exc:
+            logger.warning(f"[{ch_folder}] Lỗi khi gọi tiến trình con cào bổ sung: {exc}")
+            return False
+
+
     def upload_one_channel_video(
         self,
         channel_arg: str,
@@ -977,10 +1016,8 @@ class PosterMediaPrepMixin:
                 f"[{ch_folder}] Kho ready/ đã lọc hết các bản cũ/trùng nội dung -> Đang tự động cào ngay 1 video triệu view mới cho [{ch_folder}]..."
             )
             try:
-                from .main import run_crawl_story_mode
-
                 self._refresh_browser_process_lock()
-                run_crawl_story_mode(channel=ch_folder, limit=1, max_seconds=360)
+                self._run_fresh_emergency_crawl(ch_folder, max_seconds=360)
                 self._refresh_browser_process_lock()
                 next_item = self._get_next_ready_video_for_channel(ch_folder)
             except Exception as cr_exc:
@@ -1040,9 +1077,24 @@ class PosterMediaPrepMixin:
                     time.sleep(3.0)
                 time.sleep(random.uniform(4.5, 7.0))
 
-                if "login" in page.url.lower():
+                is_logged_out_page = "login" in (page.url or "").lower()
+                if not is_logged_out_page:
+                    try:
+                        has_file_input = page.locator('input[type="file"]').count() > 0
+                        if not has_file_input:
+                            is_logged_out_page = bool(
+                                page.evaluate(
+                                    """() => {
+                                        const txt = (document.body && document.body.innerText) || '';
+                                        return /Đăng nhập vào TikTok|Log in to TikTok|Sử dụng mã QR|Use QR code/i.test(txt);
+                                    }"""
+                                )
+                            )
+                    except Exception:
+                        pass
+                if is_logged_out_page:
                     raise RuntimeError(
-                        f"Phiên đăng nhập TikTok của kênh [{ch_folder}] đã hết hạn. "
+                        f"[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [{ch_folder}] đã hết hạn (hiện màn hình Đăng nhập). "
                         f"Vui lòng chạy lại `./venv/bin/python main.py --login-channel {ch_folder}`."
                     )
 

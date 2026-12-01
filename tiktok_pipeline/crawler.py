@@ -138,12 +138,7 @@ CHANNEL_PROFILES: Dict[str, Dict[str, Any]] = {
             "https://www.douyin.com/video/7659099729062903625",  # #大头菠萝 - 巨婴宝宝和迷你妈妈抢电视遥控器
             "https://www.douyin.com/video/7254524593694608651",  # #人类幼崽 #萌娃 - 忘了喝孟婆汤了？
         ],
-        "seed_channels": [
-            "andy76243",
-            "funybaby199",
-            "jean131419",
-            "lin_cen_ling",
-        ],
+        "seed_channels": [],
         "douyin_keywords": [
             "AI萌娃",
             "大头菠萝",

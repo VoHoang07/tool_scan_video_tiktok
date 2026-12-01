@@ -1873,6 +1873,7 @@ def main() -> None:
                     voice=args.voice,
                     llm_provider=args.provider,
                     original_volume=args.duck_volume,
+                    max_seconds=max(360, int(args.limit) * 360),
                 )
                 all_results.extend(ch_results)
             print("\n" + "=" * 70)
