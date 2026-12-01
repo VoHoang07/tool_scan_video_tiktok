@@ -1,16 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-01 13:46:24",
+    "timestamp": "2026-12-01 13:59:29",
     "machine_arch": "x86_64",
     "event_type": "upload_error",
     "channel": "audio_dem_khuyen",
     "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261201_134130_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "video_file": "20261201_135424_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
       "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-01 13:59:29",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261201_135424_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
+      }
+    },
     {
       "timestamp": "2026-12-01 13:46:24",
       "machine_arch": "x86_64",
@@ -177,22 +188,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 0,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 14:28:14",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261130_142037_youtube_shorts_story_5tLzyaRK5RM.mp4",
-        "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Ngày trở lại vẫn chưa được công bố . \"Một Năm Trở Nên Nổi Tiếng Hóa ra mẹo của ngươi là tỏ ra tình cảm...\" Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
-        "hashtags": "#huyenhuyen #tienhiep #tuchangioi #animehay #phimhoathinh3d #hoathinh3dtrungquoc #xuhuongtiktok #tiktokvn",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
