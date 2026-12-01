@@ -1,16 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-01 09:27:39",
+    "timestamp": "2026-12-01 09:40:18",
     "machine_arch": "x86_64",
     "event_type": "upload_error",
     "channel": "audio_dem_khuyen",
     "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261201_092249_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "video_file": "20261201_093523_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
       "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-01 09:40:18",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261201_093523_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
+      }
+    },
     {
       "timestamp": "2026-12-01 09:27:39",
       "machine_arch": "x86_64",
@@ -192,22 +203,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 0,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 01:52:50",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261130_014153_tiktok_story_7691664114464099592.mp4",
-        "caption": "🤣 Kế hoạch của bố bé béo — Pha xử lý đi vào lòng đất của hai mẹ con! \"Ông bà nội đã chăm sóc anh mấy chục năm nay nhưng họ vẫn chưa chăm sóc anh chu đáo...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-        "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #fyp #xh",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
