@@ -1,16 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-01 09:15:49",
+    "timestamp": "2026-12-01 09:27:39",
     "machine_arch": "x86_64",
     "event_type": "upload_error",
     "channel": "audio_dem_khuyen",
     "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261201_091111_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "video_file": "20261201_092249_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
       "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-01 09:27:39",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261201_092249_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n"
+      }
+    },
     {
       "timestamp": "2026-12-01 09:15:49",
       "machine_arch": "x86_64",
@@ -194,22 +205,6 @@
         "video_file": "20261130_014153_tiktok_story_7691664114464099592.mp4",
         "caption": "🤣 Kế hoạch của bố bé béo — Pha xử lý đi vào lòng đất của hai mẹ con! \"Ông bà nội đã chăm sóc anh mấy chục năm nay nhưng họ vẫn chưa chăm sóc anh chu đáo...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
         "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #fyp #xh",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-11-29 23:57:17",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261129_235259_tiktok_story_7672057416376143124.mp4",
-        "caption": "🐉 Đạo gia ta thành rồi — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
-        "hashtags": "#tienhiep #tuchangioi #tutien #aitutien #tiennghich #xuyenkhong #xh #xuhuongtiktok",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
