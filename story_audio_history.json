@@ -620,7 +620,10 @@
     "7629724452305112338",
     "880035202",
     "6829567165943811340",
-    "7662248822176894229"
+    "7662248822176894229",
+    "880035203",
+    "880035104",
+    "880035905"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1123,7 +1126,10 @@
     "7629724473666718484",
     "gautrucden_yt_FRBVrL_DYIs_p2",
     "6829567340959648526",
-    "7662248911440038677"
+    "7662248911440038677",
+    "gautrucden_yt_FRBVrL_DYIs_p3",
+    "gautrucden_yt_2jNgw11YzQ0_p4",
+    "gautrucden_yt_pFFpAKfH9Ac_p5"
   ],
   "items": [
     {
@@ -6525,6 +6531,36 @@
       "source_url": "https://www.tiktok.com/@haicothanhan/video/7662248822176894229",
       "output_filename": "tu_chan_gioi/ready/20261202_092350_tiktok_story_7662248822176894229.mp4",
       "crawled_at": "2026-12-02T09:24:04"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035203",
+      "sound_id": "gautrucden_yt_FRBVrL_DYIs_p3",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=FRBVrL_DYIs&t=462s",
+      "output_filename": "video_AI_hay/ready/20261202_120527_tiktok_story_880035203_gautrucden_v1_s352_p3.mp4",
+      "crawled_at": "2026-12-02T12:06:21"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035104",
+      "sound_id": "gautrucden_yt_2jNgw11YzQ0_p4",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=2jNgw11YzQ0&t=771s",
+      "output_filename": "video_AI_hay/ready/20261202_121640_tiktok_story_880035104_gautrucden_v1_s351_p4.mp4",
+      "crawled_at": "2026-12-02T12:17:39"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035905",
+      "sound_id": "gautrucden_yt_pFFpAKfH9Ac_p5",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=pFFpAKfH9Ac&t=949s",
+      "output_filename": "video_AI_hay/ready/20261202_122820_tiktok_story_880035905_gautrucden_v1_s359_p5.mp4",
+      "crawled_at": "2026-12-02T12:29:15"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
