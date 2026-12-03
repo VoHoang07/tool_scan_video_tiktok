@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-03 12:18:05",
+    "timestamp": "2026-12-03 13:04:40",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "video_AI_hay",
-    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261202_120527_tiktok_story_880035203_gautrucden_v1_s352_p3.mp4",
-      "caption": "👀 Ngọn Đèn Trấn Hồn Dưới Đáy Sông (Phần 3/5) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
-      "hashtags": "#ngondentranhonduoidaysong #phan3 #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp #hoathinh",
+      "video_file": "20261203_125644_douyin_story_6994307750834507048.mp4",
+      "caption": "😂 Tôi nghĩ bạn chỉ muốn ra ngoài và vui chơi🤣. \"Bố ơi hôm nay chúng ta ra ngoài ăn canh cay nhé...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+      "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #xuhuong",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 0,
+      "switched_public_count": 3,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-03 13:04:40",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261203_125644_douyin_story_6994307750834507048.mp4",
+        "caption": "😂 Tôi nghĩ bạn chỉ muốn ra ngoài và vui chơi🤣. \"Bố ơi hôm nay chúng ta ra ngoài ăn canh cay nhé...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+        "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #xuhuong",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-03 12:18:05",
       "machine_arch": "x86_64",
@@ -218,22 +234,6 @@
       "details": {
         "video_file": "20261202_085022_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-02 08:22:14",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261202_081710_douyin_story_6829567165943811340.mp4",
-        "caption": "🥰 Nhật ký gia đình siêu lầy: Ký ức tuổi thơ, hương vị sữa thơm. \"Không biết Trương Minh Lượng nghĩ gì mà mua nhiều sữa bột như vậy...\" Xem phản ứng của bé ở cuối video mà cười xỉu! Mọi người chấm độ lém lỉnh này mấy điểm?",
-        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #tiktokvn #xuhuong",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 0,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
