@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-03 13:33:17",
+    "timestamp": "2026-12-03 14:38:26",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "tu_chan_gioi",
+    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
     "details": {
-      "video_file": "20261203_132912_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261203_143158_douyin_story_7455351431046909218.mp4",
+      "caption": "⚔️ Cảm giác như đang nghe tin đồn (Nguồn video ết kiệm tiền mua chiếc xe điện nhỏ). \"Sau khi nói chuyện, ta phát hiện ra rằng cuốn tiểu thuyết này cũng có thể được viết hoàn toàn b...\" Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
+      "hashtags": "#tutien #huyenhuyen #tienhiep #xuyenkhong #hethongtutien #tomtathoathinh3d #tiktokvn #xuhuong",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 3,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-03 14:38:26",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "tu_chan_gioi",
+      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+      "details": {
+        "video_file": "20261203_143158_douyin_story_7455351431046909218.mp4",
+        "caption": "⚔️ Cảm giác như đang nghe tin đồn (Nguồn video ết kiệm tiền mua chiếc xe điện nhỏ). \"Sau khi nói chuyện, ta phát hiện ra rằng cuốn tiểu thuyết này cũng có thể được viết hoàn toàn b...\" Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
+        "hashtags": "#tutien #huyenhuyen #tienhiep #xuyenkhong #hethongtutien #tomtathoathinh3d #tiktokvn #xuhuong",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-03 13:33:17",
       "machine_arch": "x86_64",
@@ -209,22 +230,6 @@
         "video_file": "20261202_122820_tiktok_story_880035905_gautrucden_v1_s359_p5.mp4",
         "caption": "🎬 Đừng Để Dê Hát Chèo — Một quy tắc kỳ bí vừa xuất hiện, ai đang theo dõi bộ này điểm danh ngay nhé!",
         "hashtags": "#dungdedehatcheo #phan5 #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong #hoathinhgautrucden",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 09:27:58",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261202_092350_tiktok_story_7662248822176894229.mp4",
-        "caption": "⚔️ dự báo thời tiết THIÊN NAM. Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
-        "hashtags": "#tutien #huyenhuyen #tienhiep #phimhoathinh3d #hoathinh3dtrungquoc #aitutien #fyp #xh",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
