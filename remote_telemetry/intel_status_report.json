@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-03 00:00:14",
+    "timestamp": "2026-12-03 07:31:33",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261202_121640_tiktok_story_880035104_gautrucden_v1_s351_p4.mp4",
+      "caption": "👀 Đừng Nuôi Mèo Quỷ Núi, Nếu Không Sẽ Phải Trả Giá (Phần 4/7) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+      "hashtags": "#dungnuoimeoquynuineukhongsephaitra #phan4 #hoathinhgautrucden #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 0,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-03 07:31:33",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261202_121640_tiktok_story_880035104_gautrucden_v1_s351_p4.mp4",
+        "caption": "👀 Đừng Nuôi Mèo Quỷ Núi, Nếu Không Sẽ Phải Trả Giá (Phần 4/7) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+        "hashtags": "#dungnuoimeoquynuineukhongsephaitra #phan4 #hoathinhgautrucden #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-03 00:00:14",
       "machine_arch": "x86_64",
@@ -212,22 +233,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 23:08:08",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "video_AI_hay",
-      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
-      "details": {
-        "video_file": "20261201_230221_tiktok_story_880035103_gautrucden_v1_s351_p3.mp4",
-        "caption": "🐼 Đừng Nuôi Mèo Quỷ Núi, Nếu Không Sẽ Phải Trả Giá — Tình tiết ngày càng gay cấn, xem đến cuối để không bỏ lỡ manh mối quan trọng nhé!",
-        "hashtags": "#dungnuoimeoquynuineukhongsephaitra #phan3 #gautrucden #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 0,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
