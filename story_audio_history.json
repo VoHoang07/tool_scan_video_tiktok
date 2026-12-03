@@ -631,7 +631,9 @@
     "7099023332556672271",
     "7570900210658886053",
     "6994307750834507048",
-    "7455351431046909218"
+    "7455351431046909218",
+    "880035204",
+    "880034605"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1144,7 +1146,9 @@
     "7099023375494138661",
     "7570900025920736000",
     "6994307813094886174",
-    "7455350817848036105"
+    "7455350817848036105",
+    "gautrucden_yt_FRBVrL_DYIs_p4",
+    "gautrucden_yt_pLFB1MQpAns_p5"
   ],
   "items": [
     {
@@ -6706,6 +6710,26 @@
       "source_url": "https://www.douyin.com/video/7455351431046909218",
       "output_filename": "tu_chan_gioi/ready/20261203_143158_douyin_story_7455351431046909218.mp4",
       "crawled_at": "2026-12-03T14:34:33"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035204",
+      "sound_id": "gautrucden_yt_FRBVrL_DYIs_p4",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=FRBVrL_DYIs&t=693s",
+      "output_filename": "video_AI_hay/ready/20261203_230236_tiktok_story_880035204_gautrucden_v1_s352_p4.mp4",
+      "crawled_at": "2026-12-03T23:03:29"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880034605",
+      "sound_id": "gautrucden_yt_pLFB1MQpAns_p5",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=pLFB1MQpAns&t=947s",
+      "output_filename": "video_AI_hay/ready/20261203_231348_tiktok_story_880034605_gautrucden_v1_s346_p5.mp4",
+      "crawled_at": "2026-12-03T23:14:43"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
