@@ -628,7 +628,8 @@
     "880034705",
     "7562502519008529664",
     "7100805474685144361",
-    "7099023332556672271"
+    "7099023332556672271",
+    "7570900210658886053"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1138,7 +1139,8 @@
     "6935737651567889166",
     "gautrucden_yt_jVVaOjuRx8c_p5",
     "7100805505215400740",
-    "7099023375494138661"
+    "7099023375494138661",
+    "7570900025920736000"
   ],
   "items": [
     {
@@ -6650,6 +6652,16 @@
       "source_url": "https://www.youtube.com/watch?v=kFTHnxWLomM&t=16s",
       "output_filename": "audio_dem_khuyen/ready/20261203_084912_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
       "crawled_at": "2026-12-03T08:51:44"
+    },
+    {
+      "channel": "tu_chan_gioi",
+      "video_id": "7570900210658886053",
+      "sound_id": "7570900025920736000",
+      "platform": "douyin",
+      "genre": "channel_4_ai_cultivation",
+      "source_url": "https://www.douyin.com/video/7570900210658886053",
+      "output_filename": "tu_chan_gioi/ready/20261203_092907_douyin_story_7570900210658886053.mp4",
+      "crawled_at": "2026-12-03T09:31:15"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
