@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-04 08:51:02",
+    "timestamp": "2026-12-04 09:00:27",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "audio_dem_khuyen",
+    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261204_084535_tiktok_story_7649324656515648789.mp4",
-      "caption": "😂 Cậu chạy không giỏi à?. \"Hãy để mình chạy ra ngoài một lần nữa...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-      "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #xuhuongtiktok #tiktokvn",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 2,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261204_085611_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-04 09:00:27",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261204_085611_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      }
+    },
     {
       "timestamp": "2026-12-04 08:51:02",
       "machine_arch": "x86_64",
@@ -218,22 +224,6 @@
       "details": {
         "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-02 23:55:31",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261202_234757_douyin_story_7100805474685144361.mp4",
-        "caption": "😂 Làm sao có thể có một người mẹ như vậy? Huh...tôi sẽ không nói gì nữa. Con muốn bố cho con một người mẹ mới. \"Này, ra khỏi đây đi, Điều gì có thể xảy ra khiến con tức giận...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-        "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #giadinhhaihuoc #fyp",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
