@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-04 13:36:00",
+    "timestamp": "2026-12-04 14:16:34",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "tu_chan_gioi",
+    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
     "details": {
-      "video_file": "20261204_133212_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261204_141244_tiktok_story_7704364567954001173.mp4",
+      "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Hết 1 ngày làm việc vất vả rồi, lên giường nghỉ ngơi xem hoạt hình nè. Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
+      "hashtags": "#tienhiep #tuchangioi #tutien #aitutien #tiennghich #xuyenkhong #viral #foryou",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 3,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-04 14:16:34",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "tu_chan_gioi",
+      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+      "details": {
+        "video_file": "20261204_141244_tiktok_story_7704364567954001173.mp4",
+        "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Hết 1 ngày làm việc vất vả rồi, lên giường nghỉ ngơi xem hoạt hình nè. Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
+        "hashtags": "#tienhiep #tuchangioi #tutien #aitutien #tiennghich #xuyenkhong #viral #foryou",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-04 13:36:00",
       "machine_arch": "x86_64",
@@ -209,22 +230,6 @@
         "video_file": "20261202_120527_tiktok_story_880035203_gautrucden_v1_s352_p3.mp4",
         "caption": "👀 Ngọn Đèn Trấn Hồn Dưới Đáy Sông (Phần 3/5) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
         "hashtags": "#ngondentranhonduoidaysong #phan3 #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp #hoathinh",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 0,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 09:34:22",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261203_092907_douyin_story_7570900210658886053.mp4",
-        "caption": "⚔️ Tình yêu là con đường hai chiều. Những người không cùng thế giới không nên tiếp tục ở bên nhau và làm phiền nhau. \"Tại sao ngươi phải ở bên cạnh mỗi ngày...\" Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
-        "hashtags": "#tuchangioi #tutien #huyenhuyen #hoathinh3dtrungquoc #aitutien #tiennghich #xh #xuhuongtiktok",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 0,
