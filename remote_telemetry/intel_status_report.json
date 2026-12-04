@@ -1,14 +1,14 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-04 23:07:39",
+    "timestamp": "2026-12-04 23:41:59",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "video_AI_hay",
-    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261203_230236_tiktok_story_880035204_gautrucden_v1_s352_p4.mp4",
-      "caption": "🌙 Ngọn Đèn Trấn Hồn Dưới Đáy Sông — Câu chuyện hoạt hình cuốn không rời mắt từ giây đầu tiên!",
-      "hashtags": "#ngondentranhonduoidaysong #phan4 #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden #chuyenke",
+      "video_file": "20261204_233557_tiktok_story_7686666644260769042.mp4",
+      "caption": "🤣 Bạn vẫn muốn nổi loạn phải không? — Pha xử lý đi vào lòng đất của hai mẹ con! \"Muốn con trai mình trở nên tầm thường cũng khó thoát khỏi núi Ngũ Chỉ...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+      "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #viral #foryou",
       "deleted_posts": [],
       "post_confirmed": true,
       "switched_public_count": 3,
@@ -16,6 +16,22 @@
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-04 23:41:59",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261204_233557_tiktok_story_7686666644260769042.mp4",
+        "caption": "🤣 Bạn vẫn muốn nổi loạn phải không? — Pha xử lý đi vào lòng đất của hai mẹ con! \"Muốn con trai mình trở nên tầm thường cũng khó thoát khỏi núi Ngũ Chỉ...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+        "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #viral #foryou",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-04 23:07:39",
       "machine_arch": "x86_64",
@@ -218,22 +234,6 @@
       "details": {
         "video_file": "20261203_132912_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-03 13:04:40",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261203_125644_douyin_story_6994307750834507048.mp4",
-        "caption": "😂 Tôi nghĩ bạn chỉ muốn ra ngoài và vui chơi🤣. \"Bố ơi hôm nay chúng ta ra ngoài ăn canh cay nhé...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-        "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #xuhuong",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
