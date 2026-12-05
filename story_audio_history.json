@@ -648,7 +648,8 @@
     "880036105",
     "7715128674579762450",
     "7691364554722282783",
-    "880035105"
+    "880035105",
+    "7578160818798267656"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1178,7 +1179,8 @@
     "gautrucden_yt_slDFPrkXwag_p5",
     "7715128717944670996",
     "7691364623504657183",
-    "gautrucden_yt_2jNgw11YzQ0_p5"
+    "gautrucden_yt_2jNgw11YzQ0_p5",
+    "7490072823857629958"
   ],
   "items": [
     {
@@ -6990,6 +6992,16 @@
       "source_url": "https://www.youtube.com/watch?v=2jNgw11YzQ0&t=1028s",
       "output_filename": "video_AI_hay/ready/20261205_230336_tiktok_story_880035105_gautrucden_v1_s351_p5.mp4",
       "crawled_at": "2026-12-05T23:04:35"
+    },
+    {
+      "channel": "tu_chan_gioi",
+      "video_id": "7578160818798267656",
+      "sound_id": "7490072823857629958",
+      "platform": "tiktok",
+      "genre": "tiennghich",
+      "source_url": "https://www.tiktok.com/@bachtiensinh_00/video/7578160818798267656",
+      "output_filename": "tu_chan_gioi/ready/20261205_233300_tiktok_story_7578160818798267656.mp4",
+      "crawled_at": "2026-12-05T23:33:11"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"

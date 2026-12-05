@@ -1,14 +1,14 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-05 23:07:24",
+    "timestamp": "2026-12-05 23:37:24",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "video_AI_hay",
-    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+    "channel": "tu_chan_gioi",
+    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
     "details": {
-      "video_file": "20261205_230336_tiktok_story_880035105_gautrucden_v1_s351_p5.mp4",
-      "caption": "🌙 Đừng Nuôi Mèo Quỷ Núi, Nếu Không Sẽ Phải Trả Giá — Câu chuyện hoạt hình cuốn không rời mắt từ giây đầu tiên!",
-      "hashtags": "#dungnuoimeoquynuineukhongsephaitra #phan5 #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong #hoathinhgautrucden",
+      "video_file": "20261205_233300_tiktok_story_7578160818798267656.mp4",
+      "caption": "⚔️ Người đã cố gắng ắt đã có một phần thành công rồi. Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
+      "hashtags": "#tienhiep #tuchangioi #tutien #aitutien #tiennghich #xuyenkhong #tiktokvn #xuhuong",
       "deleted_posts": [],
       "post_confirmed": true,
       "switched_public_count": 3,
@@ -16,6 +16,22 @@
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-05 23:37:24",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "tu_chan_gioi",
+      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+      "details": {
+        "video_file": "20261205_233300_tiktok_story_7578160818798267656.mp4",
+        "caption": "⚔️ Người đã cố gắng ắt đã có một phần thành công rồi. Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
+        "hashtags": "#tienhiep #tuchangioi #tutien #aitutien #tiennghich #xuyenkhong #tiktokvn #xuhuong",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-05 23:07:24",
       "machine_arch": "x86_64",
@@ -218,22 +234,6 @@
       "details": {
         "video_file": "20261204_133212_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-04 12:54:05",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261204_124801_tiktok_story_7631583131170098450.mp4",
-        "caption": "🤣 Đây là lúc tôi gặp được một bậc thầy thực sự — Pha xử lý đi vào lòng đất của hai mẹ con! \"Sự cố ý của người giàu và sự bổ nhiệm của người nghèo...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #tiktokvn #xuhuong",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 2,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
