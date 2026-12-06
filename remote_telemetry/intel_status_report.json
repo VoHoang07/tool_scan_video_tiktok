@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-06 08:20:17",
+    "timestamp": "2026-12-06 08:59:42",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "audio_dem_khuyen",
+    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261206_081414_tiktok_story_7640477078642576648.mp4",
-      "caption": "🤣 Mẹ ơi, sao mẹ không về nhà và nói chuyện đi ô tô? Cậu không thể nghe thấy mình à? — Pha xử lý đi vào lòng đất của hai mẹ con! \"Vừa rồi mình nhớ ra rằng chúng mình đã cùng nhau ngã xuống và đã trải qua một khoảng thời gian ...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #xuhuong",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 2,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261206_085624_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-06 08:59:42",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261206_085624_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      }
+    },
     {
       "timestamp": "2026-12-06 08:20:17",
       "machine_arch": "x86_64",
@@ -218,22 +224,6 @@
       "details": {
         "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-04 23:41:59",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261204_233557_tiktok_story_7686666644260769042.mp4",
-        "caption": "🤣 Bạn vẫn muốn nổi loạn phải không? — Pha xử lý đi vào lòng đất của hai mẹ con! \"Muốn con trai mình trở nên tầm thường cũng khó thoát khỏi núi Ngũ Chỉ...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-        "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #viral #foryou",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
