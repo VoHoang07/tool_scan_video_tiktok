@@ -659,7 +659,8 @@
     "7670907155691867413",
     "880034306",
     "7645911712314510600",
-    "7674667445713505556"
+    "7674667445713505556",
+    "880036006"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1200,7 +1201,8 @@
     "7670907182594378497",
     "gautrucden_yt_t4p79z7ppYM_p6",
     "7633450619672610833",
-    "7325710244147776258"
+    "7325710244147776258",
+    "gautrucden_yt_gxNNlRu3_Wg_p6"
   ],
   "items": [
     {
@@ -7182,6 +7184,16 @@
       "source_url": "https://www.tiktok.com/@ngvinhdalat/video/7674667445713505556",
       "output_filename": "tu_chan_gioi/ready/20261207_092913_tiktok_story_7674667445713505556.mp4",
       "crawled_at": "2026-12-07T09:29:20"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880036006",
+      "sound_id": "gautrucden_yt_gxNNlRu3_Wg_p6",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=gxNNlRu3_Wg&t=1323s",
+      "output_filename": "video_AI_hay/ready/20261207_120937_tiktok_story_880036006_gautrucden_v1_s360_p6.mp4",
+      "crawled_at": "2026-12-07T12:10:44"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
