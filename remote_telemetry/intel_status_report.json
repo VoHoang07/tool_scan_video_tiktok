@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-06 23:55:39",
+    "timestamp": "2026-12-07 07:36:05",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261207_073133_tiktok_story_880034306_gautrucden_v1_s343_p6.mp4",
+      "caption": "👀 Dê Đen Thành Tinh Tuyệt Đối Không Mở Cửa Khi Nó Gõ (Phần 6/10) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+      "hashtags": "#dedenthanhtinhtuyetdoikhongmocuakh #phan6 #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp #hoathinh",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 0,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-07 07:36:05",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261207_073133_tiktok_story_880034306_gautrucden_v1_s343_p6.mp4",
+        "caption": "👀 Dê Đen Thành Tinh Tuyệt Đối Không Mở Cửa Khi Nó Gõ (Phần 6/10) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+        "hashtags": "#dedenthanhtinhtuyetdoikhongmocuakh #phan6 #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp #hoathinh",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-06 23:55:39",
       "machine_arch": "x86_64",
@@ -213,17 +234,6 @@
         "post_confirmed": true,
         "switched_public_count": 2,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-05 13:38:34",
-      "machine_arch": "x86_64",
-      "event_type": "upload_error",
-      "channel": "audio_dem_khuyen",
-      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
-      "details": {
-        "video_file": "20261205_133442_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
-        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
       }
     }
   ]
