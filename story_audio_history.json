@@ -670,7 +670,8 @@
     "7512856204146658568",
     "880035606",
     "990001002",
-    "7691186854871174430"
+    "7691186854871174430",
+    "880035906"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1222,7 +1223,8 @@
     "7277362657500384005",
     "gautrucden_yt_8zSR7mEwDcc_p6",
     "bongcuc_yt_DoVFGuEeB1k_p2",
-    "7691187302432967454"
+    "7691187302432967454",
+    "gautrucden_yt_pFFpAKfH9Ac_p6"
   ],
   "items": [
     {
@@ -7374,6 +7376,16 @@
       "source_url": "https://www.tiktok.com/@xelalexe/video/7691186854871174430",
       "output_filename": "tu_chan_gioi/ready/20261208_140836_tiktok_story_7691186854871174430.mp4",
       "crawled_at": "2026-12-08T14:08:41"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035906",
+      "sound_id": "gautrucden_yt_pFFpAKfH9Ac_p6",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=pFFpAKfH9Ac&t=1186s",
+      "output_filename": "video_AI_hay/ready/20261208_230207_tiktok_story_880035906_gautrucden_v1_s359_p6.mp4",
+      "crawled_at": "2026-12-08T23:03:02"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
