@@ -668,7 +668,8 @@
     "880034806",
     "7642716345376738567",
     "7512856204146658568",
-    "880035606"
+    "880035606",
+    "990001002"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1218,7 +1219,8 @@
     "gautrucden_yt_Vuf0aXpwCS4_p6",
     "7642716358232345360",
     "7277362657500384005",
-    "gautrucden_yt_8zSR7mEwDcc_p6"
+    "gautrucden_yt_8zSR7mEwDcc_p6",
+    "bongcuc_yt_DoVFGuEeB1k_p2"
   ],
   "items": [
     {
@@ -7330,6 +7332,36 @@
       "source_url": "https://www.youtube.com/watch?v=8zSR7mEwDcc&t=1243s",
       "output_filename": "video_AI_hay/ready/20261208_120730_tiktok_story_880035606_gautrucden_v1_s356_p6.mp4",
       "crawled_at": "2026-12-08T12:08:28"
+    },
+    {
+      "channel": "audio_dem_khuyen",
+      "video_id": "990001002",
+      "sound_id": "bongcuc_yt_DoVFGuEeB1k_p2",
+      "platform": "tiktok",
+      "genre": "channel_3_novel_drama",
+      "source_url": "https://www.youtube.com/watch?v=DoVFGuEeB1k&t=407s",
+      "output_filename": "audio_dem_khuyen/ready/20261208_132444_tiktok_story_990001002_bongcuc_v8_s10_p2_bg_daylight.mp4",
+      "crawled_at": "2026-12-08T13:26:10"
+    },
+    {
+      "channel": "audio_dem_khuyen",
+      "video_id": "990004501",
+      "sound_id": "bongcuc_yt_kFTHnxWLomM_p1",
+      "platform": "tiktok",
+      "genre": "channel_3_novel_drama",
+      "source_url": "https://www.youtube.com/watch?v=kFTHnxWLomM&t=16s",
+      "output_filename": "audio_dem_khuyen/ready/20261208_132619_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "crawled_at": "2026-12-08T13:28:11"
+    },
+    {
+      "channel": "audio_dem_khuyen",
+      "video_id": "990004501",
+      "sound_id": "bongcuc_yt_kFTHnxWLomM_p1",
+      "platform": "tiktok",
+      "genre": "channel_3_novel_drama",
+      "source_url": "https://www.youtube.com/watch?v=kFTHnxWLomM&t=16s",
+      "output_filename": "audio_dem_khuyen/ready/20261208_132814_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "crawled_at": "2026-12-08T13:30:09"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
