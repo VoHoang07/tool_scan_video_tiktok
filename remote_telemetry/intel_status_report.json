@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-10 00:00:27",
+    "timestamp": "2026-12-10 07:33:40",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261209_235218_tiktok_story_7696694907876003080.mp4",
-      "caption": "🤣 Bé đi tìm công an dễ thương quá☺️ — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tên của bố mẹ là gì...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #tiktokvn #xuhuong",
+      "video_file": "20261210_072917_tiktok_story_880036106_gautrucden_v1_s361_p6.mp4",
+      "caption": "👀 Tránh Xa Xe Tải Chở Hình Nhân Giấy (Phần 6/6 - Kết) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+      "hashtags": "#tranhxaxetaichohinhnhangiay #phan6 #hoathinhgautrucden #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 3,
+      "switched_public_count": 0,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-10 07:33:40",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261210_072917_tiktok_story_880036106_gautrucden_v1_s361_p6.mp4",
+        "caption": "👀 Tránh Xa Xe Tải Chở Hình Nhân Giấy (Phần 6/6 - Kết) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+        "hashtags": "#tranhxaxetaichohinhnhangiay #phan6 #hoathinhgautrucden #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-10 00:00:27",
       "machine_arch": "x86_64",
@@ -218,17 +234,6 @@
         "post_confirmed": true,
         "switched_public_count": 3,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:31:54",
-      "machine_arch": "x86_64",
-      "event_type": "upload_error",
-      "channel": "audio_dem_khuyen",
-      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
-      "details": {
-        "video_file": "20261208_132814_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
-        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
       }
     }
   ]
