@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-10 13:12:55",
+    "timestamp": "2026-12-10 13:34:59",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "audio_dem_khuyen",
+    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261210_130357_tiktok_story_7716543187413650695.mp4",
-      "caption": "🤣 Mẹ muốn ly hôn với bố con — Pha xử lý đi vào lòng đất của hai mẹ con! \"Bây giờ thật khó để vượt qua điều đó, nhưng con đã khiến người khác gặp khó khăn khi ly hôn...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #giadinhhaihuoc #tiktokvn",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 3,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261210_133106_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-10 13:34:59",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261210_133106_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      }
+    },
     {
       "timestamp": "2026-12-10 13:12:55",
       "machine_arch": "x86_64",
@@ -217,22 +223,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 0,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 00:18:54",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261209_001226_tiktok_story_7683136697068031252.mp4",
-        "caption": "⚔️ tin vào khoa học. \"Những mầm non bồng bềnh trong mây mù tụ tập lại tuổi thọ của vài cơn gió và sấm sét...\" Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
-        "hashtags": "#tutien #huyenhuyen #tienhiep #xuyenkhong #hethongtutien #tomtathoathinh3d #xuhuongtiktok #tiktokvn",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
