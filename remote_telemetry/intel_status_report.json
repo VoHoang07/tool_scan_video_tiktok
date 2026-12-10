@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-10 08:24:45",
+    "timestamp": "2026-12-10 08:50:36",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "audio_dem_khuyen",
+    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261210_081937_tiktok_story_7681979123090164999.mp4",
-      "caption": "😂 Có quá đáng để đòi hỏi món quà này không?. \"Cậu chỉ đạt được vài điểm trong bài kiểm tra và cậu vẫn muốn có tiền để làm đẹp khuôn mặt của m...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-      "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #tinhhuonghaihuoc #haihuocmoingay #doisonggiadinh #viral #foryou",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 2,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261210_084705_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-10 08:50:36",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261210_084705_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
+        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      }
+    },
     {
       "timestamp": "2026-12-10 08:24:45",
       "machine_arch": "x86_64",
@@ -214,22 +220,6 @@
         "video_file": "20261208_233902_tiktok_story_7681717580997889288.mp4",
         "caption": "🥰 Nhật ký gia đình siêu lầy: Con bé này không hiểu được. \"Lẽ ra con nên đi ngủ một mình từ lâu rồi...\" Xem phản ứng của bé ở cuối video mà cười xỉu! Mọi người chấm độ lém lỉnh này mấy điểm?",
         "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #xuhuongtiktok #tiktokvn",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 23:07:05",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "video_AI_hay",
-      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
-      "details": {
-        "video_file": "20261208_230207_tiktok_story_880035906_gautrucden_v1_s359_p6.mp4",
-        "caption": "🔥 Đừng Để Dê Hát Chèo (Phần 6/7) — Series hoạt hình Gấu Trúc Đen cực cuốn, bạn đoán được chuyện gì sắp xảy ra chưa?",
-        "hashtags": "#dungdedehatcheo #phan6 #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh #fyp #hoathinh",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
