@@ -689,7 +689,8 @@
     "880035106",
     "7694287718003592455",
     "990011902",
-    "7322644180889603330"
+    "7322644180889603330",
+    "880033607"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1257,7 +1258,8 @@
     "gautrucden_yt_RP1a236NwdI_p6",
     "gautrucden_yt_2jNgw11YzQ0_p6",
     "bongcuc_yt_rVdYOsTHDrE_p2",
-    "7167737758222535450"
+    "7167737758222535450",
+    "gautrucden_yt_oewADycnZYk_p7"
   ],
   "items": [
     {
@@ -7669,6 +7671,16 @@
       "source_url": "https://www.tiktok.com/@huyencontent/video/7322644180889603330",
       "output_filename": "tu_chan_gioi/ready/20261211_092227_tiktok_story_7322644180889603330.mp4",
       "crawled_at": "2026-12-11T09:22:31"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880033607",
+      "sound_id": "gautrucden_yt_oewADycnZYk_p7",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=oewADycnZYk&t=1531s",
+      "output_filename": "video_AI_hay/ready/20261211_121421_tiktok_story_880033607_gautrucden_v1_s336_p7.mp4",
+      "crawled_at": "2026-12-11T12:15:33"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"

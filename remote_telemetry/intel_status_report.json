@@ -1,14 +1,14 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-11 09:26:06",
+    "timestamp": "2026-12-11 12:20:47",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "tu_chan_gioi",
-    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261211_092227_tiktok_story_7322644180889603330.mp4",
-      "caption": "🐉 Ngồi mong MONO đăng lại 😂 — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
-      "hashtags": "#tuchangioi #tutien #huyenhuyen #hethongtutien #tomtathoathinh3d #animehay #foryou #fyp",
+      "video_file": "20261211_121421_tiktok_story_880033607_gautrucden_v1_s336_p7.mp4",
+      "caption": "👀 Tuyệt Đối Không Được Nhắc Đến Số 5! Nếu Không (Phần 7/10) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+      "hashtags": "#tuyetdoikhongduocnhacdenso5neukhon #phan7 #fyp #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong",
       "deleted_posts": [],
       "post_confirmed": true,
       "switched_public_count": 3,
@@ -16,6 +16,22 @@
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-11 12:20:47",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261211_121421_tiktok_story_880033607_gautrucden_v1_s336_p7.mp4",
+        "caption": "👀 Tuyệt Đối Không Được Nhắc Đến Số 5! Nếu Không (Phần 7/10) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+        "hashtags": "#tuyetdoikhongduocnhacdenso5neukhon #phan7 #fyp #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-11 09:26:06",
       "machine_arch": "x86_64",
@@ -213,22 +229,6 @@
       "details": {
         "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-09 23:05:52",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "video_AI_hay",
-      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
-      "details": {
-        "video_file": "20261209_230217_tiktok_story_880034106_gautrucden_v1_s341_p6.mp4",
-        "caption": "🔥 Ác Quỷ Nửa Mặt Bắt Thịt Người (Phần 6/8) — Series hoạt hình Gấu Trúc Đen cực cuốn, bạn đoán được chuyện gì sắp xảy ra chưa?",
-        "hashtags": "#acquynuamatbatthitnguoi #phan6 #cotichkybi #gautrucden #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
