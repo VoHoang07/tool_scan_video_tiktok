@@ -1,14 +1,14 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-11 14:14:54",
+    "timestamp": "2026-12-11 23:07:09",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "tu_chan_gioi",
-    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261211_141112_tiktok_story_7201793153282886939.mp4",
-      "caption": "🐉 Chẳng mong cổ tích hoang đường Chỉ mơ giấc mộng đời thường có anh. Studio: Phương Nguyễn - Củ Chi — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
-      "hashtags": "#tutien #huyenhuyen #tienhiep #xuyenkhong #hethongtutien #tomtathoathinh3d #xh #xuhuongtiktok",
+      "video_file": "20261211_230218_tiktok_story_880036007_gautrucden_v1_s360_p7.mp4",
+      "caption": "👀 Phật Ra Tay Diệt Trừ Kẻ Ác (Phần 7/9) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+      "hashtags": "#phatrataydiettrukeac #phan7 #fyp #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong",
       "deleted_posts": [],
       "post_confirmed": true,
       "switched_public_count": 3,
@@ -16,6 +16,22 @@
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-11 23:07:09",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261211_230218_tiktok_story_880036007_gautrucden_v1_s360_p7.mp4",
+        "caption": "👀 Phật Ra Tay Diệt Trừ Kẻ Ác (Phần 7/9) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
+        "hashtags": "#phatrataydiettrukeac #phan7 #fyp #hoathinh #cotichkybi #gautrucden #chuyenke #xuhuong",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-11 14:14:54",
       "machine_arch": "x86_64",
@@ -212,22 +228,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 2,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 07:33:40",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "video_AI_hay",
-      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
-      "details": {
-        "video_file": "20261210_072917_tiktok_story_880036106_gautrucden_v1_s361_p6.mp4",
-        "caption": "👀 Tránh Xa Xe Tải Chở Hình Nhân Giấy (Phần 6/6 - Kết) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
-        "hashtags": "#tranhxaxetaichohinhnhangiay #phan6 #hoathinhgautrucden #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 0,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
