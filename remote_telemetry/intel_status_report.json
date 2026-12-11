@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-11 23:49:40",
+    "timestamp": "2026-12-12 00:04:58",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261211_235742_tiktok_story_7665277201700359431.mp4",
+      "caption": "🤣 Fatty, bạn đã trưởng thành về kỹ năng — Pha xử lý đi vào lòng đất của hai mẹ con! \"Mình đang ở trong thế giới mũm mĩm của sách...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+      "hashtags": "#chamcon #babyai #giadinhhaihuoc #doisonggiadinh #mevabe #cuoixiu #foryou #fyp",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 0,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-12 00:04:58",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261211_235742_tiktok_story_7665277201700359431.mp4",
+        "caption": "🤣 Fatty, bạn đã trưởng thành về kỹ năng — Pha xử lý đi vào lòng đất của hai mẹ con! \"Mình đang ở trong thế giới mũm mĩm của sách...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+        "hashtags": "#chamcon #babyai #giadinhhaihuoc #doisonggiadinh #mevabe #cuoixiu #foryou #fyp",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-11 23:49:40",
       "machine_arch": "x86_64",
@@ -204,22 +225,6 @@
         "video_file": "20261210_130357_tiktok_story_7716543187413650695.mp4",
         "caption": "🤣 Mẹ muốn ly hôn với bố con — Pha xử lý đi vào lòng đất của hai mẹ con! \"Bây giờ thật khó để vượt qua điều đó, nhưng con đã khiến người khác gặp khó khăn khi ly hôn...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
         "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #giadinhhaihuoc #tiktokvn",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:13:10",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "video_AI_hay",
-      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
-      "details": {
-        "video_file": "20261210_120824_tiktok_story_880034906_gautrucden_v1_s349_p6.mp4",
-        "caption": "👀 Đám Cưới Hình Nhân Giấy (Phần 6/9) — Cú bẻ lái không ai ngờ tới trong phần này, vào xem ngay nhé!",
-        "hashtags": "#damcuoihinhnhangiay #phan6 #cotichkybi #gautrucden #chuyenke #xuhuong #hoathinhgautrucden #phimhoathinh",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
