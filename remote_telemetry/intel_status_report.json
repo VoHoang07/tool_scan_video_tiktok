@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-12 07:38:34",
+    "timestamp": "2026-12-12 08:12:06",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "video_AI_hay",
-    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261212_073314_tiktok_story_880034307_gautrucden_v1_s343_p7.mp4",
-      "caption": "🌙 Dê Đen Thành Tinh Tuyệt Đối Không Mở Cửa Khi Nó Gõ — Câu chuyện hoạt hình cuốn không rời mắt từ giây đầu tiên!",
-      "hashtags": "#dedenthanhtinhtuyetdoikhongmocuakh #phan7 #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden #chuyenke",
+      "video_file": "20261212_080429_tiktok_story_7638286071943531783.mp4",
+      "caption": "😂 Fatty, cậu xì hơi một chút. \"Tại sao cái rắm này lại đập vào mũi mình nhiều đến thế...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+      "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #fyp #xh",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 3,
+      "switched_public_count": 2,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-12 08:12:06",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261212_080429_tiktok_story_7638286071943531783.mp4",
+        "caption": "😂 Fatty, cậu xì hơi một chút. \"Tại sao cái rắm này lại đập vào mũi mình nhiều đến thế...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #fyp #xh",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 2,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-12 07:38:34",
       "machine_arch": "x86_64",
@@ -218,17 +234,6 @@
         "post_confirmed": true,
         "switched_public_count": 0,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 13:34:59",
-      "machine_arch": "x86_64",
-      "event_type": "upload_error",
-      "channel": "audio_dem_khuyen",
-      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
-      "details": {
-        "video_file": "20261210_133106_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_daylight.mp4",
-        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
       }
     }
   ]
