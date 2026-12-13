@@ -704,7 +704,10 @@
     "7705953235890228501",
     "7451823387149683975",
     "880035607",
-    "7685348848813821192"
+    "7685348848813821192",
+    "7566808633963515144",
+    "880035907",
+    "7716318195551833345"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1287,7 +1290,10 @@
     "7705953293973244679",
     "7451823427704785665",
     "gautrucden_yt_8zSR7mEwDcc_p7",
-    "7685348934625135377"
+    "7685348934625135377",
+    "7566808676984572673",
+    "gautrucden_yt_pFFpAKfH9Ac_p7",
+    "7716318238820354834"
   ],
   "items": [
     {
@@ -7869,6 +7875,36 @@
       "source_url": "https://www.tiktok.com/@lin_cen_ling/video/7685348848813821192",
       "output_filename": "baby_AI/ready/20261213_084307_tiktok_story_7685348848813821192.mp4",
       "crawled_at": "2026-12-13T08:47:14"
+    },
+    {
+      "channel": "tu_chan_gioi",
+      "video_id": "7566808633963515144",
+      "sound_id": "7566808676984572673",
+      "platform": "tiktok",
+      "genre": "tiennghich",
+      "source_url": "https://www.tiktok.com/@tiktoktrung43/video/7566808633963515144",
+      "output_filename": "tu_chan_gioi/ready/20261213_092758_tiktok_story_7566808633963515144.mp4",
+      "crawled_at": "2026-12-13T09:28:05"
+    },
+    {
+      "channel": "video_AI_hay",
+      "video_id": "880035907",
+      "sound_id": "gautrucden_yt_pFFpAKfH9Ac_p7",
+      "platform": "tiktok",
+      "genre": "channel_1_ai_animation",
+      "source_url": "https://www.youtube.com/watch?v=pFFpAKfH9Ac&t=1424s",
+      "output_filename": "video_AI_hay/ready/20261213_121155_tiktok_story_880035907_gautrucden_v1_s359_p7.mp4",
+      "crawled_at": "2026-12-13T12:12:49"
+    },
+    {
+      "channel": "baby_AI",
+      "video_id": "7716318195551833345",
+      "sound_id": "7716318238820354834",
+      "platform": "tiktok",
+      "genre": "ai萌娃",
+      "source_url": "https://www.tiktok.com/@jean131419/video/7716318195551833345",
+      "output_filename": "baby_AI/ready/20261213_125557_tiktok_story_7716318195551833345.mp4",
+      "crawled_at": "2026-12-13T13:00:17"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
