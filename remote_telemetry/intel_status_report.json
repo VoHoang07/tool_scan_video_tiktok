@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-13 14:19:36",
+    "timestamp": "2026-12-13 23:03:27",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "tu_chan_gioi",
-    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+    "channel": "video_AI_hay",
+    "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
     "details": {
-      "video_file": "20261213_092758_tiktok_story_7566808633963515144.mp4",
-      "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Lại một bộ phim mới được lên sóng \" Mãng Hoang Kỷ \". Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
-      "hashtags": "#tuchangioi #tutien #huyenhuyen #hoathinh3dtrungquoc #aitutien #tiennghich #viral #foryou",
+      "video_file": "20261213_121155_tiktok_story_880035907_gautrucden_v1_s359_p7.mp4",
+      "caption": "🐼 Đừng Để Dê Hát Chèo — Tình tiết ngày càng gay cấn, xem đến cuối để không bỏ lỡ manh mối quan trọng nhé!",
+      "hashtags": "#dungdedehatcheo #phan7 #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden #chuyenke",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 3,
+      "switched_public_count": 0,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-13 23:03:27",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "video_AI_hay",
+      "screenshot": "remote_telemetry/latest_upload_video_AI_hay.jpg",
+      "details": {
+        "video_file": "20261213_121155_tiktok_story_880035907_gautrucden_v1_s359_p7.mp4",
+        "caption": "🐼 Đừng Để Dê Hát Chèo — Tình tiết ngày càng gay cấn, xem đến cuối để không bỏ lỡ manh mối quan trọng nhé!",
+        "hashtags": "#dungdedehatcheo #phan7 #phimhoathinh #fyp #hoathinh #cotichkybi #gautrucden #chuyenke",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-13 14:19:36",
       "machine_arch": "x86_64",
@@ -228,17 +244,6 @@
         "post_confirmed": true,
         "switched_public_count": 0,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 23:49:40",
-      "machine_arch": "x86_64",
-      "event_type": "upload_error",
-      "channel": "audio_dem_khuyen",
-      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
-      "details": {
-        "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
       }
     }
   ]
