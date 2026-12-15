@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-15 13:04:58",
+    "timestamp": "2026-12-15 23:42:08",
     "machine_arch": "x86_64",
     "event_type": "upload",
     "channel": "baby_AI",
     "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261215_125844_tiktok_story_7641472538622561544.mp4",
-      "caption": "😂 Anh ơi, anh có rảnh không? Tôi bị đánh à?. \"Ai táo bạo như vậy và có bao nhiêu người...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-      "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #tiktokvn #xuhuong",
+      "video_file": "20261215_233700_tiktok_story_7637374720085691666.mp4",
+      "caption": "🤣 Béo ơi, lại bị lừa rồi — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tất cả đều đến từ thần gà, và hoàn toàn không có sự tấn công nào vào thần cả, mình già béo...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+      "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #tiktokvn",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 3,
+      "switched_public_count": 0,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-15 23:42:08",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261215_233700_tiktok_story_7637374720085691666.mp4",
+        "caption": "🤣 Béo ơi, lại bị lừa rồi — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tất cả đều đến từ thần gà, và hoàn toàn không có sự tấn công nào vào thần cả, mình già béo...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+        "hashtags": "#embehaihuoc #chamcon #babyai #mevabe #cuoixiu #phimnganhai #giadinhhaihuoc #tiktokvn",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 0,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-15 13:04:58",
       "machine_arch": "x86_64",
@@ -223,22 +239,6 @@
       "details": {
         "video_file": "20261213_092758_tiktok_story_7566808633963515144.mp4",
         "error": "Page.goto: Target page, context or browser has been closed"
-      }
-    },
-    {
-      "timestamp": "2026-12-13 08:51:05",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261213_084307_tiktok_story_7685348848813821192.mp4",
-        "caption": "🥰 Nhật ký gia đình siêu lầy: Họ đến từ Trung Quốc. Đừng bướng bỉnh. \"Không chỉ mặt trăng, mặt trời mà bầu trời cũng thuộc về Trung Quốc, Nếu không, nếu cô gái không...\" Xem phản ứng của bé ở cuối video mà cười xỉu! Mọi người chấm độ lém lỉnh này mấy điểm?",
-        "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #xuhuongtiktok #tiktokvn",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 2,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
