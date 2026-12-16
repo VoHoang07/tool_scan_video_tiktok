@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-16 23:49:01",
+    "timestamp": "2026-12-17 00:07:14",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261216_235821_tiktok_story_7684433084653112594.mp4",
+      "caption": "🤣 Anh vẫn muốn cõng tôi sau lưng à? Huh, tôi chỉ muốn xem hai người muốn làm gì thôi thôi🤭 — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tại sao nó lại khó khăn như vậy...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+      "hashtags": "#chamcon #babyai #giadinhhaihuoc #giaitritiktok #embecute #tinhhuonghaihuoc #xh #xuhuongtiktok",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 3,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-17 00:07:14",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261216_235821_tiktok_story_7684433084653112594.mp4",
+        "caption": "🤣 Anh vẫn muốn cõng tôi sau lưng à? Huh, tôi chỉ muốn xem hai người muốn làm gì thôi thôi🤭 — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tại sao nó lại khó khăn như vậy...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
+        "hashtags": "#chamcon #babyai #giadinhhaihuoc #giaitritiktok #embecute #tinhhuonghaihuoc #xh #xuhuongtiktok",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-16 23:49:01",
       "machine_arch": "x86_64",
@@ -209,22 +230,6 @@
         "video_file": "20261213_233446_tiktok_story_7688307280831352084.mp4",
         "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Tu sĩ vấn đỉnh đời đầu. Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
         "hashtags": "#tuchangioi #tutien #huyenhuyen #hoathinh3dtrungquoc #aitutien #tiennghich #xuhuong #viral",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-13 23:18:44",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261213_125557_tiktok_story_7716318195551833345.mp4",
-        "caption": "🥰 Nhật ký gia đình siêu lầy: Pha xử lý đi vào lòng đất của em bé tinh nghịch trong gia đình. Xem phản ứng của bé ở cuối video mà cười xỉu! Mọi người chấm độ lém lỉnh này mấy điểm?",
-        "hashtags": "#embehaihuoc #chamcon #babyai #embecute #tinhhuonghaihuoc #haihuocmoingay #giadinhhaihuoc #viral",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
