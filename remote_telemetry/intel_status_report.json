@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-17 23:26:27",
+    "timestamp": "2026-12-17 23:46:49",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "audio_dem_khuyen",
+    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
     "details": {
-      "video_file": "20261217_231738_tiktok_story_7716912126744382721.mp4",
-      "caption": "🤣 Bố tôi là người đỉnh cao. Việc học hành của mẹ bé Chen Bei hóa ra là nhờ — Pha xử lý đi vào lòng đất của hai mẹ con! \"Bố ôm mẹ nhưng mẹ không được ăn thức ăn cho chó...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #tinhhuonghaihuoc #haihuocmoingay #doisonggiadinh #xh #xuhuongtiktok",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 3,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
+      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-17 23:46:49",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "audio_dem_khuyen",
+      "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+      "details": {
+        "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
+        "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      }
+    },
     {
       "timestamp": "2026-12-17 23:26:27",
       "machine_arch": "x86_64",
@@ -219,22 +225,6 @@
         "video_file": "20261214_233147_tiktok_story_7066579815658196251.mp4",
         "caption": "🐉 AE tin tôi đi🙈 — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
         "hashtags": "#tienhiep #tuchangioi #tutien #tomtathoathinh3d #animehay #phimhoathinh3d #xh #xuhuongtiktok",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:49:53",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261214_124407_tiktok_story_7702111206357617938.mp4",
-        "caption": "🤣 Em bé trung lưu dễ thương hát \"Bài hát chúc mừng sinh nhật\" — Pha xử lý đi vào lòng đất của hai mẹ con! \"Hãy để âm nhạc của những chú chim xinh đẹp đánh dấu cuộc xổ số cho cậu...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-        "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #tinhhuonghaihuoc #haihuocmoingay #doisonggiadinh #xuhuongtiktok #tiktokvn",
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
