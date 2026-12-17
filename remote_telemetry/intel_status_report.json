@@ -1,21 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-17 00:07:14",
+    "timestamp": "2026-12-17 08:21:50",
     "machine_arch": "x86_64",
     "event_type": "upload",
     "channel": "baby_AI",
     "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261216_235821_tiktok_story_7684433084653112594.mp4",
-      "caption": "🤣 Anh vẫn muốn cõng tôi sau lưng à? Huh, tôi chỉ muốn xem hai người muốn làm gì thôi thôi🤭 — Pha xử lý đi vào lòng đất của hai mẹ con! \"Tại sao nó lại khó khăn như vậy...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#chamcon #babyai #giadinhhaihuoc #giaitritiktok #embecute #tinhhuonghaihuoc #xh #xuhuongtiktok",
+      "video_file": "20261217_081524_tiktok_story_7717536076671356180.mp4",
+      "caption": "😂 Yu Ye × Em bé dễ thương | Bố tôi đỉnh cao (cậu bé háu ăn đánh thức bố, còn bé Chen thì vội vàng ăn). \"Anh ấy tới đây để gọi con đi làm, đồ nhóc hôi hám...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+      "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #fyp #xh",
       "deleted_posts": [],
       "post_confirmed": true,
-      "switched_public_count": 3,
+      "switched_public_count": 2,
       "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-17 08:21:50",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261217_081524_tiktok_story_7717536076671356180.mp4",
+        "caption": "😂 Yu Ye × Em bé dễ thương | Bố tôi đỉnh cao (cậu bé háu ăn đánh thức bố, còn bé Chen thì vội vàng ăn). \"Anh ấy tới đây để gọi con đi làm, đồ nhóc hôi hám...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #fyp #xh",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 2,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-17 00:07:14",
       "machine_arch": "x86_64",
@@ -218,22 +234,6 @@
       "details": {
         "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-13 23:38:30",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261213_233446_tiktok_story_7688307280831352084.mp4",
-        "caption": "🔥 Huyền huyễn tu tiên cực cuốn: Tu sĩ vấn đỉnh đời đầu. Tưởng là phế vật dưới đáy tông môn, ai ngờ lại ẩn giấu huyết mạch chấn động thiên địa! Các đạo hữu chấm bộ này mấy điểm?",
-        "hashtags": "#tuchangioi #tutien #huyenhuyen #hoathinh3dtrungquoc #aitutien #tiennghich #xuhuong #viral",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
