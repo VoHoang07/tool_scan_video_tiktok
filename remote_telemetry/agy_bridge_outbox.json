@@ -1,44 +1,52 @@
 {
-  "updated_at": "2026-12-11 16:47:35",
+  "updated_at": "2026-12-18 08:11:12",
   "latest_result": {
-    "cmd_id": "heartbeat_1796982431",
-    "action": "periodic_heartbeat",
-    "executed_at": "2026-12-11 16:47:11",
-    "machine_arch": "x86_64",
-    "desktop_screenshot": null,
+    "cmd_id": "auto_evolve_93a988ca7e39",
+    "action": "auto_self_evolve_fix",
+    "executed_at": "2026-12-18 08:11:12",
+    "ai_fix_report": {
+      "error_hash": "93a988ca7e39",
+      "log_file": "daemon_24_7.log",
+      "error_line": "yt_dlp.utils.DownloadError: \u001b[0;31mERROR:\u001b[0m [youtube] pLFB1MQpAns: Requested format is not available. Use --list-formats for a list of available formats",
+      "agy_exit_code": 1,
+      "agy_fix_summary": "",
+      "timestamp": "2026-12-18 08:11:12"
+    },
     "system_health": {
-      "timestamp": "2026-12-11 16:47:21",
+      "timestamp": "2026-12-18 08:11:12",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
-      "stream1_running": false,
+      "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 9145.7,
-      "processes": [],
-      "recent_daemon_log_tail": [
-        "[16:44:29] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang cắt & xóa nguồn [Phật Ra Tay Diệt Trừ Kẻ Ác - Phần 7/9] (speed=1.211x, pitch=1.042x, crop=0.902x0.784)...",
-        "[16:44:29] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang cắt & xóa nguồn [Phật Ra Tay Diệt Trừ Kẻ Ác - Phần 7/9] (speed=1.211x, pitch=1.042x, crop=0.902x0.784)...",
-        "[16:45:19] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
-        "[16:45:19] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
-        "[16:45:19] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[16:45:19] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[16:45:19] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[16:45:19] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[16:45:19] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
-        "[16:45:19] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
-        "[16:45:30] [INFO] tiktok_pipeline: [Auto-Revive Watchdog] Phát hiện Cửa sổ Terminal Công tắc 3 (--stream-filter24h) đang dừng trên máy Intel -> Đang tự động khởi động lại Cửa sổ Công tắc 3 trực tiếp trên Terminal...",
-        "[16:45:30] [INFO] tiktok_pipeline: [Auto-Revive Watchdog] Phát hiện Cửa sổ Terminal Công tắc 3 (--stream-filter24h) đang dừng trên máy Intel -> Đang tự động khởi động lại Cửa sổ Công tắc 3 trực tiếp trên Terminal...",
-        "[16:46:19] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
-        "[16:46:19] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
-        "[16:46:19] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[16:46:19] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[16:46:19] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[16:46:19] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[16:46:19] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
-        "[16:46:19] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))"
+      "lock_file_age_seconds": 25.4,
+      "processes": [
+        "5057 38-07:31:40 ./venv/bin/python main.py --stream-filter24h",
+        "1661 38-08:08:34 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
-      "ps_error": "Command '['ps', '-Ao', 'pid,etime,command']' timed out after 8 seconds",
-      "lock_file_content": "idle"
+      "recent_daemon_log_tail": [
+        "[08:04:38] [INFO] tiktok_pipeline: TTS #16 [29.10s-30.56s | gốc=1.88s]: rate=+18%, atempo=1.00x -> 1.46s",
+        "[08:04:40] [INFO] tiktok_pipeline: TTS #17 [31.98s-33.49s | gốc=1.98s]: rate=+18%, atempo=1.00x -> 1.51s",
+        "[08:04:42] [INFO] tiktok_pipeline: TTS #18 [33.96s-34.45s | gốc=0.90s]: rate=+18%, atempo=1.00x -> 0.49s",
+        "[08:04:45] [INFO] tiktok_pipeline: TTS #19 [35.70s-37.15s | gốc=1.66s]: rate=+18%, atempo=1.00x -> 1.45s",
+        "[08:04:47] [INFO] tiktok_pipeline: TTS #20 [39.02s-40.37s | gốc=2.64s]: rate=+18%, atempo=1.00x -> 1.35s",
+        "[08:04:50] [INFO] tiktok_pipeline: TTS #21 [42.02s-43.57s | gốc=1.68s]: rate=+18%, atempo=1.00x -> 1.55s",
+        "[08:04:52] [INFO] tiktok_pipeline: TTS #22 [45.70s-46.79s | gốc=1.96s]: rate=+18%, atempo=1.00x -> 1.09s",
+        "[08:04:57] [INFO] tiktok_pipeline: TTS #23 [47.66s-48.69s | gốc=1.10s]: rate=+45%, atempo=1.17x -> 1.03s",
+        "[08:05:05] [INFO] tiktok_pipeline: TTS #24 [48.76s-51.01s | gốc=2.30s]: rate=+45%, atempo=1.08x -> 2.25s",
+        "[08:05:05] [INFO] tiktok_pipeline: === [5/5] GHÉP ÂM THANH & ĐÓNG PHỤ ĐỀ LÊN VIDEO (FFMPEG) ===",
+        "[08:05:05] [INFO] tiktok_pipeline: Thông số video gốc: 1280x720, thời lượng: 53.17s",
+        "[08:05:07] [INFO] tiktok_pipeline: Đã phát hiện vị trí sub gốc cần làm mờ: tâm Y=623px (86.5%), chiều cao=78px (peak_score=3105.1)",
+        "[08:05:07] [INFO] tiktok_pipeline: Đã tạo trục âm thanh lồng tiếng Việt: /Users/vohoang/Documents/tool_scan_video_tiktok/workspace_temp/crawler_candidates/tiktok_7695853383101484306/voiceover_track.wav",
+        "[08:05:07] [INFO] tiktok_pipeline: Đang trộn lồng tiếng Việt đè lên giọng nhân vật gốc (nền gốc=0.25, giọng Việt=1.35)...",
+        "[08:05:12] [INFO] tiktok_pipeline: Đang xóa tinh tế nét chữ sub gốc theo từng khung hình tại dải Y=[580..666]...",
+        "[08:05:56] [INFO] tiktok_pipeline: Đang burn phụ đề tiếng Việt `.ass` sắc nét lên nền video đã làm sạch chữ gốc...",
+        "[08:06:08] [INFO] tiktok_pipeline: Hoàn tất xuất bản video tại: /Users/vohoang/Documents/tool_scan_video_tiktok/output/baby_AI/ready/20261218_080320_tiktok_story_7695853383101484306.mp4",
+        "[08:06:08] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[08:06:08] [INFO] tiktok_pipeline: Đã cập nhật Master List CSV: /Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv (channel=baby_AI, file=baby_AI/ready/20261218_080320_tiktok_story_7695853383101484306.mp4, status=READY)",
+        "[08:06:08] [INFO] tiktok_pipeline: ==> Đã hoàn thành 1/1 video cho [baby_AI]: /Users/vohoang/Documents/tool_scan_video_tiktok/output/baby_AI/ready/20261218_080320_tiktok_story_7695853383101484306.mp4"
+      ],
+      "lock_file_content": "pid=5057 ts=1797556247"
     }
   }
 }
