@@ -1,16 +1,37 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-19 23:53:40",
+    "timestamp": "2026-12-20 08:17:56",
     "machine_arch": "x86_64",
-    "event_type": "upload_error",
-    "channel": "audio_dem_khuyen",
-    "screenshot": "remote_telemetry/latest_upload_error_audio_dem_khuyen.jpg",
+    "event_type": "upload",
+    "channel": "baby_AI",
+    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
     "details": {
-      "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
-      "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
+      "video_file": "20261220_081145_tiktok_story_7699660397741231380.mp4",
+      "caption": "😂 Mẹ ơi sao mẹ không truy đuổi mà chỉ ăn rau?. \"Vài ngày nữa mẹ phải về quê trông thật xinh đẹp và tươi sáng...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+      "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #viral #foryou",
+      "deleted_posts": [],
+      "post_confirmed": true,
+      "switched_public_count": 2,
+      "final_url": "https://www.tiktok.com/tiktokstudio/content"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-20 08:17:56",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "baby_AI",
+      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+      "details": {
+        "video_file": "20261220_081145_tiktok_story_7699660397741231380.mp4",
+        "caption": "😂 Mẹ ơi sao mẹ không truy đuổi mà chỉ ăn rau?. \"Vài ngày nữa mẹ phải về quê trông thật xinh đẹp và tươi sáng...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
+        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #viral #foryou",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 2,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-19 23:53:40",
       "machine_arch": "x86_64",
@@ -217,22 +238,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 08:21:50",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261217_081524_tiktok_story_7717536076671356180.mp4",
-        "caption": "😂 Yu Ye × Em bé dễ thương | Bố tôi đỉnh cao (cậu bé háu ăn đánh thức bố, còn bé Chen thì vội vàng ăn). \"Anh ấy tới đây để gọi con đi làm, đồ nhóc hôi hám...\" Tình huống dở khóc dở cười trong gia đình khiến ai xem cũng thấy bóng dáng mình ở trỏng! Nhà bạn có giống vậy không?",
-        "hashtags": "#babyai #giadinhhaihuoc #embehaihuoc #haihuocmoingay #doisonggiadinh #mevabe #fyp #xh",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 2,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
