@@ -1,14 +1,14 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-21 12:53:51",
+    "timestamp": "2026-12-21 14:38:42",
     "machine_arch": "x86_64",
     "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "channel": "tu_chan_gioi",
+    "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
     "details": {
-      "video_file": "20261221_124805_tiktok_story_7717904815375846677.mp4",
-      "caption": "🥰 Nhật ký gia đình siêu lầy: Cha tôi là một cầu thủ hàng đầu. Liệu Xiao Chen có tiềm năng chơi bóng?. \"Việc thay đổi bóng đá nam là tùy thuộc vào con...\" Xem phản ứng của bé ở cuối video mà cười xỉu! Mọi người chấm độ lém lỉnh này mấy điểm?",
-      "hashtags": "#chamcon #babyai #giadinhhaihuoc #giaitritiktok #embecute #tinhhuonghaihuoc #foryou #fyp",
+      "video_file": "20261221_143438_youtube_shorts_story_e6PKYkA_81k.mp4",
+      "caption": "🐉 \"Tiểu Sử Anh Hùng Võ Thị Sáu\" | 2D Animated Short Film | Phim hoạt hình lịch sử Việt Nam — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
+      "hashtags": "#huyenhuyen #tienhiep #tuchangioi #animehay #phimhoathinh3d #hoathinh3dtrungquoc #tutien #tiktokvn",
       "deleted_posts": [],
       "post_confirmed": true,
       "switched_public_count": 3,
@@ -16,6 +16,22 @@
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-21 14:38:42",
+      "machine_arch": "x86_64",
+      "event_type": "upload",
+      "channel": "tu_chan_gioi",
+      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
+      "details": {
+        "video_file": "20261221_143438_youtube_shorts_story_e6PKYkA_81k.mp4",
+        "caption": "🐉 \"Tiểu Sử Anh Hùng Võ Thị Sáu\" | 2D Animated Short Film | Phim hoạt hình lịch sử Việt Nam — Màn thức tỉnh linh căn và phản kích khiến toàn bộ cường giả phải khiếp sợ! Theo đạo hữu, main nên ẩn nhẫn hay đại khai sát giới?",
+        "hashtags": "#huyenhuyen #tienhiep #tuchangioi #animehay #phimhoathinh3d #hoathinh3dtrungquoc #tutien #tiktokvn",
+        "deleted_posts": [],
+        "post_confirmed": true,
+        "switched_public_count": 3,
+        "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      }
+    },
     {
       "timestamp": "2026-12-21 12:53:51",
       "machine_arch": "x86_64",
@@ -223,22 +239,6 @@
       "details": {
         "video_file": "20261130_234731_tiktok_story_990004501_bongcuc_v8_s45_p1_bg_mukbang.mp4",
         "error": "[AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`."
-      }
-    },
-    {
-      "timestamp": "2026-12-18 23:27:59",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "baby_AI",
-      "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
-      "details": {
-        "video_file": "20261218_231949_tiktok_story_7687285741285674260.mp4",
-        "caption": "🤣 Chỉ cần nói những gì tôi thường nói với bạn thôi🤣😂 ⁠ ______ ⁠ 🤣😂😅⁠ ⁠ 😂🤣😂 ⁠ — Pha xử lý đi vào lòng đất của hai mẹ con! \"Chỉ cần nói những gì mẹ thường nói với con...\" Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-        "hashtags": "#giadinhhaihuoc #embehaihuoc #chamcon #cuoixiu #phimnganhai #giaitritiktok #xuhuong #viral",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 3,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
   ]
