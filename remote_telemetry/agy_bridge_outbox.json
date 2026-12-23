@@ -1,47 +1,53 @@
 {
-  "updated_at": "2026-12-23 22:06:02",
+  "updated_at": "2026-12-23 23:17:50",
   "latest_result": {
-    "cmd_id": "heartbeat_1798038361",
-    "action": "periodic_heartbeat",
-    "executed_at": "2026-12-23 22:06:01",
-    "machine_arch": "x86_64",
-    "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
+    "cmd_id": "auto_evolve_8ef77faa5cf6",
+    "action": "auto_self_evolve_fix",
+    "executed_at": "2026-12-23 23:17:50",
+    "ai_fix_report": {
+      "error_hash": "8ef77faa5cf6",
+      "log_file": "daemon_24_7.log",
+      "error_line": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/vohoang/Documents/tool_scan_video_tiktok/workspace_temp/crawler_candidates/tiktok_7655642609485892882/tts_segments/seg_0000_raw.mp3'",
+      "agy_exit_code": 1,
+      "agy_fix_summary": "",
+      "timestamp": "2026-12-23 23:17:50"
+    },
     "system_health": {
-      "timestamp": "2026-12-23 22:06:02",
+      "timestamp": "2026-12-23 23:17:50",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 114131.0,
+      "lock_file_age_seconds": 373.7,
       "processes": [
-        "2512 03:00:46 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "2514 03:00:46 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "51698    00:13 ./venv/bin/python main.py --stream-upload --max-ready 5"
+        "2512 04:12:34 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "2514 04:12:34 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "70755    02:18 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
       "recent_daemon_log_tail": [
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/gausohai_splitter.py\", line 574, in ensure_youtube_full_video",
-        "    ydl.download([url])",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3710, in download",
-        "    self.__download_wrapper(self.extract_info)(",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3683, in wrapper",
-        "    res = func(*args, **kwargs)",
-        "          ^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
-        "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
-        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1746, in wrapper",
-        "    self.report_error(str(e), e.format_traceback())",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1162, in report_error",
-        "    self.trouble(f'{self._format_err(\"ERROR:\", self.Styles.ERROR)} {message}', *args, **kwargs)",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
-        "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
-        "yt_dlp.utils.DownloadError: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
-        "[22:06:00] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
-        "[22:06:00] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
-        "[2026-12-23 22:06:00] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
+        "[23:17:10] [INFO] tiktok_pipeline: Hashtags: #babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #xh #xuhuongtiktok",
+        "[23:17:10] [INFO] tiktok_pipeline: Hashtags: #babyai #giadinhhaihuoc #embehaihuoc #phimnganhai #giaitritiktok #embecute #xh #xuhuongtiktok",
+        "[23:17:10] [INFO] tiktok_pipeline: === [4/5] LỒNG TIẾNG VIỆT THEO KÊNH & CĂN CHỈNH TỐC ĐỘ (EDGE-TTS) ===",
+        "[23:17:10] [INFO] tiktok_pipeline: === [4/5] LỒNG TIẾNG VIỆT THEO KÊNH & CĂN CHỈNH TỐC ĐỘ (EDGE-TTS) ===",
+        "[23:17:10] [INFO] tiktok_pipeline: Cấu hình giọng kênh [baby_AI]: Giọng tự nhiên, đời thường, tếu táo, nhịp nhanh cuốn hút (voice=vi-VN-HoaiMyNeural, rate=+18%, pitch=+2Hz)",
+        "[23:17:10] [INFO] tiktok_pipeline: Cấu hình giọng kênh [baby_AI]: Giọng tự nhiên, đời thường, tếu táo, nhịp nhanh cuốn hút (voice=vi-VN-HoaiMyNeural, rate=+18%, pitch=+2Hz)",
+        "[23:17:10] [INFO] tiktok_pipeline: Đang tổng hợp giọng đọc tiếng Việt bằng edge-tts (Giọng: vi-VN-HoaiMyNeural, Tốc độ gốc: +18%, Độ trầm/cao: +2Hz) cho 23 câu thoại...",
+        "[23:17:10] [INFO] tiktok_pipeline: Đang tổng hợp giọng đọc tiếng Việt bằng edge-tts (Giọng: vi-VN-HoaiMyNeural, Tốc độ gốc: +18%, Độ trầm/cao: +2Hz) cho 23 câu thoại...",
+        "[23:17:14] [INFO] tiktok_pipeline: TTS #00 [00.14s-01.24s | gốc=1.16s]: rate=+45%, atempo=1.60x -> 1.10s",
+        "[23:17:14] [INFO] tiktok_pipeline: TTS #00 [00.14s-01.24s | gốc=1.16s]: rate=+45%, atempo=1.60x -> 1.10s",
+        "[23:17:26] [INFO] tiktok_pipeline: TTS #00 [00.00s-01.24s | gốc=1.26s]: rate=+45%, atempo=1.60x -> 1.24s",
+        "[23:17:26] [INFO] tiktok_pipeline: TTS #00 [00.00s-01.24s | gốc=1.26s]: rate=+45%, atempo=1.60x -> 1.24s",
+        "[23:17:30] [INFO] tiktok_pipeline: TTS #01 [01.30s-02.71s | gốc=1.44s]: rate=+45%, atempo=1.36x -> 1.41s",
+        "[23:17:30] [INFO] tiktok_pipeline: TTS #01 [01.30s-02.71s | gốc=1.44s]: rate=+45%, atempo=1.36x -> 1.41s",
+        "[23:17:31] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[23:17:31] [INFO] tiktok_pipeline: [Công tắc 3 - Bộ lọc 24h & Lướt FYP] Công tắc 3 đang TẮT — giữ nguyên cửa sổ Terminal ở chế độ chờ (Sẵn sàng chạy ngay khi bật Công tắc 3)...",
+        "[23:17:42] [INFO] tiktok_pipeline: TTS #01 [01.34s-02.08s | gốc=0.80s]: rate=+45%, atempo=1.60x -> 0.74s",
+        "[23:17:42] [INFO] tiktok_pipeline: TTS #01 [01.34s-02.08s | gốc=0.80s]: rate=+45%, atempo=1.60x -> 0.74s",
+        "[23:17:44] [INFO] tiktok_pipeline: TTS #02 [02.98s-04.32s | gốc=1.36s]: rate=+45%, atempo=1.60x -> 1.34s",
+        "[23:17:44] [INFO] tiktok_pipeline: TTS #02 [02.98s-04.32s | gốc=1.36s]: rate=+45%, atempo=1.60x -> 1.34s"
       ],
-      "lock_file_content": "idle"
+      "lock_file_content": "pid=69602 ts=1798042297"
     }
   }
 }

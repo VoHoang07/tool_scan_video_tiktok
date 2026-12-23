@@ -361,6 +361,15 @@
 
 ---
 
+### [BUG-031] Runtime Error trong daemon_24_7.log (hash: `8ef77faa5cf6`)
+- **Thời gian**: 2026-12-23 23:17:50
+- **Triệu chứng**: FileNotFoundError: [Errno 2] No such file or directory: '/Users/vohoang/Documents/tool_scan_video_tiktok/workspace_temp/crawler_candidates/tiktok_7655642609485892882/tts_segments/seg_0000_raw.mp3'
+- **Nguyên nhân gốc rễ**: Ngoại lệ phát sinh trong `daemon_24_7.log` trên máy Mac Intel.
+- **Cách khắc phục & File đã sửa**: Đã tự động phân tích và vá lỗi qua AGY Self-Heal.
+- **Luật Miễn Dịch Vĩnh Viễn**: Bọc kiểm tra ngoại lệ/timeout và tuân thủ chuẩn chống tái phát lỗi trong AGENT.md.
+
+---
+
 ## 🔄 3. GIAO THỨC GHI NHẬN LỖI MỚI (AUTO-EVOLUTION PROTOCOL)
 
 Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_intel_bridge.py`), thêm một mục mới theo đúng chuẩn sau ở cuối Mục 2:
