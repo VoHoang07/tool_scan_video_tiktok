@@ -379,6 +379,15 @@
 
 ---
 
+### [BUG-033] Runtime Error trong daemon_24_7.log (hash: `3b8d9183c37b`)
+- **Thời gian**: 2026-12-23 23:51:30
+- **Triệu chứng**: [23:49:39] [ERROR] tiktok_pipeline: [Dòng 1 - Lịch Đăng Video] Lỗi tự động đăng kênh [audio_dem_khuyen] khung 23:45: [AUTH-EXPIRED] Phiên đăng nhập TikTok của kênh [audio_dem_khuyen] đã hết hạn (hiện màn hình Đăng nhập). Vui lòng chạy lại `./venv/bin/python main.py --login-channel audio_dem_khuyen`.
+- **Nguyên nhân gốc rễ**: Ngoại lệ phát sinh trong `daemon_24_7.log` trên máy Mac Intel.
+- **Cách khắc phục & File đã sửa**: Đã tự động phân tích và vá lỗi qua AGY Self-Heal.
+- **Luật Miễn Dịch Vĩnh Viễn**: Bọc kiểm tra ngoại lệ/timeout và tuân thủ chuẩn chống tái phát lỗi trong AGENT.md.
+
+---
+
 ## 🔄 3. GIAO THỨC GHI NHẬN LỖI MỚI (AUTO-EVOLUTION PROTOCOL)
 
 Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_intel_bridge.py`), thêm một mục mới theo đúng chuẩn sau ở cuối Mục 2:
