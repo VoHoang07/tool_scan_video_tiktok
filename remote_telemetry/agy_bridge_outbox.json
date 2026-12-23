@@ -1,44 +1,54 @@
 {
-  "updated_at": "2026-12-20 12:48:59",
+  "updated_at": "2026-12-23 19:23:10",
   "latest_result": {
-    "cmd_id": "heartbeat_1797745716",
-    "action": "periodic_heartbeat",
-    "executed_at": "2026-12-20 12:48:36",
-    "machine_arch": "x86_64",
-    "desktop_screenshot": null,
+    "cmd_id": "auto_evolve_1caac26740e7",
+    "action": "auto_self_evolve_fix",
+    "executed_at": "2026-12-23 19:23:10",
+    "ai_fix_report": {
+      "error_hash": "1caac26740e7",
+      "log_file": "daemon_24_7.log",
+      "error_line": "yt_dlp.utils.DownloadError: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
+      "agy_exit_code": 1,
+      "agy_fix_summary": "",
+      "timestamp": "2026-12-23 19:23:10"
+    },
     "system_health": {
-      "timestamp": "2026-12-20 12:48:47",
+      "timestamp": "2026-12-23 19:23:10",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
-      "stream1_running": false,
-      "stream2_running": false,
+      "stream1_running": true,
+      "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 143.9,
-      "processes": [],
-      "recent_daemon_log_tail": [
-        "[12:44:06] [INFO] tiktok_pipeline: TTS #03 [27.18s-28.72s | gốc=1.56s]: rate=+45%, atempo=1.60x -> 1.54s",
-        "[12:44:21] [INFO] tiktok_pipeline: TTS #04 [29.22s-31.16s | gốc=1.96s]: rate=+45%, atempo=1.16x -> 1.94s",
-        "[12:44:26] [INFO] tiktok_pipeline: TTS #05 [37.14s-38.88s | gốc=2.20s]: rate=+18%, atempo=1.00x -> 1.74s",
-        "[12:44:33] [INFO] tiktok_pipeline: TTS #06 [49.72s-50.85s | gốc=1.22s]: rate=+18%, atempo=1.00x -> 1.13s",
-        "[12:44:48] [INFO] tiktok_pipeline: TTS #07 [60.82s-62.16s | gốc=1.36s]: rate=+45%, atempo=1.60x -> 1.34s",
-        "[12:45:03] [INFO] tiktok_pipeline: TTS #08 [62.50s-63.24s | gốc=0.76s]: rate=+45%, atempo=1.60x -> 0.74s",
-        "[12:45:17] [INFO] tiktok_pipeline: TTS #09 [63.78s-64.32s | gốc=0.56s]: rate=+45%, atempo=1.60x -> 0.54s",
-        "[12:45:24] [INFO] tiktok_pipeline: TTS #10 [65.82s-66.33s | gốc=0.60s]: rate=+18%, atempo=1.00x -> 0.51s",
-        "[12:45:28] [INFO] tiktok_pipeline: TTS #11 [66.35s-67.49s | gốc=0.80s]: rate=+18%, atempo=1.00x -> 1.13s",
-        "[12:45:28] [INFO] tiktok_pipeline: === [5/5] GHÉP ÂM THANH & ĐÓNG PHỤ ĐỀ LÊN VIDEO (FFMPEG) ===",
-        "[12:45:28] [INFO] tiktok_pipeline: Thông số video gốc: 720x1278, thời lượng: 68.07s",
-        "[12:45:30] [INFO] tiktok_pipeline: Đã phát hiện vị trí sub gốc cần làm mờ: tâm Y=801px (62.7%), chiều cao=116px (peak_score=1536.5)",
-        "[12:45:30] [INFO] tiktok_pipeline: Đã tạo trục âm thanh lồng tiếng Việt: /Users/vohoang/Documents/tool_scan_video_tiktok/workspace_temp/crawler_candidates/tiktok_7721012701148761364/voiceover_track.wav",
-        "[12:45:30] [INFO] tiktok_pipeline: Đang trộn lồng tiếng Việt đè lên giọng nhân vật gốc (nền gốc=0.25, giọng Việt=1.35)...",
-        "[12:45:36] [INFO] tiktok_pipeline: Đang xóa tinh tế nét chữ sub gốc theo từng khung hình tại dải Y=[736..864]...",
-        "[12:46:19] [INFO] tiktok_pipeline: Đang burn phụ đề tiếng Việt `.ass` sắc nét lên nền video đã làm sạch chữ gốc...",
-        "[12:46:28] [INFO] tiktok_pipeline: Hoàn tất xuất bản video tại: /Users/vohoang/Documents/tool_scan_video_tiktok/output/baby_AI/ready/20261220_124310_tiktok_story_7721012701148761364.mp4",
-        "[12:46:28] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[12:46:28] [INFO] tiktok_pipeline: Đã cập nhật Master List CSV: /Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv (channel=baby_AI, file=baby_AI/ready/20261220_124310_tiktok_story_7721012701148761364.mp4, status=READY)",
-        "[12:46:28] [INFO] tiktok_pipeline: ==> Đã hoàn thành 1/1 video cho [baby_AI]: /Users/vohoang/Documents/tool_scan_video_tiktok/output/baby_AI/ready/20261220_124310_tiktok_story_7721012701148761364.mp4"
+      "lock_file_age_seconds": 104359.8,
+      "processes": [
+        "2512    17:54 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "2514    17:54 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "7032    01:17 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "7219    00:35 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
-      "ps_error": "Command '['ps', '-Ao', 'pid,etime,command']' timed out after 8 seconds",
-      "lock_file_content": "pid=5057 ts=1797745595"
+      "recent_daemon_log_tail": [
+        "[19:22:50] [INFO] tiktok_pipeline: Đang khởi tạo faster-whisper model='small' (device=cpu, compute_type=int8)...",
+        "[19:22:53] [INFO] tiktok_pipeline: Ngôn ngữ phát hiện: 'zh' (độ tin cậy: 99.06%)",
+        "[19:22:53] [INFO] tiktok_pipeline: Ngôn ngữ phát hiện: 'zh' (độ tin cậy: 99.06%)",
+        "[19:22:57] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "[19:22:59] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[19:22:59] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "[19:22:59] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[19:22:59] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe.",
+        "OMP: Warning #191: Forking a process while a parallel region is active is potentially unsafe."
+      ],
+      "lock_file_content": "idle"
     }
   }
 }
