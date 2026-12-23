@@ -1,42 +1,26 @@
 {
-  "updated_at": "2026-12-24 02:09:05",
+  "updated_at": "2026-12-24 02:09:11",
   "latest_result": {
-    "cmd_id": "auto_evolve_18097dd740cf",
-    "action": "auto_self_evolve_fix",
-    "executed_at": "2026-12-24 02:09:05",
-    "ai_fix_report": {
-      "error_hash": "18097dd740cf",
-      "log_file": "daemon_24_7.log",
-      "error_line": "yt_dlp.utils.DownloadError: ERROR: [youtube] DTr7WSxC37g: Requested format is not available. Use --list-formats for a list of available formats",
-      "agy_exit_code": 1,
-      "agy_fix_summary": "",
-      "timestamp": "2026-12-24 02:09:05"
-    },
+    "cmd_id": "heartbeat_1798052950",
+    "action": "periodic_heartbeat",
+    "executed_at": "2026-12-24 02:09:10",
+    "machine_arch": "x86_64",
+    "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
     "system_health": {
-      "timestamp": "2026-12-24 02:09:05",
+      "timestamp": "2026-12-24 02:09:11",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 8365.6,
+      "lock_file_age_seconds": 8371.7,
       "processes": [
-        "2512 07:03:49 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "2514 07:03:49 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "6273    00:30 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "99818    17:33 ./venv/bin/python main.py --stream-upload --max-ready 5"
+        "2512 07:03:55 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "2514 07:03:55 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "6273    00:36 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "99818    17:39 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
       "recent_daemon_log_tail": [
-        "[02:08:53] [INFO] tiktok_pipeline: [Round-Robin] Kênh tu_chan_gioi (tu_chan_gioi) hiện có 3/5 video trong ready/. Bắt đầu cào và xử lý 1 video mới...",
-        "[02:08:53] [INFO] tiktok_pipeline: [Round-Robin] Kênh tu_chan_gioi (tu_chan_gioi) hiện có 3/5 video trong ready/. Bắt đầu cào và xử lý 1 video mới...",
-        "[02:08:53] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[02:08:53] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
-        "[02:08:53] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[02:08:53] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
-        "[02:08:53] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
-        "[02:08:53] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
-        "[02:08:53] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[02:08:53] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
         "[02:08:53] [INFO] tiktok_pipeline: Đã nạp cấu hình kênh [channel_4_ai_cultivation] -> Thư mục: output/tu_chan_gioi/ready/ | Link mẫu: 2 | Kênh mẫu: ['kimvuongaudio', 'funny.gau'] (Chế độ: Chỉ lấy Trung Quốc & Việt Nam View Cao)",
         "[02:08:53] [INFO] tiktok_pipeline: Đã nạp cấu hình kênh [channel_4_ai_cultivation] -> Thư mục: output/tu_chan_gioi/ready/ | Link mẫu: 2 | Kênh mẫu: ['kimvuongaudio', 'funny.gau'] (Chế độ: Chỉ lấy Trung Quốc & Việt Nam View Cao)",
         "[02:08:54] [INFO] tiktok_pipeline: Đã quét kênh TikTok @kimvuongaudio: tìm thấy 0 video Trung/Việt chưa xử lý (đã xếp theo view cao nhất).",
@@ -46,7 +30,17 @@
         "[02:09:02] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
         "[02:09:02] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
         "[02:09:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[02:09:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
+        "[02:09:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:10] [INFO] tiktok_pipeline: [Auto-Git-Sync] 🔄 Đã đồng bộ code mới từ GitHub (78b82d7 -> 4570be6) | AGY-Bridge [outbox] auto_evolve_18097dd740cf at 2026-12-24 02:09:05",
+        "[02:09:10] [INFO] tiktok_pipeline: [Auto-Git-Sync] 🔄 Đã đồng bộ code mới từ GitHub (78b82d7 -> 4570be6) | AGY-Bridge [outbox] auto_evolve_18097dd740cf at 2026-12-24 02:09:05",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[02:09:11] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
       ],
       "lock_file_content": "idle"
     }
