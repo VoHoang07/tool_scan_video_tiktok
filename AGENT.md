@@ -433,6 +433,15 @@
 
 ---
 
+### [BUG-039] Runtime Error trong daemon_24_7.log (hash: `cd74877e2d3a`)
+- **Thời gian**: 2026-12-24 18:29:36
+- **Triệu chứng**: yt_dlp.utils.DownloadError: ERROR: [youtube] jVVaOjuRx8c: This video is DRM protected
+- **Nguyên nhân gốc rễ**: Ngoại lệ phát sinh trong `daemon_24_7.log` trên máy Mac Intel.
+- **Cách khắc phục & File đã sửa**: Đã tự động phân tích và vá lỗi qua AGY Self-Heal.
+- **Luật Miễn Dịch Vĩnh Viễn**: Bọc kiểm tra ngoại lệ/timeout và tuân thủ chuẩn chống tái phát lỗi trong AGENT.md.
+
+---
+
 ## 🔄 3. GIAO THỨC GHI NHẬN LỖI MỚI (AUTO-EVOLUTION PROTOCOL)
 
 Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_intel_bridge.py`), thêm một mục mới theo đúng chuẩn sau ở cuối Mục 2:
