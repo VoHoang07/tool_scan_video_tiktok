@@ -1,25 +1,26 @@
 {
-  "updated_at": "2026-12-25 14:24:25",
+  "updated_at": "2026-12-25 15:25:02",
   "latest_result": {
-    "cmd_id": "heartbeat_1798183464",
+    "cmd_id": "heartbeat_1798187101",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-25 14:24:24",
+    "executed_at": "2026-12-25 15:25:01",
     "machine_arch": "x86_64",
     "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
     "system_health": {
-      "timestamp": "2026-12-25 14:24:25",
+      "timestamp": "2026-12-25 15:25:02",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 431.0,
+      "lock_file_age_seconds": 4068.1,
       "processes": [
-        "2512 01-19:19:09 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "2514 01-19:19:09 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "99979    20:15:10 ./venv/bin/python main.py --stream-upload --max-ready 5"
+        "2512 01-20:19:46 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "2514 01-20:19:46 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "99979    21:15:47 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
       "recent_daemon_log_tail": [
+        "    res = func(*args, **kwargs)",
         "          ^^^^^^^^^^^^^^^^^^^^^",
         "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
         "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
@@ -31,15 +32,14 @@
         "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
         "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
         "yt_dlp.utils.DownloadError: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
-        "[14:24:01] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
-        "[14:24:01] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
-        "[2026-12-25 14:24:01] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây...",
-        "[14:24:07] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[14:24:07] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[14:24:08] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[14:24:08] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[14:24:18] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[14:24:18] [INFO] tiktok_pipeline: [Công tắc 3 - Bộ lọc 24h & Lướt FYP] Công tắc 3 đang TẮT — giữ nguyên cửa sổ Terminal ở chế độ chờ (Sẵn sàng chạy ngay khi bật Công tắc 3)..."
+        "[15:24:39] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
+        "[15:24:39] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
+        "[2026-12-25 15:24:39] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây...",
+        "[15:24:44] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[15:24:44] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[15:24:45] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[15:24:45] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[15:24:51] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
       ],
       "lock_file_content": "idle"
     }
