@@ -1,46 +1,45 @@
 {
-  "updated_at": "2026-12-26 23:06:23",
+  "updated_at": "2026-12-26 23:36:40",
   "latest_result": {
-    "cmd_id": "heartbeat_1798301182",
+    "cmd_id": "heartbeat_1798303000",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-26 23:06:22",
+    "executed_at": "2026-12-26 23:36:40",
     "machine_arch": "x86_64",
-    "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
+    "desktop_screenshot": null,
     "system_health": {
-      "timestamp": "2026-12-26 23:06:22",
+      "timestamp": "2026-12-26 23:36:40",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 251.6,
+      "lock_file_age_seconds": 43.5,
       "processes": [
-        "99979 02-04:57:08 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "77046    04:17:06 ./venv/bin/python main.py --stream-filter24h"
+        "99979 02-05:27:25 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "77046    04:47:23 ./venv/bin/python main.py --stream-filter24h"
       ],
       "recent_daemon_log_tail": [
-        "    ydl.download([url])",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3710, in download",
-        "    self.__download_wrapper(self.extract_info)(",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3683, in wrapper",
-        "    res = func(*args, **kwargs)",
-        "          ^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
-        "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
-        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1746, in wrapper",
-        "    self.report_error(str(e), e.format_traceback())",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1162, in report_error",
-        "    self.trouble(f'{self._format_err(\"ERROR:\", self.Styles.ERROR)} {message}', *args, **kwargs)",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
-        "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
-        "yt_dlp.utils.DownloadError: ERROR: [youtube] pLFB1MQpAns: Requested format is not available. Use --list-formats for a list of available formats",
-        "[23:06:19] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[23:06:19] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[23:06:21] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[2026-12-26 23:06:21] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
+        "[23:35:47] [INFO] tiktok_pipeline: [Auto-Git-Sync] 🔄 Phát hiện code mới! (effdb72 -> d806ea7) | Auto-Telemetry [upload] baby_AI at 2026-12-26 23:18:20",
+        "[23:35:47] [INFO] tiktok_pipeline: [Auto-Git-Sync] Đã tự động cập nhật code mới từ GitHub (effdb72 -> d806ea7)!",
+        "[23:35:47] [INFO] tiktok_pipeline: [Auto-Git-Sync] Đã tự động cập nhật code mới từ GitHub (effdb72 -> d806ea7)!",
+        "[2026-12-26 23:35:55] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây...",
+        "[23:35:56] [INFO] tiktok_pipeline: [tu_chan_gioi] HOÀN TẤT ĐĂNG TỰ ĐỘNG CÔNG KHAI & ĐỒNG BỘ POSTED: tu_chan_gioi/posted/20261224_095747_tiktok_story_7365741698158267665.mp4",
+        "[23:35:56] [INFO] tiktok_pipeline: [tu_chan_gioi] HOÀN TẤT ĐĂNG TỰ ĐỘNG CÔNG KHAI & ĐỒNG BỘ POSTED: tu_chan_gioi/posted/20261224_095747_tiktok_story_7365741698158267665.mp4",
+        "[2026-12-26 23:36:26] Đang chạy Worker 24/7...",
+        "[23:36:27] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
+        "[23:36:27] [INFO] tiktok_pipeline: === KHỞI ĐỘNG DÒNG HOẠT ĐỘNG 1 (--stream-upload): LẤP ĐẦY KHO READY/ & GIỮ NGUYÊN KHUNG GIỜ ĐĂNG VIDEO CHO 4 KÊNH ===",
+        "[23:36:27] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
+        "[23:36:27] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
+        "[23:36:27] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
+        "[23:36:27] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
+        "[23:36:27] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
+        "[23:36:27] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
+        "==============================================================================================",
+        "[23:36:27] [INFO] tiktok_pipeline: === [CHU KỲ #2148] BẮT ĐẦU VÒNG LẶP KIỂM TRA, CÀO & CANH GIỜ ĐĂNG (4 KÊNH ĐANG BẬT: ['video_AI_hay', 'baby_AI', 'tu_chan_gioi', 'audio_dem_khuyen']) ===",
+        "[23:36:27] [INFO] tiktok_pipeline: === [CHU KỲ #2148] BẮT ĐẦU VÒNG LẶP KIỂM TRA, CÀO & CANH GIỜ ĐĂNG (4 KÊNH ĐANG BẬT: ['video_AI_hay', 'baby_AI', 'tu_chan_gioi', 'audio_dem_khuyen']) ===",
+        "[2026-12-26 23:36:38] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
       ],
-      "lock_file_content": "pid=99979 ts=1798300931"
+      "lock_file_content": "idle"
     }
   }
 }
