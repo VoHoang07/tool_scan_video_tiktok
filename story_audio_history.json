@@ -760,7 +760,10 @@
     "L0ezF2oRGds",
     "7700512530623466760",
     "7692801331123244306",
-    "-1_aydY5fMo"
+    "-1_aydY5fMo",
+    "7643031960843078920",
+    "7715820415800675604",
+    "7633770324496043272"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1387,7 +1390,9 @@
     "7365741772380703504",
     "7644582627098020626",
     "7692801378992900870",
-    "yt_sound_-1_aydY5fMo"
+    "yt_sound_-1_aydY5fMo",
+    "7643031983324908306",
+    "7633770365264775954"
   ],
   "items": [
     {
@@ -8409,6 +8414,26 @@
       "source_url": "https://www.youtube.com/watch?v=-1_aydY5fMo",
       "output_filename": "tu_chan_gioi/ready/20261226_040817_youtube_shorts_story_-1_aydY5fMo.mp4",
       "crawled_at": "2026-12-26T04:17:10"
+    },
+    {
+      "channel": "baby_AI",
+      "video_id": "7643031960843078920",
+      "sound_id": "7643031983324908306",
+      "platform": "tiktok",
+      "genre": "ai萌娃",
+      "source_url": "https://www.tiktok.com/@funybaby199/video/7643031960843078920",
+      "output_filename": "baby_AI/ready/20261226_125435_tiktok_story_7643031960843078920.mp4",
+      "crawled_at": "2026-12-26T12:56:15"
+    },
+    {
+      "channel": "baby_AI",
+      "video_id": "7633770324496043272",
+      "sound_id": "7633770365264775954",
+      "platform": "tiktok",
+      "genre": "ai萌娃",
+      "source_url": "https://www.tiktok.com/@funybaby199/video/7633770324496043272",
+      "output_filename": "baby_AI/ready/20261226_130027_tiktok_story_7633770324496043272.mp4",
+      "crawled_at": "2026-12-26T13:04:25"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
