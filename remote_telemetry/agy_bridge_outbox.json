@@ -1,46 +1,47 @@
 {
-  "updated_at": "2026-12-26 06:59:44",
+  "updated_at": "2026-12-26 08:00:18",
   "latest_result": {
-    "cmd_id": "heartbeat_1798243184",
+    "cmd_id": "heartbeat_1798246817",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-26 06:59:44",
+    "executed_at": "2026-12-26 08:00:17",
     "machine_arch": "x86_64",
     "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
     "system_health": {
-      "timestamp": "2026-12-26 06:59:44",
+      "timestamp": "2026-12-26 08:00:18",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 25893.0,
+      "lock_file_age_seconds": 183.2,
       "processes": [
-        "2512 02-11:54:28 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "2514 02-11:54:28 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
-        "99979 01-12:50:29 ./venv/bin/python main.py --stream-upload --max-ready 5"
+        "2512 02-12:55:02 /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "2514 02-12:55:02 caffeinate -dimsu /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/python main.py --stream-filter24h",
+        "99979 01-13:51:03 ./venv/bin/python main.py --stream-upload --max-ready 5"
       ],
       "recent_daemon_log_tail": [
-        "phu_nu_khi_chat    | channel_7_women_eq         |                 0 |                 8 |          8",
-        "an_vat_moi_ngay    | channel_8_food_snacks      |                 0 |                 8 |          8",
-        "nuoi_con_eq        | channel_9_smart_parenting  |                 0 |                 8 |          8",
-        "phu_kien_tien_ich  | channel_10_tech_gadgets    |                 0 |                 8 |          8",
-        "thu_cung_vui_nhon  | channel_11_pet_comedy      |                 5 |                 0 |          5",
-        "----------------------------------------------------------------------------------------------------",
-        "TỔNG KẾT           | Toàn bộ 11 kênh TikTok     |                18 |                75 |         93",
-        "====================================================================================================",
-        "Master CSV: /Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv",
-        "[06:59:43] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:43] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:43] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:43] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:44] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:44] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[06:59:44] [INFO] tiktok_pipeline: [24/7 Worker] Cả 4 kênh đều đã đầy kho chờ (5/5). Đang canh khung giờ tự động đăng bài (kiểm tra lại sau 60s)...",
-        "[06:59:44] [INFO] tiktok_pipeline: [24/7 Worker] Cả 4 kênh đều đã đầy kho chờ (5/5). Đang canh khung giờ tự động đăng bài (kiểm tra lại sau 60s)...",
-        "[06:59:44] [INFO] tiktok_pipeline: [Smart Sleep] Kho 4 kênh đã đầy, chờ đến khung giờ đăng bài: Nghỉ an toàn 60s (~1.0 phút) để tránh bị Douyin/TikTok chặn IP & canh giờ tự động đăng bài (Nhấn Ctrl+C để dừng)...",
-        "[06:59:44] [INFO] tiktok_pipeline: [Smart Sleep] Kho 4 kênh đã đầy, chờ đến khung giờ đăng bài: Nghỉ an toàn 60s (~1.0 phút) để tránh bị Douyin/TikTok chặn IP & canh giờ tự động đăng bài (Nhấn Ctrl+C để dừng)..."
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/gausohai_splitter.py\", line 574, in ensure_youtube_full_video",
+        "    ydl.download([url])",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3710, in download",
+        "    self.__download_wrapper(self.extract_info)(",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3683, in wrapper",
+        "    res = func(*args, **kwargs)",
+        "          ^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
+        "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1746, in wrapper",
+        "    self.report_error(str(e), e.format_traceback())",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1162, in report_error",
+        "    self.trouble(f'{self._format_err(\"ERROR:\", self.Styles.ERROR)} {message}', *args, **kwargs)",
+        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
+        "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
+        "yt_dlp.utils.DownloadError: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
+        "[08:00:15] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
+        "[08:00:15] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (pLFB1MQpAns)...",
+        "[2026-12-26 08:00:16] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
       ],
-      "lock_file_content": "pid=4286 ts=1798217291"
+      "lock_file_content": "pid=99979 ts=1798246635"
     }
   }
 }
