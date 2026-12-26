@@ -1,25 +1,24 @@
 {
-  "updated_at": "2026-12-26 22:36:07",
+  "updated_at": "2026-12-26 23:06:23",
   "latest_result": {
-    "cmd_id": "heartbeat_1798299366",
+    "cmd_id": "heartbeat_1798301182",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-26 22:36:06",
+    "executed_at": "2026-12-26 23:06:22",
     "machine_arch": "x86_64",
     "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
     "system_health": {
-      "timestamp": "2026-12-26 22:36:07",
+      "timestamp": "2026-12-26 23:06:22",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 29746.0,
+      "lock_file_age_seconds": 251.6,
       "processes": [
-        "99979 02-04:26:52 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "77046    03:46:50 ./venv/bin/python main.py --stream-filter24h"
+        "99979 02-04:57:08 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "77046    04:17:06 ./venv/bin/python main.py --stream-filter24h"
       ],
       "recent_daemon_log_tail": [
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/gausohai_splitter.py\", line 574, in ensure_youtube_full_video",
         "    ydl.download([url])",
         "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3710, in download",
         "    self.__download_wrapper(self.extract_info)(",
@@ -36,11 +35,12 @@
         "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
         "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
         "yt_dlp.utils.DownloadError: ERROR: [youtube] pLFB1MQpAns: Requested format is not available. Use --list-formats for a list of available formats",
-        "[22:36:04] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[22:36:04] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[2026-12-26 22:36:05] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
+        "[23:06:19] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
+        "[23:06:19] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
+        "[23:06:21] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[2026-12-26 23:06:21] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
       ],
-      "lock_file_content": "idle"
+      "lock_file_content": "pid=99979 ts=1798300931"
     }
   }
 }
