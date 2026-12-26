@@ -763,7 +763,8 @@
     "-1_aydY5fMo",
     "7643031960843078920",
     "7715820415800675604",
-    "7633770324496043272"
+    "7633770324496043272",
+    "9LCOnvvsh9g"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1392,7 +1393,8 @@
     "7692801378992900870",
     "yt_sound_-1_aydY5fMo",
     "7643031983324908306",
-    "7633770365264775954"
+    "7633770365264775954",
+    "yt_sound_9LCOnvvsh9g"
   ],
   "items": [
     {
@@ -8434,6 +8436,16 @@
       "source_url": "https://www.tiktok.com/@funybaby199/video/7633770324496043272",
       "output_filename": "baby_AI/ready/20261226_130027_tiktok_story_7633770324496043272.mp4",
       "crawled_at": "2026-12-26T13:04:25"
+    },
+    {
+      "channel": "tu_chan_gioi",
+      "video_id": "9LCOnvvsh9g",
+      "sound_id": "yt_sound_9LCOnvvsh9g",
+      "platform": "youtube_shorts",
+      "genre": "channel_4_ai_cultivation",
+      "source_url": "https://www.youtube.com/watch?v=9LCOnvvsh9g",
+      "output_filename": "tu_chan_gioi/ready/20261226_203159_youtube_shorts_story_9LCOnvvsh9g.mp4",
+      "crawled_at": "2026-12-26T20:32:06"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
