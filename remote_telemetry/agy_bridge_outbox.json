@@ -1,46 +1,45 @@
 {
-  "updated_at": "2026-12-27 23:31:14",
+  "updated_at": "2026-12-28 00:31:55",
   "latest_result": {
-    "cmd_id": "heartbeat_1798389074",
+    "cmd_id": "heartbeat_1798392715",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-27 23:31:14",
+    "executed_at": "2026-12-28 00:31:55",
     "machine_arch": "x86_64",
     "desktop_screenshot": null,
     "system_health": {
-      "timestamp": "2026-12-27 23:31:14",
+      "timestamp": "2026-12-28 00:31:55",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 455.8,
+      "lock_file_age_seconds": 1259.6,
       "processes": [
-        "99991    16:00:35 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "77046 01-04:41:57 ./venv/bin/python main.py --stream-filter24h"
+        "99991    17:01:16 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "77046 01-05:42:38 ./venv/bin/python main.py --stream-filter24h"
       ],
       "recent_daemon_log_tail": [
-        "    self.__download_wrapper(self.extract_info)(",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3683, in wrapper",
-        "    res = func(*args, **kwargs)",
-        "          ^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
-        "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
-        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1746, in wrapper",
-        "    self.report_error(str(e), e.format_traceback())",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1162, in report_error",
-        "    self.trouble(f'{self._format_err(\"ERROR:\", self.Styles.ERROR)} {message}', *args, **kwargs)",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
-        "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
-        "yt_dlp.utils.DownloadError: ERROR: [youtube] pLFB1MQpAns: Requested format is not available. Use --list-formats for a list of available formats",
-        "[23:30:50] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[23:30:50] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[2026-12-27 23:30:52] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây...",
-        "[23:30:58] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[23:31:04] [INFO] tiktok_pipeline: TTS #22 [60.92s-62.75s | gốc=1.86s]: rate=+40%, atempo=1.17x -> 1.83s",
-        "[23:31:04] [INFO] tiktok_pipeline: TTS #22 [60.92s-62.75s | gốc=1.86s]: rate=+40%, atempo=1.17x -> 1.83s"
+        "KÊNH               | CHỦ ĐỀ NGÁCH (PROFILE)     |  READY (CHỜ ĐĂNG) |  POSTED (ĐÃ ĐĂNG) |  TỔNG CỘNG",
+        "----------------------------------------------------------------------------------------------------",
+        "video_AI_hay       | channel_1_ai_animation     |                 0 |                 8 |          8",
+        "baby_AI            | channel_2_life_comedy      |                 5 |                 8 |         13",
+        "audio_dem_khuyen   | channel_3_novel_drama      |                 3 |                 3 |          6",
+        "tu_chan_gioi       | channel_4_ai_cultivation   |                 5 |                 8 |         13",
+        "meo_vat_gia_dinh   | channel_5_home_gadgets     |                 0 |                 8 |          8",
+        "suc_khoe_duong_sinh | channel_6_health_wellness  |                 0 |                 8 |          8",
+        "phu_nu_khi_chat    | channel_7_women_eq         |                 0 |                 8 |          8",
+        "an_vat_moi_ngay    | channel_8_food_snacks      |                 0 |                 8 |          8",
+        "nuoi_con_eq        | channel_9_smart_parenting  |                 0 |                 8 |          8",
+        "phu_kien_tien_ich  | channel_10_tech_gadgets    |                 0 |                 8 |          8",
+        "thu_cung_vui_nhon  | channel_11_pet_comedy      |                 5 |                 0 |          5",
+        "----------------------------------------------------------------------------------------------------",
+        "TỔNG KẾT           | Toàn bộ 11 kênh TikTok     |                18 |                75 |         93",
+        "====================================================================================================",
+        "Master CSV: /Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv",
+        "[00:31:55] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[00:31:55] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
       ],
-      "lock_file_content": "pid=77046 ts=1798388618"
+      "lock_file_content": "idle"
     }
   }
 }
