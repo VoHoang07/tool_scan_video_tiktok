@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-28 08:33:03",
+  "updated_at": "2026-12-28 09:03:11",
   "latest_result": {
-    "cmd_id": "heartbeat_1798421583",
+    "cmd_id": "heartbeat_1798423391",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-28 08:33:03",
+    "executed_at": "2026-12-28 09:03:11",
     "machine_arch": "x86_64",
     "desktop_screenshot": null,
     "system_health": {
-      "timestamp": "2026-12-28 08:33:03",
+      "timestamp": "2026-12-28 09:03:11",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 1204.7,
+      "lock_file_age_seconds": 92.5,
       "processes": [
-        "99991 01-01:02:24 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "77046 01-13:43:46 ./venv/bin/python main.py --stream-filter24h"
+        "99991 01-01:32:32 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "77046 01-14:13:54 ./venv/bin/python main.py --stream-filter24h"
       ],
       "recent_daemon_log_tail": [
-        "[08:32:57] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[Buffer Guard] Kênh baby_AI (baby_AI - channel_2_life_comedy) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:32:57] [INFO] tiktok_pipeline: Kênh baby_AI (baby_AI - channel_2_life_comedy) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:32:57] [INFO] tiktok_pipeline: Kênh baby_AI (baby_AI - channel_2_life_comedy) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:33:00] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:01] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[Buffer Guard] Kênh tu_chan_gioi (tu_chan_gioi - channel_4_ai_cultivation) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:33:01] [INFO] tiktok_pipeline: Kênh tu_chan_gioi (tu_chan_gioi - channel_4_ai_cultivation) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:33:01] [INFO] tiktok_pipeline: Kênh tu_chan_gioi (tu_chan_gioi - channel_4_ai_cultivation) đã đủ kho video chờ đăng (5/5), bỏ qua",
-        "[08:33:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
-        "[08:33:03] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
+        "[09:03:08] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (jVVaOjuRx8c)...",
+        "ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
+        "[09:03:09] [ERROR] tiktok_pipeline: [Hot-Patch BongCuc] Lỗi khi cắt Bông Cúc: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
+        "[09:03:09] [ERROR] tiktok_pipeline: [Hot-Patch BongCuc] Lỗi khi cắt Bông Cúc: ERROR: [youtube] jVVaOjuRx8c: Requested format is not available. Use --list-formats for a list of available formats",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã xác nhận công cụ hệ thống ffmpeg: /Users/vohoang/Documents/tool_scan_video_tiktok/venv/bin/ffmpeg",
+        "[09:03:09] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
+        "[09:03:09] [INFO] tiktok_pipeline: [Open-Source Engine #1] Đã kích hoạt macos-desktop-control (d-wwei/macos-desktop-control | CoreGraphics CGEvent OS Hardware Mouse & Keyboard)",
+        "[09:03:09] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
+        "[09:03:09] [INFO] tiktok_pipeline: [Open-Source Engine #2] Đã kích hoạt LeanCTX (yvgude/lean-ctx | SDE Target-Density=0.45 | version=lean-ctx 3.12.0 (official, https://github.com/yvgude/lean-ctx))",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:09] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:10] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:10] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:03:10] [INFO] tiktok_pipeline: === [Gấu Trúc Đen Splitter -> output/video_AI_hay/ready/] Hàng đợi xen kẽ đa tập còn 3130 phần | Cần xuất: 1 phần (Tập đang có trong ready/: []) ===",
+        "[09:03:10] [INFO] tiktok_pipeline: === [Gấu Trúc Đen Splitter -> output/video_AI_hay/ready/] Hàng đợi xen kẽ đa tập còn 3130 phần | Cần xuất: 1 phần (Tập đang có trong ready/: []) ===",
+        "[09:03:10] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (jVVaOjuRx8c)...",
+        "[09:03:10] [INFO] tiktok_pipeline: [GauTrucDenSplitter] Đang tải tập phim hoạt hình Gấu Trúc Đen (jVVaOjuRx8c)..."
       ],
-      "lock_file_content": "pid=99991 ts=1798420378"
+      "lock_file_content": "pid=99991 ts=1798423299"
     }
   }
 }
