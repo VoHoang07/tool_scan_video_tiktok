@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-30 08:52:24",
+  "updated_at": "2026-12-30 09:22:28",
   "latest_result": {
-    "cmd_id": "heartbeat_1798595543",
+    "cmd_id": "heartbeat_1798597348",
     "action": "periodic_heartbeat",
-    "executed_at": "2026-12-30 08:52:23",
+    "executed_at": "2026-12-30 09:22:28",
     "machine_arch": "x86_64",
-    "desktop_screenshot": "remote_telemetry/latest_intel_desktop.jpg",
+    "desktop_screenshot": null,
     "system_health": {
-      "timestamp": "2026-12-30 08:52:24",
+      "timestamp": "2026-12-30 09:22:28",
       "machine_arch": "x86_64",
       "hostname": "Hoangs-MBP.fpt",
       "stream1_running": true,
       "stream2_running": true,
       "chrome_testing_count": 0,
-      "lock_file_age_seconds": 247.0,
+      "lock_file_age_seconds": 62.8,
       "processes": [
-        "99991 03-01:21:45 ./venv/bin/python main.py --stream-upload --max-ready 5",
-        "77046 03-14:03:07 ./venv/bin/python main.py --stream-filter24h"
+        "99991 03-01:51:49 ./venv/bin/python main.py --stream-upload --max-ready 5",
+        "77046 03-14:33:11 ./venv/bin/python main.py --stream-filter24h"
       ],
       "recent_daemon_log_tail": [
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/tiktok_pipeline/gausohai_splitter.py\", line 574, in ensure_youtube_full_video",
-        "    ydl.download([url])",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3710, in download",
-        "    self.__download_wrapper(self.extract_info)(",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 3683, in wrapper",
-        "    res = func(*args, **kwargs)",
-        "          ^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1717, in extract_info",
-        "    return self.__extract_info(url, self.get_info_extractor(key), download, extra_info, process)",
-        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1746, in wrapper",
-        "    self.report_error(str(e), e.format_traceback())",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1162, in report_error",
-        "    self.trouble(f'{self._format_err(\"ERROR:\", self.Styles.ERROR)} {message}', *args, **kwargs)",
-        "  File \"/Users/vohoang/Documents/tool_scan_video_tiktok/venv/lib/python3.11/site-packages/yt_dlp/YoutubeDL.py\", line 1100, in trouble",
-        "    raise DownloadError(message, exc_info if exc_info and exc_info[0] else sys.exc_info())",
-        "yt_dlp.utils.DownloadError: ERROR: [youtube] pLFB1MQpAns: Requested format is not available. Use --list-formats for a list of available formats",
-        "[08:52:20] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[08:52:20] [WARNING] tiktok_pipeline: [Round-Robin] Chưa tìm được ứng viên mới đạt chuẩn cho Kênh video_AI_hay trong lượt này. Chuyển sang kênh kế tiếp...",
-        "[2026-12-30 08:52:22] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây..."
+        "[09:22:04] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:04] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:04] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:04] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[2026-12-30 09:22:04] Tiến trình tạm ngắt (mã 137), tự động khởi động lại sau 30 giây...",
+        "[09:22:09] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h Warmup] Kết hợp chạy 1 video tương tác chéo & Follow hồ sơ (recent_follows_24h=2) trước khi đăng bài...",
+        "[09:22:09] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h] Làm ấm phiên webmssdk.js trên FYP trước khi tương tác...",
+        "[09:22:10] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h] Đang quét video mới xây kênh 24h qua thẻ #tuongtaccheo (cursor=0)...",
+        "[09:22:14] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h] Đang quét video mới xây kênh 24h qua thẻ #flcheo (cursor=0)...",
+        "[09:22:17] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:17] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:17] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:17] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:17] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h] Đang tương tác video #1/1: https://www.tiktok.com/@jennifer.v.fl.cho/video/7724765784123149576",
+        "[09:22:17] [INFO] tiktok_pipeline: [tu_chan_gioi] === BẮT ĐẦU BỘ LỌC 24 GIỜ TRÊN VIDEO CỦA @jennifer.v.fl.cho (https://www.tiktok.com/@jennifer.v.fl.cho/video/7724765784123149576) ===",
+        "[09:22:19] [INFO] tiktok_pipeline: [tu_chan_gioi] [Bộ lọc 24h - Bước 1/6] Đang XEM HẾT VIDEO (24.8s / thời lượng gốc 24.0s): https://www.tiktok.com/@jennifer.v.fl.cho/video/7724765784123149576",
+        "[09:22:27] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:27] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:27] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh.",
+        "[09:22:27] [INFO] tiktok_pipeline: Đã đồng bộ Master CSV (/Users/vohoang/Documents/tool_scan_video_tiktok/output/danh_sach_video.csv) với thư mục ready/ và posted/ của 4 kênh."
       ],
-      "lock_file_content": "pid=77046 ts=1798595297"
+      "lock_file_content": "pid=77046 ts=1798597286"
     }
   }
 }
