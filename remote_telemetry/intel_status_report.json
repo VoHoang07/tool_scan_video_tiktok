@@ -1,21 +1,27 @@
 {
   "latest_event": {
-    "timestamp": "2026-12-31 08:06:41",
+    "timestamp": "2026-12-31 09:25:16",
     "machine_arch": "x86_64",
-    "event_type": "upload",
-    "channel": "baby_AI",
-    "screenshot": "remote_telemetry/latest_upload_baby_AI.jpg",
+    "event_type": "upload_error",
+    "channel": "tu_chan_gioi",
+    "screenshot": "remote_telemetry/latest_upload_error_tu_chan_gioi.jpg",
     "details": {
-      "video_file": "20261228_231932_tiktok_story_7724317136474082580.mp4",
-      "caption": "🤣 Nhật ký gia đình siêu lầy và màn đối đáp cười xỉu của em bé lém lỉnh — Pha xử lý đi vào lòng đất của hai mẹ con! Có ai từng rơi vào cảnh này hồi nhỏ chưa?",
-      "hashtags": "#chamcon #babyai #giadinhhaihuoc #doisonggiadinh #mevabe #cuoixiu #xh #xuhuongtiktok",
-      "deleted_posts": [],
-      "post_confirmed": true,
-      "switched_public_count": 3,
-      "final_url": "https://www.tiktok.com/tiktokstudio/content"
+      "video_file": "20261229_093353_tiktok_story_7723824674580286738.mp4",
+      "error": "[tu_chan_gioi] Nút ĐĂNG vẫn chưa được gửi thành công trên trang upload (post_confirmed=False) — hủy ghi nhận giả để thử lại!"
     }
   },
   "recent_events": [
+    {
+      "timestamp": "2026-12-31 09:25:16",
+      "machine_arch": "x86_64",
+      "event_type": "upload_error",
+      "channel": "tu_chan_gioi",
+      "screenshot": "remote_telemetry/latest_upload_error_tu_chan_gioi.jpg",
+      "details": {
+        "video_file": "20261229_093353_tiktok_story_7723824674580286738.mp4",
+        "error": "[tu_chan_gioi] Nút ĐĂNG vẫn chưa được gửi thành công trên trang upload (post_confirmed=False) — hủy ghi nhận giả để thử lại!"
+      }
+    },
     {
       "timestamp": "2026-12-31 08:06:41",
       "machine_arch": "x86_64",
@@ -232,22 +238,6 @@
         "deleted_posts": [],
         "post_confirmed": true,
         "switched_public_count": 2,
-        "final_url": "https://www.tiktok.com/tiktokstudio/content"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 09:27:09",
-      "machine_arch": "x86_64",
-      "event_type": "upload",
-      "channel": "tu_chan_gioi",
-      "screenshot": "remote_telemetry/latest_upload_tu_chan_gioi.jpg",
-      "details": {
-        "video_file": "20261224_180113_youtube_shorts_story_L0ezF2oRGds.mp4",
-        "caption": "⚔️ Phàm nhân nghịch thiên cải mệnh thức tỉnh huyết mạch thượng cổ tại Tu Chân Giới. Giữa thế giới cá lớn nuốt cá bé, kẻ phàm nhân nghịch thiên cải mệnh bước lên đỉnh cao vạn giới! Đạo hữu đoán xem cảnh giới tiếp theo của main là gì?",
-        "hashtags": "#huyenhuyen #tienhiep #tuchangioi #tiennghich #xuyenkhong #hethongtutien #tutien #viral",
-        "deleted_posts": [],
-        "post_confirmed": true,
-        "switched_public_count": 0,
         "final_url": "https://www.tiktok.com/tiktokstudio/content"
       }
     }
