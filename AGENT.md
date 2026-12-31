@@ -451,6 +451,15 @@
 
 ---
 
+### [BUG-041] Runtime Error trong daemon_24_7.log (hash: `77055ba348ab`)
+- **Thời gian**: 2026-12-31 09:28:44
+- **Triệu chứng**: yt_dlp.utils.DownloadError: [0;31mERROR:[0m [youtube] bEzOsJ3U5oc: Requested format is not available. Use --list-formats for a list of available formats
+- **Nguyên nhân gốc rễ**: Ngoại lệ phát sinh trong `daemon_24_7.log` trên máy Mac Intel.
+- **Cách khắc phục & File đã sửa**: Đã tự động phân tích và vá lỗi qua AGY Self-Heal.
+- **Luật Miễn Dịch Vĩnh Viễn**: Bọc kiểm tra ngoại lệ/timeout và tuân thủ chuẩn chống tái phát lỗi trong AGENT.md.
+
+---
+
 ## 🔄 3. GIAO THỨC GHI NHẬN LỖI MỚI (AUTO-EVOLUTION PROTOCOL)
 
 Mỗi khi sửa xong một bug mới (bằng tay hoặc tự động qua `agy_intel_bridge.py`), thêm một mục mới theo đúng chuẩn sau ở cuối Mục 2:
