@@ -783,7 +783,9 @@
     "7628173812265192711",
     "7647015278294863122",
     "7495305063443795218",
-    "7485249286280678674"
+    "7485249286280678674",
+    "7501690732701404434",
+    "7518042895933279506"
   ],
   "sound_ids": [
     "dy_seed_7698023893977599272",
@@ -1427,7 +1429,9 @@
     "7691517982958914322",
     "7628173847418522389",
     "7647015310575438613",
-    "7495305092766452497"
+    "7495305092766452497",
+    "7501690888285227792",
+    "7518042923359800080"
   ],
   "items": [
     {
@@ -8619,6 +8623,26 @@
       "source_url": "https://www.tiktok.com/@jeanicewcg/video/7495305063443795218",
       "output_filename": "baby_AI/ready/20261231_081530_tiktok_story_7495305063443795218.mp4",
       "crawled_at": "2026-12-31T08:16:59"
+    },
+    {
+      "channel": "tu_chan_gioi",
+      "video_id": "7501690732701404434",
+      "sound_id": "7501690888285227792",
+      "platform": "tiktok",
+      "genre": "tiennghich",
+      "source_url": "https://www.tiktok.com/@dw.dng16/video/7501690732701404434",
+      "output_filename": "tu_chan_gioi/ready/20261231_094936_tiktok_story_7501690732701404434.mp4",
+      "crawled_at": "2026-12-31T09:49:58"
+    },
+    {
+      "channel": "baby_AI",
+      "video_id": "7518042895933279506",
+      "sound_id": "7518042923359800080",
+      "platform": "tiktok",
+      "genre": "ai萌娃",
+      "source_url": "https://www.tiktok.com/@jeanicewcg/video/7518042895933279506",
+      "output_filename": "baby_AI/ready/20261231_124845_tiktok_story_7518042895933279506.mp4",
+      "crawled_at": "2026-12-31T12:53:24"
     }
   ],
   "_adk_v7_reset_ts": "2026-11-24 23:04:00"
